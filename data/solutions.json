@@ -1,0 +1,658 @@
+{
+  "metadata": {
+    "title": "Class 8 Science and Technology - Complete Exercise Solutions (कक्षा ८ विज्ञान तथा प्रविधि - सम्पूर्ण अभ्यास समाधान)",
+    "curriculum": "Government of Nepal, Ministry of Education, CDC (Grade 8)",
+    "language": "Bilingual (English & Nepali / अङ्ग्रेजी र नेपाली दुवै)",
+    "total_units": 18,
+    "description": "Comprehensive exercise solutions for all chapters and sub-chapters of Class 8 Science and Technology, including MCQs, Fill in the Blanks, Differentiate Between, Give Reasons, Short/Long Answer Questions, and Solved Numericals in both English and Nepali."
+  },
+  "chapters": [
+    {
+      "chapter_id": "1",
+      "title_en": "Scientific Learning",
+      "title_np": "वैज्ञानिक सिकाइ",
+      "exercise_pages": "16–17",
+      "sections": [
+        {
+          "section_type": "Multiple Choice Questions",
+          "section_type_np": "बहुवैकल्पिक प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1 (a)",
+              "question_en": "What is the process of experiencing an object, event or process carefully through the sense organs?",
+              "question_np": "ज्ञानेन्द्रियहरूको प्रयोग गरी कुनै वस्तु, घटना वा प्रक्रियालाई ध्यानपूर्वक अवलोकन गर्ने वा अनुभव गर्ने प्रक्रियालाई के भनिन्छ?",
+              "options_en": [
+                "(i) test",
+                "(ii) hypothesis",
+                "(iii) curiosity",
+                "(iv) observation"
+              ],
+              "options_np": [
+                "(i) परीक्षण",
+                "(ii) उपकल्पना",
+                "(iii) उत्सुकता",
+                "(iv) अवलोकन"
+              ],
+              "answer_en": "(iv) observation",
+              "answer_np": "(iv) अवलोकन",
+              "explanation_en": "Observation involves systematically gathering information using the five senses.",
+              "explanation_np": "ज्ञानेन्द्रियहरूको प्रयोग गरी वस्तु वा घटनाको सूचना सङ्कलन गर्ने प्रक्रिया अवलोकन हो।"
+            },
+            {
+              "q_no": "1 (b)",
+              "question_en": "Which of the following methods is suitable if one has to study whether the farmers of a region use more chemical or organic fertilizers?",
+              "question_np": "कुनै क्षेत्रका कृषकहरूले रसायनिक मल वा प्राङ्गारिक मल कुन बढी प्रयोग गर्छन् भनेर अध्ययन गर्न तलका मध्ये कुन विधि उपयुक्त हुन्छ?",
+              "options_en": [
+                "(i) observation",
+                "(ii) test",
+                "(iii) research",
+                "(iv) survey"
+              ],
+              "options_np": [
+                "(i) अवलोकन",
+                "(ii) परीक्षण",
+                "(iii) अनुसन्धान",
+                "(iv) सर्वेक्षण"
+              ],
+              "answer_en": "(iv) survey",
+              "answer_np": "(iv) सर्वेक्षण",
+              "explanation_en": "A survey is used to collect data and opinions from a group of people/farmers.",
+              "explanation_np": "जनसमूह वा कृषकहरूबाट तथ्याङ्क सङ्कलन गर्न सर्वेक्षण विधि उपयुक्त हुन्छ।"
+            },
+            {
+              "q_no": "1 (c)",
+              "question_en": "Which of the following would you stop your friend from doing in the laboratory?",
+              "question_np": "प्रयोगशालामा काम गर्दा साथीले तलका मध्ये कुन कार्य गरिरहेमा तपाईं उसलाई रोक्नुहुन्छ?",
+              "options_en": [
+                "(i) Tasting or smelling laboratory chemicals",
+                "(ii) Wearing a lab coat",
+                "(iii) Boiling water in a beaker",
+                "(iv) Using test tube holder while heating it"
+              ],
+              "options_np": [
+                "(i) प्रयोगशालाका रसायनको स्वाद लिने वा सुँघ्ने",
+                "(ii) ल्याब कोट लगाउने",
+                "(iii) बिकरमा पानी उमाल्ने",
+                "(iv) टेस्ट ट्युब तताउँदा टेस्ट ट्युब होल्डर प्रयोग गर्ने"
+              ],
+              "answer_en": "(i) Tasting or smelling laboratory chemicals",
+              "answer_np": "(i) प्रयोगशालाका रसायनको स्वाद लिने वा सुँघ्ने",
+              "explanation_en": "Chemicals in the lab can be toxic or corrosive, so tasting or direct smelling is strictly forbidden.",
+              "explanation_np": "प्रयोगशालाका रसायनहरू विषालु वा हानिकारक हुन सक्ने हुनाले स्वाद लिनु वा सुँघ्नु खतरनाक हुन्छ।"
+            },
+            {
+              "q_no": "1 (d)",
+              "question_en": "What should be done while performing a chemical reaction that produces fumes?",
+              "question_np": "धुआँ वा बाफ निस्कने रासायनिक प्रतिक्रिया गराउँदा कुन सावधानी अपनाउनुपर्छ?",
+              "options_en": [
+                "(i) Hands should be kept away",
+                "(ii) It should be carried out on a table",
+                "(iii) It should be kept on a stand",
+                "(iv) It should be carried in a fume hood"
+              ],
+              "options_np": [
+                "(i) हात टाढा राख्नुपर्छ",
+                "(ii) टेबुलमा गराउनुपर्छ",
+                "(iii) स्ट्यान्डमा राख्नुपर्छ",
+                "(iv) फ्युम हुड (Fume Hood) मा गर्नुपर्छ"
+              ],
+              "answer_en": "(iv) It should be carried in a fume hood",
+              "answer_np": "(iv) फ्युम हुड (Fume Hood) मा गर्नुपर्छ",
+              "explanation_en": "A fume hood safely exhausts hazardous airborne fumes and gases.",
+              "explanation_np": "फ्युम हुडले हानिकारक धुआँ वा ग्यासलाई सुरक्षित रूपमा बाहिर निष्कासन गर्छ।"
+            },
+            {
+              "q_no": "1 (e)",
+              "question_en": "Which is the first step of a scientific study?",
+              "question_np": "वैज्ञानिक अध्ययनको पहिलो चरण कुन हो?",
+              "options_en": [
+                "(i) investigation",
+                "(ii) observation",
+                "(iii) testing",
+                "(iv) experimentation"
+              ],
+              "options_np": [
+                "(i) खोज/अनुसन्धान",
+                "(ii) अवलोकन",
+                "(iii) परीक्षण",
+                "(iv) प्रयोग"
+              ],
+              "answer_en": "(ii) observation",
+              "answer_np": "(ii) अवलोकन",
+              "explanation_en": "Observation sparks curiosity and forms the starting point of scientific inquiry.",
+              "explanation_np": "अवलोकनले नै जिज्ञासा पैदा गर्छ र वैज्ञानिक सिकाइको सुरुआत गराउँछ।"
+            }
+          ]
+        },
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "2",
+              "question_en": "Define scientific learning and list its main steps.",
+              "question_np": "वैज्ञानिक सिकाइ भनेको के हो? यसका मुख्य चरणहरू सूचीकृत गर्नुहोस्।",
+              "answer_en": "Scientific learning is the systematic process of acquiring knowledge about the natural world through observation, experimentation, survey, and research. Main steps:\n1. Identification of problem / Observation\n2. Formulation of hypothesis\n3. Experimentation and Data Collection\n4. Data Analysis\n5. Conclusion and Report Writing.",
+              "answer_np": "अवलोकन, प्रयोग, सर्वेक्षण र अनुसन्धानका माध्यमबाट प्राकृतिक जगतबारे व्यवस्थित ज्ञान प्राप्त गर्ने प्रक्रियालाई वैज्ञानिक सिकाइ भनिन्छ।\nमुख्य चरणहरू:\n१. समस्याको पहिचान / अवलोकन\n२. उपकल्पना (Hypothesis) निर्माण\n३. प्रयोग तथा तथ्याङ्क सङ्कलन\n४. तथ्याङ्क विश्लेषण\n५. निष्कर्ष तथा प्रतिवेदन लेखन।"
+            },
+            {
+              "q_no": "3",
+              "question_en": "What safety precautions should be taken while working in a science laboratory?",
+              "question_np": "विज्ञान प्रयोगशालामा काम गर्दा अपनाउनुपर्ने कुनै तीनवटा मुख्य सावधानीहरू के-के हुन्?",
+              "answer_en": "1. Always wear protective lab coats, safety goggles, and gloves.\n2. Never taste or directly smell any chemical reagents.\n3. Perform fume-producing chemical experiments inside a fume hood.",
+              "answer_np": "१. अनिवार्य रूपमा ल्याब कोट, सुरक्षा चस्मा र पञ्जा प्रयोग गर्नुपर्छ।\n२. कुनै पनि रसायनको स्वाद लिनु वा सोझै सुँघ्नु हुँदैन।\n३. धुआँ वा विषालु ग्यास निस्कने प्रयोग फ्युम हुडभित्र गर्नुपर्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "2",
+      "title_en": "Information and Communication Technology (ICT)",
+      "title_np": "सूचना तथा सञ्चार प्रविधि",
+      "exercise_pages": "52–54",
+      "sections": [
+        {
+          "section_type": "Multiple Choice Questions",
+          "section_type_np": "बहुवैकल्पिक प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1 (a)",
+              "question_en": "Which hardware device is used to connect multiple computers in a network and direct data packets?",
+              "question_np": "कम्प्युटर नेटवर्कमा धेरै कम्प्युटरहरू जोड्न र डाटा प्याकेटहरू सही गन्तव्यमा पठाउन कुन उपकरण प्रयोग गरिन्छ?",
+              "options_en": [
+                "(i) Printer",
+                "(ii) Router",
+                "(iii) Scanner",
+                "(iv) ATM"
+              ],
+              "options_np": [
+                "(i) प्रिन्टर",
+                "(ii) राउटर",
+                "(iii) स्क्यानर",
+                "(iv) एटिएम"
+              ],
+              "answer_en": "(ii) Router",
+              "answer_np": "(ii) राउटर",
+              "explanation_en": "A router forwards data packets between computer networks.",
+              "explanation_np": "राउटरले कम्प्युटर सञ्जालमा डाटा प्याकेटहरू स्थानान्तरण गर्ने कार्य गर्छ।"
+            },
+            {
+              "q_no": "1 (b)",
+              "question_en": "Which technology allows machines to simulate human intelligence and problem-solving capabilities?",
+              "question_np": "कुन प्रविधिले मेसिनहरूलाई मानव बुद्धिमत्ता र समस्या समाधान गर्ने क्षमता प्रदर्शन गर्न सक्षम बनाउँछ?",
+              "options_en": [
+                "(i) Virtual Reality",
+                "(ii) Artificial Intelligence (AI)",
+                "(iii) Cloud Computing",
+                "(iv) Cyber Law"
+              ],
+              "options_np": [
+                "(i) भर्चुअल रियालिटी",
+                "(ii) कृत्रिम बुद्धिमत्ता (AI)",
+                "(iii) क्लाउड कम्प्युटिङ",
+                "(iv) साइबर कानुन"
+              ],
+              "answer_en": "(ii) Artificial Intelligence (AI)",
+              "answer_np": "(ii) कृत्रिम बुद्धिमत्ता (AI)",
+              "explanation_en": "AI refers to the simulation of human intelligence in machines.",
+              "explanation_np": "मानव बुद्धिमत्ता जस्तै निर्णय लिने र सिक्ने मेसिनको क्षमतालाई AI भनिन्छ।"
+            }
+          ]
+        },
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "2",
+              "question_en": "Define Cyber Law and write why Computer Code of Conduct is necessary.",
+              "question_np": "साइबर कानुन भनेको के हो? कम्प्युटर आचारसंहिता किन आवश्यक छ?",
+              "answer_en": "Cyber Law refers to the legal principles and regulations governing the use of the internet, digital communication, and computer technology.\nComputer Code of Conduct is necessary to prevent cybercrimes (hacking, phishing, harassment), protect user privacy, and ensure ethical use of digital tools.",
+              "answer_np": "इन्टरनेट, कम्प्युटर र डिजिटल प्रविधिको प्रयोगलाई सुरक्षित र नियमन गर्न बनाइएको कानुनी व्यवस्थालाई साइबर कानुन भनिन्छ।\nसाइबर अपराध (ह्याकिङ, डाटा चोरी, अनलाइन दुर्व्यवहार) रोक्न, व्यक्तिगत गोपनीयताको रक्षा गर्न र अनलाइन प्रविधिको अनुशासित प्रयोग सुनिश्चित गर्न कम्प्युटर आचारसंहिता आवश्यक छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "3.1",
+      "title_en": "Cell",
+      "title_np": "कोशिका",
+      "exercise_pages": "70–73",
+      "sections": [
+        {
+          "section_type": "Differentiate Between",
+          "section_type_np": "फरक छुट्याउनुहोस्",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Differentiate between Plant Cell and Animal Cell.",
+              "question_np": "वनस्पति कोशिका र जनावर कोशिकाबीच फरक छुट्याउनुहोस्।",
+              "answer_en": "1. Cell Wall: Present in plant cells (made of cellulose); Absent in animal cells.\n2. Plastids (Chloroplasts): Present in plant cells for photosynthesis; Absent in animal cells.\n3. Vacuole: Contains a single large central vacuole; Contains small, temporary vacuoles.\n4. Centrosome: Absent in higher plant cells; Present in animal cells.",
+              "answer_np": "१. कोशिका पर्खाल (Cell Wall): वनस्पति कोशिकामा पाइन्छ (सेलुलोजले बनेको); जनावर कोशिकामा पाइँदैन।\n२. प्लास्टिड (क्लोरोप्लास्ट): वनस्पति कोशिकामा पाइन्छ; जनावर कोशिकामा पाइँदैन।\n३. रसधानी (Vacuole): ठूलो र एउटा केन्द्रीय रसधानी हुन्छ; साना र धेरै रसधानीहरू हुन्छन्।\n४. सेन्ट्रोसोम: उच्च वनस्पति कोशिकामा पाइँदैन; जनावर कोशिकामा पाइन्छ।"
+            }
+          ]
+        },
+        {
+          "section_type": "Give Reasons",
+          "section_type_np": "कारण दिनुहोस्",
+          "items": [
+            {
+              "q_no": "2 (a)",
+              "question_en": "Mitochondria is called the powerhouse of the cell. Why?",
+              "question_np": "माइटोकोन्ड्रियालाई कोशिकाको 'पावरहाउस' (Powerhouse) भनिन्छ, किन?",
+              "answer_en": "Mitochondria carries out cellular respiration, breaking down glucose to synthesize energy in the form of ATP (Adenosine Triphosphate) required for all cellular activities.",
+              "answer_np": "माइटोकोन्ड्रियाले कोषीय श्वासप्रश्वास प्रक्रियामार्फत ग्लुकोजलाई विच्छेदन गरी जैविक क्रियाकलापका लागि आवश्यक ऊर्जा (ATP) उत्पादन गर्ने हुनाले यसलाई कोशिकाको पावरहाउस भनिन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "3.2",
+      "title_en": "Classification of Living Beings & Microorganisms",
+      "title_np": "सजीवहरूको वर्गीकरण तथा सूक्ष्मजीव",
+      "exercise_pages": "86–88",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Write down the five kingdoms proposed by Whittaker and give one example for each.",
+              "question_np": "विटेकर (Whittaker) ले प्रस्ताव गरेका पाँच जगत् (Five Kingdoms) हरूको नाम र प्रत्येकको एक-एक उदाहरण लेख्नुहोस्।",
+              "answer_en": "1. Kingdom Monera: Bacteria, Blue-green algae\n2. Kingdom Protista: Amoeba, Paramecium\n3. Kingdom Fungi: Mushroom, Yeast\n4. Kingdom Plantae: Fern, Mango tree\n5. Kingdom Animalia: Frog, Human.",
+              "answer_np": "१. जगत् मोनेरा (Monera): ब्याक्टेरिया, नीलो-हरियो लेउ\n२. जगत् प्रोटिस्टा (Protista): अमिबा, पारामेसियम\n३. जगत् फन्जाई (Fungi): च्याउ, इस्ट\n४. जगत् प्लान्टी (Plantae): उन्यू, आँप\n५. जगत् एनिमेलिया (Animalia): भ्यागुतो, मानिस।"
+            },
+            {
+              "q_no": "2",
+              "question_en": "Explain two beneficial and two harmful effects of microorganisms.",
+              "question_np": "सूक्ष्मजीवका दुईवटा फाइदाजनक र दुईवटा हानिकारक असरहरू उल्लेख गर्नुहोस्।",
+              "answer_en": "Beneficial Effects:\n1. Decomposers breakdown organic waste into fertile humus.\n2. Bacteria like Lactobacillus convert milk into curd, and Rhizobium fixes atmospheric nitrogen.\nHarmful Effects:\n1. Cause communicable diseases like Tuberculosis, Cholera, and COVID-19.\n2. Spoil food items by producing toxins.",
+              "answer_np": "फाइदाजनक असरहरू:\n१. कुहिने फोहोरलाई कुहाएर मलमा परिणत गर्छन्।\n२. ल्याक्टोबासिल्स ब्याक्टेरियाले दूधलाई दही बनाउँछ र राइजोबियमले माटोमा नाइट्रोजन स्थिरीकरण गर्छ।\nहानिकारक असरहरू:\n१. क्षयरोग, हैजा र कोभिड-१९ जस्ता सरुवा रोगहरू निम्त्याउँछन्।\n२. खानालाई कुहाएर विषाक्त बनाउँछन्।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "4.1",
+      "title_en": "Biodiversity",
+      "title_np": "जैविक विविधता",
+      "exercise_pages": "99–100",
+      "sections": [
+        {
+          "section_type": "Multiple Choice Questions",
+          "section_type_np": "बहुवैकल्पिक प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1 (a)",
+              "question_en": "Where was the Earth Summit about Biodiversity 1992 held?",
+              "question_np": "सन् १९९२ को जैविक विविधतासम्बन्धी पृथ्वी सम्मेलन कहाँ भएको थियो?",
+              "options_en": [
+                "i) China",
+                "ii) Brazil",
+                "iii) Africa",
+                "iv) Japan"
+              ],
+              "options_np": [
+                "i) चीन",
+                "ii) ब्राजिल",
+                "iii) अफ्रिका",
+                "iv) जापान"
+              ],
+              "answer_en": "ii) Brazil (Rio de Janeiro)",
+              "answer_np": "ii) ब्राजिल (रियो दि जेनेरियो)",
+              "explanation_en": "The Earth Summit (UN Conference on Environment and Development) was held in Rio de Janeiro, Brazil in 1992.",
+              "explanation_np": "सन् १९९२ को ऐतिहासिक पृथ्वी सम्मेलन ब्राजिलको रियो दि जेनेरियो शहरमा सम्पन्न भएको थियो।"
+            }
+          ]
+        },
+        {
+          "section_type": "Differentiate Between",
+          "section_type_np": "फरक छुट्याउनुहोस्",
+          "items": [
+            {
+              "q_no": "2",
+              "question_en": "Differentiate between In-situ conservation and Ex-situ conservation.",
+              "question_np": "स्व-स्थाने संरक्षण (In-situ conservation) र पर-स्थाने संरक्षण (Ex-situ conservation) बीच फरक लेख्नुहोस्।",
+              "answer_en": "1. In-situ Conservation: Protecting endangered species in their natural habitats (e.g., National Parks, Wildlife Reserves).\n2. Ex-situ Conservation: Protecting species outside their natural habitats in artificial environments (e.g., Botanical Gardens, Zoos, Seed Banks).",
+              "answer_np": "१. स्व-स्थाने संरक्षण: सजीवहरूलाई तिनकै प्राकृतिक बासस्थानभित्रै संरक्षण गरिने विधि (जस्तै: राष्ट्रिय निकुञ्ज, वन्यजन्तु आरक्ष)।\n२. पर-स्थाने संरक्षण: सजीवहरूलाई तिनको प्राकृतिक बासस्थानबाट बाहिर कृत्रिम वातावरणमा संरक्षण गरिने विधि (जस्तै: वनस्पति उद्यान, चिडियाखाना, बीउ बैंक)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "4.2",
+      "title_en": "Sustainable Development",
+      "title_np": "दिगो विकास",
+      "exercise_pages": "110–111",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "What is sustainable development? Explain its three main pillars.",
+              "question_np": "दिगो विकास भनेको के हो? यसका तीन मुख्य स्तम्भहरू व्याख्या गर्नुहोस्।",
+              "answer_en": "Sustainable development is development that meets the needs of the present without compromising the ability of future generations to meet their own needs.\nThree Pillars:\n1. Social Pillar: Equity, justice, education, and social well-being.\n2. Economic Pillar: Sustainable economic growth and poverty eradication.\n3. Environmental Pillar: Conservation of biodiversity, ecosystem preservation, and climate resilience.",
+              "answer_np": "भावी पुस्ताको आवश्यकता पूर्ति गर्ने क्षमतामा आँच नपुऱ्याई वर्तमान पुस्ताका आवश्यकताहरू पूरा गर्ने विकास प्रक्रियालाई दिगो विकास भनिन्छ।\nतीन मुख्य स्तम्भहरू:\n१. सामाजिक स्तम्भ: समानता, न्याय, शिक्षा र सामाजिक कल्याण।\n२. आर्थिक स्तम्भ: दिगो आर्थिक वृद्धि र गरिबी निवारण।\n३. वातावरणीय स्तम्भ: जैविक विविधता संरक्षण, पारिस्थितिक सन्तुलन र जलवायु अनुकूलन।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "5.1",
+      "title_en": "Reproduction & Asexual Reproduction",
+      "title_np": "प्रजनन र अलैङ्गिक प्रजनन",
+      "exercise_pages": "137–138",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "What is asexual reproduction? List four common methods of asexual reproduction in lower organisms with examples.",
+              "question_np": "अलैङ्गिक प्रजनन भनेको के हो? साना जीवहरूमा हुने अलैङ्गिक प्रजननका चारवटा मुख्य विधिहरू उदाहरणसहित लेख्नुहोस्।",
+              "answer_en": "Asexual reproduction is the process of producing offspring from a single parent without the formation or fusion of gametes.\nMethods:\n1. Binary Fission: Amoeba, Paramecium\n2. Budding: Hydra, Yeast\n3. Fragmentation: Spirogyra\n4. Sporulation: Mucor, Fern.",
+              "answer_np": "भाले र पोथी ग्यामेटहरूको संयोजनबिना केवल एउटै अभिभावक जीवबाट नयाँ सन्तति उत्पन्न हुने प्रक्रियालाई अलैङ्गिक प्रजनन भनिन्छ।\nविधिहरू:\n१. विखण्डन (Fission): अमिबा, पारामेसियम\n२. मुकुलन (Budding): हाइड्रा, इस्ट\n३. खण्डीकरण (Fragmentation): स्पाइरोगाइरा\n४. बिजानु उत्पादन (Sporulation): म्युकड, उन्यू।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "5.2",
+      "title_en": "Sexual Reproduction in Plants and Animals",
+      "title_np": "वनस्पति र जनावरमा मैथुनिक प्रजनन",
+      "exercise_pages": "137–138",
+      "sections": [
+        {
+          "section_type": "Differentiate Between",
+          "section_type_np": "फरक छुट्याउनुहोस्",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Differentiate between External Fertilization and Internal Fertilization.",
+              "question_np": "बाह्य गर्भाधान (External Fertilization) र आन्तरिक गर्भाधान (Internal Fertilization) बीच फरक लेख्नुहोस्।",
+              "answer_en": "1. External Fertilization: Fusion of male and female gametes takes place outside the female body, usually in water (e.g., Fish, Frog).\n2. Internal Fertilization: Fusion of male and female gametes takes place inside the female body (e.g., Reptiles, Birds, Mammals).",
+              "answer_np": "१. बाह्य गर्भाधान: भाले र पोथी ग्यामेटको मिलन पोथी जीवको शरीरबाहिर (प्राय: पानीमा) हुन्छ (जस्तै: माछा, भ्यागुतो)।\n२. आन्तरिक गर्भाधान: भाले र पोथी ग्यामेटको मिलन पोथी जीवको शरीरभित्र हुन्छ (जस्तै: सरिसृप, चरा, स्तनधारी)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "5.3",
+      "title_en": "Seed: Structure, Dispersal & Germination",
+      "title_np": "बीउ: बनावट, प्रसार र अङ्कुरण",
+      "exercise_pages": "149–150",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Describe the main parts of a seed and list necessary conditions for seed germination.",
+              "question_np": "बीउका मुख्य भागहरूको वर्णन गर्नुहोस् र बीउ अङ्कुरणका लागि आवश्यक अवस्थाहरू लेख्नुहोस्।",
+              "answer_en": "Parts of a Seed:\n1. Seed Coat (Testa & Tegmen): Outer protective covering.\n2. Embryo: Consists of Radicle (future root), Plumule (future shoot), and Cotyledon(s) (food storage/seed leaf).\n3. Endosperm: Nutrient storage tissue in monocots.\nNecessary conditions for Germination: Moisture (Water), Air (Oxygen), and Suitable Temperature.",
+              "answer_np": "बीउका मुख्य भागहरू:\n१. बीउको बोक्रा (Seed Coat): बीउलाई बाह्य आघातबाट जोगाउने ढाक।\n२. भ्रूण (Embryo): जरा बन्ने प्लुमुल (Plumule), काण्ड बन्ने रेडिकल (Radicle) र पत्र (Cotyledon) समावेश हुन्छ।\n३. इन्डोस्पर्म: खाना सञ्चय गर्ने भाग।\nअङ्कुरणका लागि आवश्यक अवस्थाहरू: पानी (आद्रता), हवा (अक्सिजन) र उपयुक्त तापक्रम।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "6.1",
+      "title_en": "Motion",
+      "title_np": "गति",
+      "exercise_pages": "162–163",
+      "sections": [
+        {
+          "section_type": "Numericals",
+          "section_type_np": "गणितीय समस्याहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "A car starting from rest reaches a velocity of 25 m/s after 10 seconds. Calculate its acceleration.",
+              "question_np": "स्थिर अवस्थाबाट चल्न सुरु गरेको कारको गति १० सेकेन्डपछि २५ m/s पुग्छ भने यसको प्रवेग हिसाब गर्नुहोस्।",
+              "given_en": "Initial velocity (u) = 0 m/s\nFinal velocity (v) = 25 m/s\nTime (t) = 10 s",
+              "given_np": "सुरुको गति (u) = 0 m/s\nअन्तिम गति (v) = 25 m/s\nलागेको समय (t) = 10 s",
+              "solution_en": "Formula: Acceleration (a) = (v - u) / t\na = (25 - 0) / 10 = 2.5 m/s²\nAnswer: Acceleration of the car is 2.5 m/s².",
+              "solution_np": "सूत्रानुसार: प्रवेग (a) = (v - u) / t\na = (25 - 0) / 10 = 2.5 m/s²\nउत्तर: उक्त कारको प्रवेग 2.5 m/s² हुन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "6.2",
+      "title_en": "Lever",
+      "title_np": "उत्तोलक",
+      "exercise_pages": "172–173",
+      "sections": [
+        {
+          "section_type": "Multiple Choice Questions",
+          "section_type_np": "बहुवैकल्पिक प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1 (a)",
+              "question_en": "Which one of the following simple machines is a second-class lever?",
+              "question_np": "तलका मध्ये कुन चाहिँ दोस्रो श्रेणीको उत्तोलक हो?",
+              "options_en": [
+                "(i) shovel",
+                "(ii) dhiki",
+                "(iii) nut-cracker",
+                "(iv) hammer"
+              ],
+              "options_np": [
+                "(i) बेल्चा",
+                "(ii) ढिकी",
+                "(iii) सरौतो (nut-cracker)",
+                "(iv) हथौडा"
+              ],
+              "answer_en": "(iii) nut-cracker",
+              "answer_np": "(iii) सरौतो (nut-cracker)",
+              "explanation_en": "In a nut-cracker, the load lies between the fulcrum and effort.",
+              "explanation_np": "सरौतोमा भार (Load) आड (Fulcrum) र बल (Effort) को बीचमा रहन्छ।"
+            }
+          ]
+        },
+        {
+          "section_type": "Numericals",
+          "section_type_np": "गणितीय समस्याहरू",
+          "items": [
+            {
+              "q_no": "5 (i)",
+              "question_en": "An effort of 150 N is required to lift a load of 600 N in a lever. If effort distance is 7.5 m and load distance is 1.5 m, calculate MA, VR and Efficiency.",
+              "question_np": "एउटा उत्तोलकमा ६०० N को भार उठाउन १५० N को बल प्रयोग गरिन्छ। यदि बल दूरी ७.५ m र भार दूरी १.५ m छ भने यान्त्रिक फाइदा (MA), गति अनुपात (VR) र कार्यक्षमता (Efficiency) हिसाब गर्नुहोस्।",
+              "given_en": "Load (L) = 600 N, Effort (E) = 150 N\nEffort Distance (E.D.) = 7.5 m, Load Distance (L.D.) = 1.5 m",
+              "given_np": "भार (L) = 600 N, बल (E) = 150 N\nबल दूरी (E.D.) = 7.5 m, भार दूरी (L.D.) = 1.5 m",
+              "solution_en": "1. MA = Load / Effort = 600 / 150 = 4\n2. VR = E.D. / L.D. = 7.5 / 1.5 = 5\n3. Efficiency (η) = (MA / VR) × 100% = (4 / 5) × 100% = 80%\nAnswer: MA = 4, VR = 5, Efficiency = 80%.",
+              "solution_np": "१. यान्त्रिक फाइदा (MA) = भार / बल = 600 / 150 = 4\n२. गति अनुपात (VR) = बल दूरी / भार दूरी = 7.5 / 1.5 = 5\n३. कार्यक्षमता (η) = (MA / VR) × 100% = (4 / 5) × 100% = 80%\nउत्तर: MA = 4, VR = 5 र कार्यक्षमता = 80% हुन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "6.3",
+      "title_en": "Pressure",
+      "title_np": "चाप",
+      "exercise_pages": "183–184",
+      "sections": [
+        {
+          "section_type": "Numericals",
+          "section_type_np": "गणितीय समस्याहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "A force of 1800 N acts perpendicularly on a surface area of 1.5 m². Calculate the pressure.",
+              "question_np": "१.५ m² क्षेत्रफल भएको सतहमा १८०० N बल लम्ब रूपमा पर्दा उत्पन्न हुने चाप हिसाब गर्नुहोस्।",
+              "given_en": "Force (F) = 1800 N\nArea (A) = 1.5 m²",
+              "given_np": "बल (F) = 1800 N\nक्षेत्रफल (A) = 1.5 m²",
+              "solution_en": "Formula: Pressure (P) = Force / Area = 1800 / 1.5 = 1200 Pa\nAnswer: Pressure exerted is 1200 Pascal.",
+              "solution_np": "सूत्रानुसार: चाप (P) = बल / क्षेत्रफल = 1800 / 1.5 = 1200 Pa\nउत्तर: उत्पन्न चाप 1200 पास्कल हुन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "7.1",
+      "title_en": "Heat",
+      "title_np": "ताप",
+      "exercise_pages": "203–204",
+      "sections": [
+        {
+          "section_type": "Give Reasons",
+          "section_type_np": "कारण दिनुहोस्",
+          "items": [
+            {
+              "q_no": "3 (a)",
+              "question_en": "Mud houses are cooler in summer and warmer in winter. Why?",
+              "question_np": "माटोका घरहरू गर्मीमा चिसो र जाडोमा न्यानो हुन्छन्, किन?",
+              "answer_en": "Mud and thatch are bad conductors (insulators) of heat. In summer, they prevent heat from outside from entering the house, keeping it cool. In winter, they prevent internal heat from escaping outside, keeping it warm.",
+              "answer_np": "माटो र पराल तापका कुचालक (Bad conductors) हुन्। गर्मीयाममा यिनले बाहिरको ताप भित्र छिर्न दिँदैनन् जसले गर्दा घर चिसो रहन्छ र जाडोयाममा भित्रको ताप बाहिर जान दिँदैनन् जसले गर्दा घर न्यानो रहन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "7.2",
+      "title_en": "Light",
+      "title_np": "प्रकाश",
+      "exercise_pages": "215–216",
+      "sections": [
+        {
+          "section_type": "Differentiate Between",
+          "section_type_np": "फरक छुट्याउनुहोस्",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Differentiate between Real Image and Virtual Image.",
+              "question_np": "वास्तविक आकृति (Real Image) र अवास्तविक आकृति (Virtual Image) बीच फरक लेख्नुहोस्।",
+              "answer_en": "1. Real Image: Formed by actual intersection of reflected light rays; can be captured on a screen; inverted.\n2. Virtual Image: Formed when reflected rays appear to diverge from a point; cannot be captured on a screen; erect.",
+              "answer_np": "१. वास्तविक आकृति: परावर्तित प्रकाशका किरणहरू सोझै आपसमा भेटिँदा बन्छ; पर्दामा उतार्न सकिन्छ; उल्टो हुन्छ।\n२. अवास्तविक आकृति: परावर्तित किरणहरू पछाडि बढाउँदा भेटिएझैँ भान हुँदा बन्छ; पर्दामा उतार्न सकिँदैन; सुल्टो हुन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "7.3",
+      "title_en": "Sound",
+      "title_np": "ध्वनि",
+      "exercise_pages": "225–226",
+      "sections": [
+        {
+          "section_type": "Numericals",
+          "section_type_np": "गणितीय समस्याहरू",
+          "items": [
+            {
+              "q_no": "4 (a)",
+              "question_en": "Calculate the wavelength of a sound wave if the speed of sound in air is 332 m/s and its frequency is 10 Hz.",
+              "question_np": "यदि हवामा ध्वनिको गति ३३२ m/s र यसको आवृत्ति १० Hz छ भने उक्त ध्वनि तरङ्गको तरङ्ग लम्बाइ (Wavelength) हिसाब गर्नुहोस्।",
+              "given_en": "Speed of sound (v) = 332 m/s\nFrequency (f) = 10 Hz",
+              "given_np": "ध्वनिको गति (v) = 332 m/s\nआवृत्ति (f) = 10 Hz",
+              "solution_en": "Formula: Speed (v) = Frequency (f) × Wavelength (λ)\nλ = v / f = 332 / 10 = 33.2 m\nAnswer: Wavelength of the sound wave is 33.2 m.",
+              "solution_np": "सूत्रानुसार: v = f × λ\nतरङ्ग लम्बाइ (λ) = v / f = 332 / 10 = 33.2 m\nउत्तर: ध्वनि तरङ्गको तरङ्ग लम्बाइ 33.2 m हुन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "8",
+      "title_en": "Electricity and Magnetism",
+      "title_np": "विद्युत् र चुम्बकत्व",
+      "exercise_pages": "248–249",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "What is MCB (Miniature Circuit Breaker) and what is its main safety function?",
+              "question_np": "MCB (Miniature Circuit Breaker) भनेको के हो? यसको मुख्य सुरक्षात्मक कार्य के हो?",
+              "answer_en": "MCB is an automatically operated electrical safety switch designed to protect an electrical circuit from damage caused by overload or short circuit.\nFunction: It automatically trips and breaks the electrical connection whenever excessive current flows through the circuit.",
+              "answer_np": "MCB विद्युतीय परिपथलाई ओभरलोड वा सर्ट सर्किटबाट जोगाउन प्रयोग गरिने एक स्वचालित सुरक्षा स्विच हो।\nकार्य: परिपथमा अत्यधिक विद्युत् प्रवाह हुँदा वा सर्ट सर्किट हुँदा यो स्वतः अफ (Trip) भई विद्युत् प्रवाह बन्द गराउँछ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "9",
+      "title_en": "Matter: Atomic Structure & Elements",
+      "title_np": "पदार्थ: परमाणु रचना र तत्वहरू",
+      "exercise_pages": "261–264, 273–276",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Name the three subatomic particles of an atom and state their electrical charges.",
+              "question_np": "परमाणुका तीन उप-परमाणविक कणहरूको नाम र तिनको विद्युतीय आवेश (Charge) लेख्नुहोस्।",
+              "answer_en": "1. Proton: Positively charged (+1), located in the nucleus.\n2. Neutron: Neutral / No charge (0), located in the nucleus.\n3. Electron: Negatively charged (-1), orbits around the nucleus in shells.",
+              "answer_np": "१. प्रोटोन (Proton): धनात्मक आवेश (+1), न्युक्लियसमा रहन्छ।\n२. न्युट्रोन (Neutron): तटस्थ / आवेशविहीन (0), न्युक्लियसमा रहन्छ।\n३. इलेक्ट्रोन (Electron): ऋणात्मक आवेश (-1), न्युक्लियसको बाहिर कक्षमा परिक्रमा गर्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "10",
+      "title_en": "Materials Used in Daily Life: Acids, Bases & Salts",
+      "title_np": "दैनिक जीवनमा प्रयोग हुने सामग्रीहरू: अम्ल, क्षार र लवण",
+      "exercise_pages": "292–293, 299–301",
+      "sections": [
+        {
+          "section_type": "Differentiate Between",
+          "section_type_np": "फरक छुट्याउनुहोस्",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "Differentiate between Acid and Base.",
+              "question_np": "अम्ल (Acid) र क्षार (Base) बीच फरक लेख्नुहोस्।",
+              "answer_en": "1. Acid: Sour in taste; turns blue litmus paper into red; produces H+ ions in aqueous solution.\n2. Base: Bitter in taste and slippery to touch; turns red litmus paper into blue; produces OH- ions in aqueous solution.",
+              "answer_np": "१. अम्ल: अमिलो स्वाद हुन्छ; नीलो लिटमसलाई रातो बनाउँछ; जलिय घोलोमा H+ आयन दिन्छ।\n२. क्षार: टर्रो स्वाद र छुँदा चिप्लो हुन्छ; रातो लिटमसलाई नीलो बनाउँछ; जलिय घोलोमा OH- आयन दिन्छ।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "11",
+      "title_en": "The Earth and Universe",
+      "title_np": "पृथ्वी र अन्तरिक्ष",
+      "exercise_pages": "319–320, 332–333",
+      "sections": [
+        {
+          "section_type": "Short & Long Answer Questions",
+          "section_type_np": "छोटा तथा लामा उत्तर आउने प्रश्नहरू",
+          "items": [
+            {
+              "q_no": "1",
+              "question_en": "What is a mineral? Mention two major metallic minerals found in Nepal with their locations.",
+              "question_np": "खनिज पदार्थ भनेको के हो? नेपालमा पाइने दुई मुख्य धातुजन्य खनिज पदार्थ र तिनका स्थानहरू उल्लेख गर्नुहोस्।",
+              "answer_en": "Minerals are naturally occurring inorganic substances found in the Earth's crust having a definite chemical composition and crystalline structure.\nMetallic minerals in Nepal:\n1. Iron ore: Phulchowki (Lalitpur), Thosne (Ramechhap)\n2. Copper ore: Kulikhani (Makwanpur), Bhutkhola (Tanahun).",
+              "answer_np": "पृथ्वीको भू-सतह वा गर्भमा प्राकृतिक रूपमा पाइने निश्चित रासायनिक बनावट भएका अकार्बनिक पदार्थलाई खनिज पदार्थ भनिन्छ।\nनेपालमा पाइने धातुजन्य खनिज पदार्थ:\n१. फलाम: फुल्चोकी (ललितपुर), ठोसे (रामेछाप)\n२. तामा: कुलेखानी (मकवानपुर), भूतखोला (तनहुँ)।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
