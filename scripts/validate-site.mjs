@@ -35,11 +35,11 @@ for (const page of pages) {
     if (resolved && !(await exists(resolved))) errors.push(`${page}: missing local link or asset "${target}"`);
   }
   for (const match of html.matchAll(/href=["']#([^"']+)["']/gi)) {
-    if (!new RegExp(`\\bid=["']${match[1]}["']`).test(html)) {
+    if (!new RegExp(`\bid=["']${match[1]}["']`).test(html)) {
       errors.push(`${page}: fragment "#${match[1]}" has no matching element`);
     }
   }
-  if (!/<main\\b[^>]*id=["']main-content["']/.test(html)) errors.push(`${page}: missing main-content landmark`);
+  if (!/<main\b[^>]*id=["']main-content["']/.test(html)) errors.push(`${page}: missing main-content landmark`);
 }
 
 const jsFiles = [
@@ -50,7 +50,7 @@ const jsFiles = [
 ];
 for (const jsFile of jsFiles) {
   const source = await readFile(path.join(root, jsFile), 'utf8');
-  for (const match of source.matchAll(/fetch\\(\\s*["']([^"']+)["']/g)) {
+  for (const match of source.matchAll(/fetch\(\\s*["']([^"']+)["']/g)) {
     const target = path.resolve(root, path.dirname(jsFile), match[1]);
     if (!(await exists(target))) errors.push(`${jsFile}: fetch target does not exist "${match[1]}"`);
   }
