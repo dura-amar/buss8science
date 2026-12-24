@@ -1,942 +1,942 @@
 {
-  "source": "CDC Grade 8 Science and Technology, English edition",
-  "note": "Titles are short summaries. simulation_candidate is a first-pass suggestion.",
-  "chapters": [
+ "source": "CDC Grade 8 Science and Technology, English edition",
+ "note": "Titles are short summaries. simulation_candidate is a first-pass suggestion.",
+ "chapters": [
+  {
+   "unit": "1",
+   "title_en": "Scientific Learning",
+   "items": [
     {
-      "unit": "1",
-      "title_en": "Scientific Learning",
-      "items": [
-        {
-          "number": "1.1",
-          "type": "experiment",
-          "title_en": "Observing the structure of bread fungus",
-          "simulation_candidate": true
-        },
-        {
-          "number": "1.2",
-          "type": "activity",
-          "title_en": "Report on permanent slides of amoeba, paramecium and euglena",
-          "simulation_candidate": true
-        },
-        {
-          "number": "1.3",
-          "type": "experiment",
-          "title_en": "Testing acids, bases and salts with indicators",
-          "simulation_candidate": true
-        },
-        {
-          "number": "1.4",
-          "type": "experiment",
-          "title_en": "Acid + base gives salt and water",
-          "simulation_candidate": true
-        },
-        {
-          "number": "1.5",
-          "type": "activity",
-          "title_en": "Laboratory safety precautions chart",
-          "simulation_candidate": false
-        },
-        {
-          "number": "1.6",
-          "type": "experiment",
-          "title_en": "Factors affecting the growth of algae",
-          "simulation_candidate": true
-        },
-        {
-          "number": "1.7",
-          "type": "experiment",
-          "title_en": "Which absorbs more heat, white or black?",
-          "simulation_candidate": true
-        },
-        {
-          "number": "1.8",
-          "type": "activity",
-          "title_en": "Survey on solid waste management",
-          "simulation_candidate": false
-        },
-        {
-          "number": "1.9",
-          "type": "activity",
-          "title_en": "Survey on food preservation methods",
-          "simulation_candidate": false
-        }
-      ]
+     "number": "1.1",
+     "type": "experiment",
+     "title_en": "Observing the structure of bread fungus",
+     "simulation_candidate": true
     },
     {
-      "unit": "2",
-      "title_en": "Information & Communication Technology",
-      "items": [
-        {
-          "number": "2.1",
-          "type": "activity",
-          "title_en": "ICT devices used daily and their uses",
-          "simulation_candidate": false
-        },
-        {
-          "number": "2.2",
-          "type": "activity",
-          "title_en": "Watching cash withdrawal at an ATM",
-          "simulation_candidate": true
-        },
-        {
-          "number": "2.3",
-          "type": "activity",
-          "title_en": "Making a photocopy",
-          "simulation_candidate": false
-        },
-        {
-          "number": null,
-          "type": "activity",
-          "title_en": "Scanning a document",
-          "simulation_candidate": false
-        },
-        {
-          "number": "2.4",
-          "type": "activity",
-          "title_en": "Making and printing a bio-data in Word",
-          "simulation_candidate": false
-        },
-        {
-          "number": "2.5",
-          "type": "activity",
-          "title_en": "Identifying parts of a TV set-top box",
-          "simulation_candidate": false
-        },
-        {
-          "number": "2.6",
-          "type": "activity",
-          "title_en": "Finding the CDC website with a search engine",
-          "simulation_candidate": true
-        },
-        {
-          "number": "2.7",
-          "type": "activity",
-          "title_en": "Browsing www.moecdc.gov.np",
-          "simulation_candidate": true
-        },
-        {
-          "number": "2.8",
-          "type": "activity",
-          "title_en": "Writing an article on a blog",
-          "simulation_candidate": false
-        },
-        {
-          "number": "2.9",
-          "type": "activity",
-          "title_en": "Searching \"NCED Virtual\" on YouTube",
-          "simulation_candidate": false
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Group discussion on social media dangers and benefits",
-          "simulation_candidate": false
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Cybercrimes in society",
-          "simulation_candidate": false
-        },
-        {
-          "number": "2.10",
-          "type": "activity",
-          "title_en": "Dos and don'ts of computer use",
-          "simulation_candidate": false
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Computer and internet offences and penalties",
-          "simulation_candidate": false
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Presentation on virtual reality in Nepal",
-          "simulation_candidate": false
-        }
-      ]
+     "number": "1.2",
+     "type": "activity",
+     "title_en": "Report on permanent slides of amoeba, paramecium and euglena",
+     "simulation_candidate": true
     },
     {
-      "unit": "3.1",
-      "title_en": "Cell",
-      "items": [
-        {
-          "number": "3.1",
-          "type": "experiment",
-          "title_en": "Slices of a water hyacinth petiole under a microscope",
-          "simulation_candidate": true
-        },
-        {
-          "number": "3.2",
-          "type": "experiment",
-          "title_en": "Temporary slide of onion cells",
-          "simulation_candidate": true
-        },
-        {
-          "number": "3.3",
-          "type": "experiment",
-          "title_en": "Temporary slide of cheek cells",
-          "simulation_candidate": true
-        },
-        {
-          "number": "3.4",
-          "type": "experiment",
-          "title_en": "Models of animal and plant cells",
-          "simulation_candidate": true
-        },
-        {
-          "number": "3.5",
-          "type": "activity",
-          "title_en": "Drawing a cell from a permanent slide",
-          "simulation_candidate": true
-        },
-        {
-          "number": "3.6",
-          "type": "activity",
-          "title_en": "Comparing plant and animal cell slides in groups",
-          "simulation_candidate": true
-        }
-      ]
+     "number": "1.3",
+     "type": "experiment",
+     "title_en": "Testing acids, bases and salts with indicators",
+     "simulation_candidate": true
     },
     {
-      "unit": "3.2",
-      "title_en": "Classification of Living Beings & Microorganisms",
-      "items": [
-        {
-          "number": "3.7",
-          "type": "activity",
-          "title_en": "Classifying 20 organisms (two and five kingdom systems)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "3.8",
-          "type": "activity",
-          "title_en": "Changes in a broken egg left in a beaker",
-          "simulation_candidate": false
-        },
-        {
-          "number": "3.9",
-          "type": "activity",
-          "title_en": "Presentation on microorganisms",
-          "simulation_candidate": false
-        },
-        {
-          "number": "3.10",
-          "type": "experiment",
-          "title_en": "Temporary slide of mucor",
-          "simulation_candidate": true
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Community awareness on epidemics and pandemics",
-          "simulation_candidate": false
-        }
-      ]
+     "number": "1.4",
+     "type": "experiment",
+     "title_en": "Acid + base gives salt and water",
+     "simulation_candidate": true
     },
     {
-      "unit": "4.1",
-      "title_en": "Biodiversity",
-      "items": [
-        {
-          "number": "4.1",
-          "type": "experiment",
-          "title_en": "Biodiversity of grassland (square plot survey)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "4.2",
-          "type": "activity",
-          "title_en": "Visit to a biodiversity-rich place",
-          "simulation_candidate": false
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Report on a protected area or safari park",
-          "simulation_candidate": false
-        }
-      ]
+     "number": "1.5",
+     "type": "activity",
+     "title_en": "Laboratory safety precautions chart",
+     "simulation_candidate": false
     },
     {
-      "unit": "4.2",
-      "title_en": "Sustainable Development",
-      "items": [
-        {
-          "number": "4.3",
-          "type": "experiment",
-          "title_en": "Model of a clean, green, well-managed village",
-          "simulation_candidate": true
-        },
-        {
-          "number": "4.4",
-          "type": "activity",
-          "title_en": "Essay on sustainable development",
-          "simulation_candidate": false
-        }
-      ]
+     "number": "1.6",
+     "type": "experiment",
+     "title_en": "Factors affecting the growth of algae",
+     "simulation_candidate": true
     },
     {
-      "unit": "5.1",
-      "title_en": "Asexual Reproduction",
-      "items": [
-        {
-          "number": "5.1",
-          "type": "project",
-          "title_en": "Reproduction in five organisms around you",
-          "simulation_candidate": false
-        },
-        {
-          "number": "5.1",
-          "type": "activity",
-          "title_en": "Binary and multiple fission slides",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.2",
-          "type": "experiment",
-          "title_en": "Spores of a fern",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.3",
-          "type": "activity",
-          "title_en": "Video on plant grafting",
-          "simulation_candidate": false
-        },
-        {
-          "number": "5.4",
-          "type": "activity",
-          "title_en": "Propagating a rose by cutting",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.5",
-          "type": "experiment",
-          "title_en": "Grafting a fruit plant",
-          "simulation_candidate": true
-        }
-      ]
+     "number": "1.7",
+     "type": "experiment",
+     "title_en": "Which absorbs more heat, white or black?",
+     "simulation_candidate": true
     },
     {
-      "unit": "5.2",
-      "title_en": "Sexual Reproduction",
-      "items": [
-        {
-          "number": "5.6",
-          "type": "experiment",
-          "title_en": "Pollen grains under a microscope",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.4",
-          "type": "project",
-          "title_en": "Observing insect pollination",
-          "simulation_candidate": false
-        },
-        {
-          "number": "5.7",
-          "type": "activity",
-          "title_en": "Video on pollination",
-          "simulation_candidate": false
-        },
-        {
-          "number": "5.8",
-          "type": "experiment",
-          "title_en": "Germination of pollen grains on the stigma",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.9",
-          "type": "experiment",
-          "title_en": "Eggs of a frog",
-          "simulation_candidate": true
-        }
-      ]
+     "number": "1.8",
+     "type": "activity",
+     "title_en": "Survey on solid waste management",
+     "simulation_candidate": false
     },
     {
-      "unit": "5.3",
-      "title_en": "Seed",
-      "items": [
-        {
-          "number": "5.10",
-          "type": "activity",
-          "title_en": "Dispersal methods of ten seeds",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.11",
-          "type": "experiment",
-          "title_en": "Internal structure of a soybean seed",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.12",
-          "type": "experiment",
-          "title_en": "Germination of seeds",
-          "simulation_candidate": true
-        },
-        {
-          "number": "5.13",
-          "type": "experiment",
-          "title_en": "Effect of water on germination",
-          "simulation_candidate": true
-        }
-      ]
-    },
-    {
-      "unit": "6.1",
-      "title_en": "Motion",
-      "items": [
-        {
-          "number": "6.1",
-          "type": "activity",
-          "title_en": "Distance, time and speed from home to school",
-          "simulation_candidate": true
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Two friends running in opposite directions (200 m)",
-          "simulation_candidate": true
-        }
-      ]
-    },
-    {
-      "unit": "6.2",
-      "title_en": "Lever",
-      "items": [
-        {
-          "number": "6.2",
-          "type": "activity",
-          "title_en": "Classifying levers from pictures",
-          "simulation_candidate": true
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Collecting and classifying everyday levers",
-          "simulation_candidate": false
-        },
-        {
-          "number": "6.3",
-          "type": "activity",
-          "title_en": "Balancing a scale: the lever principle",
-          "simulation_candidate": true
-        }
-      ]
-    },
-    {
-      "unit": "6.3",
-      "title_en": "Pressure",
-      "items": [
-        {
-          "number": "6.4",
-          "type": "activity",
-          "title_en": "Pen tip vs pen back on the wrist",
-          "simulation_candidate": true
-        },
-        {
-          "number": "6.5",
-          "type": "activity",
-          "title_en": "Brick on foam: area and pressure",
-          "simulation_candidate": true
-        },
-        {
-          "number": "6.6",
-          "type": "activity",
-          "title_en": "Water jets from holes at different heights",
-          "simulation_candidate": true
-        },
-        {
-          "number": "6.7",
-          "type": "activity",
-          "title_en": "Cardboard held under an inverted glass of water",
-          "simulation_candidate": true
-        },
-        {
-          "number": "6.8",
-          "type": "activity",
-          "title_en": "Crushing a tin can with air pressure",
-          "simulation_candidate": true
-        },
-        {
-          "number": "6.9",
-          "type": "activity",
-          "title_en": "Measuring lung pressure with a manometer",
-          "simulation_candidate": true
-        },
-        {
-          "number": "6.10",
-          "type": "activity",
-          "title_en": "Liquid pressure with a funnel and U-tube",
-          "simulation_candidate": true
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Instruments that use atmospheric pressure",
-          "simulation_candidate": false
-        }
-      ]
-    },
-    {
-      "unit": "7.1",
-      "title_en": "Heat",
-      "items": [
-        {
-          "number": "7.1",
-          "type": "activity",
-          "title_en": "Conduction: wax and pin on a heated rod",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.1",
-          "type": "project",
-          "title_en": "Passing a stone along a line (modes of heat transfer)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.2",
-          "type": "project",
-          "title_en": "Daily materials that rely on conduction",
-          "simulation_candidate": false
-        },
-        {
-          "number": "7.3",
-          "type": "activity",
-          "title_en": "Convection in water with red ink",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.4",
-          "type": "activity",
-          "title_en": "Rainfall through natural convection",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.3",
-          "type": "project",
-          "title_en": "Hot-air balloon and convection",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.5",
-          "type": "activity",
-          "title_en": "Ripples from a stone thrown into water",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.6",
-          "type": "activity",
-          "title_en": "Heat radiation in white, black and golden boxes",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.7",
-          "type": "activity",
-          "title_en": "Looking inside a thermos",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.8",
-          "type": "experiment",
-          "title_en": "Model of an artificial greenhouse",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.4",
-          "type": "project",
-          "title_en": "Building a small greenhouse (tunnel)",
-          "simulation_candidate": false
-        }
-      ]
-    },
-    {
-      "unit": "7.2",
-      "title_en": "Light",
-      "items": [
-        {
-          "number": "7.10",
-          "type": "activity",
-          "title_en": "Flashlight and its concave mirror",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.5",
-          "type": "project",
-          "title_en": "Mirrors used in street lights",
-          "simulation_candidate": false
-        },
-        {
-          "number": "7.11",
-          "type": "activity",
-          "title_en": "Focal length of a concave mirror",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.12",
-          "type": "activity",
-          "title_en": "Drawing a ray diagram for a concave mirror",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.6",
-          "type": "project",
-          "title_en": "Devices with concave or convex mirrors",
-          "simulation_candidate": false
-        }
-      ]
-    },
-    {
-      "unit": "7.3",
-      "title_en": "Sound",
-      "items": [
-        {
-          "number": "7.13",
-          "type": "activity",
-          "title_en": "Vibrations of a tuning fork",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.7",
-          "type": "project",
-          "title_en": "Visit to see an ultrasound (USG) machine",
-          "simulation_candidate": false
-        },
-        {
-          "number": "7.8",
-          "type": "activity",
-          "title_en": "Loudness of different animal sounds (number repeats in the book)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "7.9",
-          "type": "project",
-          "title_en": "Noise pollution in your area",
-          "simulation_candidate": false
-        }
-      ]
-    },
-    {
-      "unit": "8",
-      "title_en": "Electricity and Magnetism",
-      "items": [
-        {
-          "number": "8.1",
-          "type": "experiment",
-          "title_en": "Properties of bar magnets",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.1",
-          "type": "project",
-          "title_en": "Magnetic and non-magnetic materials",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.2",
-          "type": "experiment",
-          "title_en": "Making an electromagnet",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.2",
-          "type": "project",
-          "title_en": "Chart on molecular magnets",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.3",
-          "type": "experiment",
-          "title_en": "Demagnetising a permanent magnet",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.4",
-          "type": "experiment",
-          "title_en": "Navigating with a magnetic compass",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.3",
-          "type": "project",
-          "title_en": "Finding directions with a compass app",
-          "simulation_candidate": false
-        },
-        {
-          "number": "8.4",
-          "type": "project",
-          "title_en": "Electrical devices used at school",
-          "simulation_candidate": false
-        },
-        {
-          "number": "8.5",
-          "type": "project",
-          "title_en": "Identifying live, neutral and earth wires",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.5",
-          "type": "experiment",
-          "title_en": "Wiring a plug",
-          "simulation_candidate": true
-        },
-        {
-          "number": "8.6",
-          "type": "experiment",
-          "title_en": "Building a lamp circuit",
-          "simulation_candidate": true
-        }
-      ]
-    },
-    {
-      "unit": "9",
-      "title_en": "Matter",
-      "items": [
-        {
-          "number": "9.1",
-          "type": "activity",
-          "title_en": "Matching element symbols and atomic numbers",
-          "simulation_candidate": false
-        },
-        {
-          "number": "9.2",
-          "type": "activity",
-          "title_en": "Parts of an atom (picture discussion)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.1",
-          "type": "project",
-          "title_en": "Atomic models of five elements",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.3",
-          "type": "activity",
-          "title_en": "Electronic configuration and valency table",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.4",
-          "type": "activity",
-          "title_en": "Comparing atomic structures",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.5",
-          "type": "activity",
-          "title_en": "Classifying 20 everyday objects",
-          "simulation_candidate": false
-        },
-        {
-          "number": "9.6",
-          "type": "activity",
-          "title_en": "Making a periodic table with element cards",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.7",
-          "type": "activity",
-          "title_en": "Students as elements in a floor periodic table",
-          "simulation_candidate": false
-        },
-        {
-          "number": "9.8",
-          "type": "activity",
-          "title_en": "Atomic structures of Group 1 elements",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.9",
-          "type": "activity",
-          "title_en": "Atomic structures of Period 3 elements",
-          "simulation_candidate": true
-        },
-        {
-          "number": "9.2",
-          "type": "project",
-          "title_en": "Model of the modern periodic table",
-          "simulation_candidate": true
-        }
-      ]
-    },
-    {
-      "unit": "10",
-      "title_en": "Materials Used in Daily Life",
-      "items": [
-        {
-          "number": "10.1",
-          "type": "activity",
-          "title_en": "Listing sour foods",
-          "simulation_candidate": false
-        },
-        {
-          "number": "10.2",
-          "type": "activity",
-          "title_en": "Matching acids with their sources",
-          "simulation_candidate": false
-        },
-        {
-          "number": "10.3",
-          "type": "activity",
-          "title_en": "Properties of lemon juice (acid)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.4",
-          "type": "experiment",
-          "title_en": "Reaction of a metal with dilute acid",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.5",
-          "type": "experiment",
-          "title_en": "Reaction of acid with a metal carbonate",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.6",
-          "type": "experiment",
-          "title_en": "Reaction between acid and base",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.7",
-          "type": "activity",
-          "title_en": "Vinegar as a food preservative",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.8",
-          "type": "activity",
-          "title_en": "Properties of ash water (base)",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.9",
-          "type": "experiment",
-          "title_en": "Reaction of a base with an ammonium salt",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.10",
-          "type": "activity",
-          "title_en": "Properties of table salt or copper sulphate",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.11",
-          "type": "experiment",
-          "title_en": "Metal displacement: iron and copper sulphate",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.12",
-          "type": "activity",
-          "title_en": "Testing rainwater with litmus",
-          "simulation_candidate": true
-        },
-        {
-          "number": null,
-          "type": "project",
-          "title_en": "Poster on preventing acid rain",
-          "simulation_candidate": false
-        },
-        {
-          "number": "10.13",
-          "type": "activity",
-          "title_en": "Soap lather test for hard water",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.14",
-          "type": "experiment",
-          "title_en": "Removing temporary hardness of water",
-          "simulation_candidate": true
-        },
-        {
-          "number": "10.15",
-          "type": "activity",
-          "title_en": "Pure metal and alloy items in the kitchen",
-          "simulation_candidate": false
-        },
-        {
-          "number": "10.16",
-          "type": "activity",
-          "title_en": "Steel, brass and bronze items at home",
-          "simulation_candidate": false
-        }
-      ]
-    },
-    {
-      "unit": "11",
-      "title_en": "The Earth & Universe",
-      "items": [
-        {
-          "number": "11.1",
-          "type": "project",
-          "title_en": "Photographing natural minerals",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.1",
-          "type": "activity",
-          "title_en": "Table of mineral properties",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.2",
-          "type": "project",
-          "title_en": "Minerals used traditionally in the community",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.2",
-          "type": "experiment",
-          "title_en": "Model of the nebular hypothesis",
-          "simulation_candidate": true
-        },
-        {
-          "number": "11.3",
-          "type": "project",
-          "title_en": "Chart on the Big Bang scientists",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.3",
-          "type": "experiment",
-          "title_en": "Model of an asteroid",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.4",
-          "type": "project",
-          "title_en": "Presentation on asteroids, comets and meteors",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.4",
-          "type": "activity",
-          "title_en": "Visit to an observatory or planetarium",
-          "simulation_candidate": false
-        },
-        {
-          "number": "11.5",
-          "type": "project",
-          "title_en": "Virtual tour of the sky",
-          "simulation_candidate": true
-        },
-        {
-          "number": "11.5",
-          "type": "activity",
-          "title_en": "Night-sky observation",
-          "simulation_candidate": true
-        }
-      ]
+     "number": "1.9",
+     "type": "activity",
+     "title_en": "Survey on food preservation methods",
+     "simulation_candidate": false
     }
-  ]
+   ]
+  },
+  {
+   "unit": "2",
+   "title_en": "Information & Communication Technology",
+   "items": [
+    {
+     "number": "2.1",
+     "type": "activity",
+     "title_en": "ICT devices used daily and their uses",
+     "simulation_candidate": false
+    },
+    {
+     "number": "2.2",
+     "type": "activity",
+     "title_en": "Watching cash withdrawal at an ATM",
+     "simulation_candidate": true
+    },
+    {
+     "number": "2.3",
+     "type": "activity",
+     "title_en": "Making a photocopy",
+     "simulation_candidate": false
+    },
+    {
+     "number": null,
+     "type": "activity",
+     "title_en": "Scanning a document",
+     "simulation_candidate": false
+    },
+    {
+     "number": "2.4",
+     "type": "activity",
+     "title_en": "Making and printing a bio-data in Word",
+     "simulation_candidate": false
+    },
+    {
+     "number": "2.5",
+     "type": "activity",
+     "title_en": "Identifying parts of a TV set-top box",
+     "simulation_candidate": false
+    },
+    {
+     "number": "2.6",
+     "type": "activity",
+     "title_en": "Finding the CDC website with a search engine",
+     "simulation_candidate": true
+    },
+    {
+     "number": "2.7",
+     "type": "activity",
+     "title_en": "Browsing www.moecdc.gov.np",
+     "simulation_candidate": true
+    },
+    {
+     "number": "2.8",
+     "type": "activity",
+     "title_en": "Writing an article on a blog",
+     "simulation_candidate": false
+    },
+    {
+     "number": "2.9",
+     "type": "activity",
+     "title_en": "Searching \"NCED Virtual\" on YouTube",
+     "simulation_candidate": false
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Group discussion on social media dangers and benefits",
+     "simulation_candidate": false
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Cybercrimes in society",
+     "simulation_candidate": false
+    },
+    {
+     "number": "2.10",
+     "type": "activity",
+     "title_en": "Dos and don'ts of computer use",
+     "simulation_candidate": false
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Computer and internet offences and penalties",
+     "simulation_candidate": false
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Presentation on virtual reality in Nepal",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "3.1",
+   "title_en": "Cell",
+   "items": [
+    {
+     "number": "3.1",
+     "type": "experiment",
+     "title_en": "Slices of a water hyacinth petiole under a microscope",
+     "simulation_candidate": true
+    },
+    {
+     "number": "3.2",
+     "type": "experiment",
+     "title_en": "Temporary slide of onion cells",
+     "simulation_candidate": true
+    },
+    {
+     "number": "3.3",
+     "type": "experiment",
+     "title_en": "Temporary slide of cheek cells",
+     "simulation_candidate": true
+    },
+    {
+     "number": "3.4",
+     "type": "experiment",
+     "title_en": "Models of animal and plant cells",
+     "simulation_candidate": true
+    },
+    {
+     "number": "3.5",
+     "type": "activity",
+     "title_en": "Drawing a cell from a permanent slide",
+     "simulation_candidate": true
+    },
+    {
+     "number": "3.6",
+     "type": "activity",
+     "title_en": "Comparing plant and animal cell slides in groups",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "3.2",
+   "title_en": "Classification of Living Beings & Microorganisms",
+   "items": [
+    {
+     "number": "3.7",
+     "type": "activity",
+     "title_en": "Classifying 20 organisms (two and five kingdom systems)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "3.8",
+     "type": "activity",
+     "title_en": "Changes in a broken egg left in a beaker",
+     "simulation_candidate": false
+    },
+    {
+     "number": "3.9",
+     "type": "activity",
+     "title_en": "Presentation on microorganisms",
+     "simulation_candidate": false
+    },
+    {
+     "number": "3.10",
+     "type": "experiment",
+     "title_en": "Temporary slide of mucor",
+     "simulation_candidate": true
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Community awareness on epidemics and pandemics",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "4.1",
+   "title_en": "Biodiversity",
+   "items": [
+    {
+     "number": "4.1",
+     "type": "experiment",
+     "title_en": "Biodiversity of grassland (square plot survey)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "4.2",
+     "type": "activity",
+     "title_en": "Visit to a biodiversity-rich place",
+     "simulation_candidate": false
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Report on a protected area or safari park",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "4.2",
+   "title_en": "Sustainable Development",
+   "items": [
+    {
+     "number": "4.3",
+     "type": "experiment",
+     "title_en": "Model of a clean, green, well-managed village",
+     "simulation_candidate": true
+    },
+    {
+     "number": "4.4",
+     "type": "activity",
+     "title_en": "Essay on sustainable development",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "5.1",
+   "title_en": "Asexual Reproduction",
+   "items": [
+    {
+     "number": "5.1",
+     "type": "project",
+     "title_en": "Reproduction in five organisms around you",
+     "simulation_candidate": false
+    },
+    {
+     "number": "5.1",
+     "type": "activity",
+     "title_en": "Binary and multiple fission slides",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.2",
+     "type": "experiment",
+     "title_en": "Spores of a fern",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.3",
+     "type": "activity",
+     "title_en": "Video on plant grafting",
+     "simulation_candidate": false
+    },
+    {
+     "number": "5.4",
+     "type": "activity",
+     "title_en": "Propagating a rose by cutting",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.5",
+     "type": "experiment",
+     "title_en": "Grafting a fruit plant",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "5.2",
+   "title_en": "Sexual Reproduction",
+   "items": [
+    {
+     "number": "5.6",
+     "type": "experiment",
+     "title_en": "Pollen grains under a microscope",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.4",
+     "type": "project",
+     "title_en": "Observing insect pollination",
+     "simulation_candidate": false
+    },
+    {
+     "number": "5.7",
+     "type": "activity",
+     "title_en": "Video on pollination",
+     "simulation_candidate": false
+    },
+    {
+     "number": "5.8",
+     "type": "experiment",
+     "title_en": "Germination of pollen grains on the stigma",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.9",
+     "type": "experiment",
+     "title_en": "Eggs of a frog",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "5.3",
+   "title_en": "Seed",
+   "items": [
+    {
+     "number": "5.10",
+     "type": "activity",
+     "title_en": "Dispersal methods of ten seeds",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.11",
+     "type": "experiment",
+     "title_en": "Internal structure of a soybean seed",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.12",
+     "type": "experiment",
+     "title_en": "Germination of seeds",
+     "simulation_candidate": true
+    },
+    {
+     "number": "5.13",
+     "type": "experiment",
+     "title_en": "Effect of water on germination",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "6.1",
+   "title_en": "Motion",
+   "items": [
+    {
+     "number": "6.1",
+     "type": "activity",
+     "title_en": "Distance, time and speed from home to school",
+     "simulation_candidate": true
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Two friends running in opposite directions (200 m)",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "6.2",
+   "title_en": "Lever",
+   "items": [
+    {
+     "number": "6.2",
+     "type": "activity",
+     "title_en": "Classifying levers from pictures",
+     "simulation_candidate": true
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Collecting and classifying everyday levers",
+     "simulation_candidate": false
+    },
+    {
+     "number": "6.3",
+     "type": "activity",
+     "title_en": "Balancing a scale: the lever principle",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "6.3",
+   "title_en": "Pressure",
+   "items": [
+    {
+     "number": "6.4",
+     "type": "activity",
+     "title_en": "Pen tip vs pen back on the wrist",
+     "simulation_candidate": true
+    },
+    {
+     "number": "6.5",
+     "type": "activity",
+     "title_en": "Brick on foam: area and pressure",
+     "simulation_candidate": true
+    },
+    {
+     "number": "6.6",
+     "type": "activity",
+     "title_en": "Water jets from holes at different heights",
+     "simulation_candidate": true
+    },
+    {
+     "number": "6.7",
+     "type": "activity",
+     "title_en": "Cardboard held under an inverted glass of water",
+     "simulation_candidate": true
+    },
+    {
+     "number": "6.8",
+     "type": "activity",
+     "title_en": "Crushing a tin can with air pressure",
+     "simulation_candidate": true
+    },
+    {
+     "number": "6.9",
+     "type": "activity",
+     "title_en": "Measuring lung pressure with a manometer",
+     "simulation_candidate": true
+    },
+    {
+     "number": "6.10",
+     "type": "activity",
+     "title_en": "Liquid pressure with a funnel and U-tube",
+     "simulation_candidate": true
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Instruments that use atmospheric pressure",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "7.1",
+   "title_en": "Heat",
+   "items": [
+    {
+     "number": "7.1",
+     "type": "activity",
+     "title_en": "Conduction: wax and pin on a heated rod",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.1",
+     "type": "project",
+     "title_en": "Passing a stone along a line (modes of heat transfer)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.2",
+     "type": "project",
+     "title_en": "Daily materials that rely on conduction",
+     "simulation_candidate": false
+    },
+    {
+     "number": "7.3",
+     "type": "activity",
+     "title_en": "Convection in water with red ink",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.4",
+     "type": "activity",
+     "title_en": "Rainfall through natural convection",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.3",
+     "type": "project",
+     "title_en": "Hot-air balloon and convection",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.5",
+     "type": "activity",
+     "title_en": "Ripples from a stone thrown into water",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.6",
+     "type": "activity",
+     "title_en": "Heat radiation in white, black and golden boxes",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.7",
+     "type": "activity",
+     "title_en": "Looking inside a thermos",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.8",
+     "type": "experiment",
+     "title_en": "Model of an artificial greenhouse",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.4",
+     "type": "project",
+     "title_en": "Building a small greenhouse (tunnel)",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "7.2",
+   "title_en": "Light",
+   "items": [
+    {
+     "number": "7.10",
+     "type": "activity",
+     "title_en": "Flashlight and its concave mirror",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.5",
+     "type": "project",
+     "title_en": "Mirrors used in street lights",
+     "simulation_candidate": false
+    },
+    {
+     "number": "7.11",
+     "type": "activity",
+     "title_en": "Focal length of a concave mirror",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.12",
+     "type": "activity",
+     "title_en": "Drawing a ray diagram for a concave mirror",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.6",
+     "type": "project",
+     "title_en": "Devices with concave or convex mirrors",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "7.3",
+   "title_en": "Sound",
+   "items": [
+    {
+     "number": "7.13",
+     "type": "activity",
+     "title_en": "Vibrations of a tuning fork",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.7",
+     "type": "project",
+     "title_en": "Visit to see an ultrasound (USG) machine",
+     "simulation_candidate": false
+    },
+    {
+     "number": "7.8",
+     "type": "activity",
+     "title_en": "Loudness of different animal sounds (number repeats in the book)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "7.9",
+     "type": "project",
+     "title_en": "Noise pollution in your area",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "8",
+   "title_en": "Electricity and Magnetism",
+   "items": [
+    {
+     "number": "8.1",
+     "type": "experiment",
+     "title_en": "Properties of bar magnets",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.1",
+     "type": "project",
+     "title_en": "Magnetic and non-magnetic materials",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.2",
+     "type": "experiment",
+     "title_en": "Making an electromagnet",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.2",
+     "type": "project",
+     "title_en": "Chart on molecular magnets",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.3",
+     "type": "experiment",
+     "title_en": "Demagnetising a permanent magnet",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.4",
+     "type": "experiment",
+     "title_en": "Navigating with a magnetic compass",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.3",
+     "type": "project",
+     "title_en": "Finding directions with a compass app",
+     "simulation_candidate": false
+    },
+    {
+     "number": "8.4",
+     "type": "project",
+     "title_en": "Electrical devices used at school",
+     "simulation_candidate": false
+    },
+    {
+     "number": "8.5",
+     "type": "project",
+     "title_en": "Identifying live, neutral and earth wires",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.5",
+     "type": "experiment",
+     "title_en": "Wiring a plug",
+     "simulation_candidate": true
+    },
+    {
+     "number": "8.6",
+     "type": "experiment",
+     "title_en": "Building a lamp circuit",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "9",
+   "title_en": "Matter",
+   "items": [
+    {
+     "number": "9.1",
+     "type": "activity",
+     "title_en": "Matching element symbols and atomic numbers",
+     "simulation_candidate": false
+    },
+    {
+     "number": "9.2",
+     "type": "activity",
+     "title_en": "Parts of an atom (picture discussion)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.1",
+     "type": "project",
+     "title_en": "Atomic models of five elements",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.3",
+     "type": "activity",
+     "title_en": "Electronic configuration and valency table",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.4",
+     "type": "activity",
+     "title_en": "Comparing atomic structures",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.5",
+     "type": "activity",
+     "title_en": "Classifying 20 everyday objects",
+     "simulation_candidate": false
+    },
+    {
+     "number": "9.6",
+     "type": "activity",
+     "title_en": "Making a periodic table with element cards",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.7",
+     "type": "activity",
+     "title_en": "Students as elements in a floor periodic table",
+     "simulation_candidate": false
+    },
+    {
+     "number": "9.8",
+     "type": "activity",
+     "title_en": "Atomic structures of Group 1 elements",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.9",
+     "type": "activity",
+     "title_en": "Atomic structures of Period 3 elements",
+     "simulation_candidate": true
+    },
+    {
+     "number": "9.2",
+     "type": "project",
+     "title_en": "Model of the modern periodic table",
+     "simulation_candidate": true
+    }
+   ]
+  },
+  {
+   "unit": "10",
+   "title_en": "Materials Used in Daily Life",
+   "items": [
+    {
+     "number": "10.1",
+     "type": "activity",
+     "title_en": "Listing sour foods",
+     "simulation_candidate": false
+    },
+    {
+     "number": "10.2",
+     "type": "activity",
+     "title_en": "Matching acids with their sources",
+     "simulation_candidate": false
+    },
+    {
+     "number": "10.3",
+     "type": "activity",
+     "title_en": "Properties of lemon juice (acid)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.4",
+     "type": "experiment",
+     "title_en": "Reaction of a metal with dilute acid",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.5",
+     "type": "experiment",
+     "title_en": "Reaction of acid with a metal carbonate",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.6",
+     "type": "experiment",
+     "title_en": "Reaction between acid and base",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.7",
+     "type": "activity",
+     "title_en": "Vinegar as a food preservative",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.8",
+     "type": "activity",
+     "title_en": "Properties of ash water (base)",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.9",
+     "type": "experiment",
+     "title_en": "Reaction of a base with an ammonium salt",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.10",
+     "type": "activity",
+     "title_en": "Properties of table salt or copper sulphate",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.11",
+     "type": "experiment",
+     "title_en": "Metal displacement: iron and copper sulphate",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.12",
+     "type": "activity",
+     "title_en": "Testing rainwater with litmus",
+     "simulation_candidate": true
+    },
+    {
+     "number": null,
+     "type": "project",
+     "title_en": "Poster on preventing acid rain",
+     "simulation_candidate": false
+    },
+    {
+     "number": "10.13",
+     "type": "activity",
+     "title_en": "Soap lather test for hard water",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.14",
+     "type": "experiment",
+     "title_en": "Removing temporary hardness of water",
+     "simulation_candidate": true
+    },
+    {
+     "number": "10.15",
+     "type": "activity",
+     "title_en": "Pure metal and alloy items in the kitchen",
+     "simulation_candidate": false
+    },
+    {
+     "number": "10.16",
+     "type": "activity",
+     "title_en": "Steel, brass and bronze items at home",
+     "simulation_candidate": false
+    }
+   ]
+  },
+  {
+   "unit": "11",
+   "title_en": "The Earth & Universe",
+   "items": [
+    {
+     "number": "11.1",
+     "type": "project",
+     "title_en": "Photographing natural minerals",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.1",
+     "type": "activity",
+     "title_en": "Table of mineral properties",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.2",
+     "type": "project",
+     "title_en": "Minerals used traditionally in the community",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.2",
+     "type": "experiment",
+     "title_en": "Model of the nebular hypothesis",
+     "simulation_candidate": true
+    },
+    {
+     "number": "11.3",
+     "type": "project",
+     "title_en": "Chart on the Big Bang scientists",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.3",
+     "type": "experiment",
+     "title_en": "Model of an asteroid",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.4",
+     "type": "project",
+     "title_en": "Presentation on asteroids, comets and meteors",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.4",
+     "type": "activity",
+     "title_en": "Visit to an observatory or planetarium",
+     "simulation_candidate": false
+    },
+    {
+     "number": "11.5",
+     "type": "project",
+     "title_en": "Virtual tour of the sky",
+     "simulation_candidate": true
+    },
+    {
+     "number": "11.5",
+     "type": "activity",
+     "title_en": "Night-sky observation",
+     "simulation_candidate": true
+    }
+   ]
+  }
+ ]
 }
