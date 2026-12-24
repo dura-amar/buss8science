@@ -7,63 +7,63 @@
    "title_en": "Scientific Learning",
    "items": [
     {
-     "id": "1-1-1-experiment-1",
+     "id": "1-observing-the-structure-of-bread-fungus",
      "number": "1.1",
      "type": "experiment",
      "title_en": "Observing the structure of bread fungus",
      "simulation_candidate": true
     },
     {
-     "id": "1-1-2-activity-2",
+     "id": "1-report-on-permanent-slides-of-amoeba-paramecium-and-euglena",
      "number": "1.2",
      "type": "activity",
      "title_en": "Report on permanent slides of amoeba, paramecium and euglena",
      "simulation_candidate": true
     },
     {
-     "id": "1-1-3-experiment-3",
+     "id": "1-testing-acids-bases-and-salts-with-indicators",
      "number": "1.3",
      "type": "experiment",
      "title_en": "Testing acids, bases and salts with indicators",
      "simulation_candidate": true
     },
     {
-     "id": "1-1-4-experiment-4",
+     "id": "1-acid-base-gives-salt-and-water",
      "number": "1.4",
      "type": "experiment",
      "title_en": "Acid + base gives salt and water",
      "simulation_candidate": true
     },
     {
-     "id": "1-1-5-activity-5",
+     "id": "1-laboratory-safety-precautions-chart",
      "number": "1.5",
      "type": "activity",
      "title_en": "Laboratory safety precautions chart",
      "simulation_candidate": false
     },
     {
-     "id": "1-1-6-experiment-6",
+     "id": "1-factors-affecting-the-growth-of-algae",
      "number": "1.6",
      "type": "experiment",
      "title_en": "Factors affecting the growth of algae",
      "simulation_candidate": true
     },
     {
-     "id": "1-1-7-experiment-7",
+     "id": "1-which-absorbs-more-heat-white-or-black",
      "number": "1.7",
      "type": "experiment",
      "title_en": "Which absorbs more heat, white or black?",
      "simulation_candidate": true
     },
     {
-     "id": "1-1-8-activity-8",
+     "id": "1-survey-on-solid-waste-management",
      "number": "1.8",
      "type": "activity",
      "title_en": "Survey on solid waste management",
      "simulation_candidate": false
     },
     {
-     "id": "1-1-9-activity-9",
+     "id": "1-survey-on-food-preservation-methods",
      "number": "1.9",
      "type": "activity",
      "title_en": "Survey on food preservation methods",
@@ -76,105 +76,105 @@
    "title_en": "Information & Communication Technology",
    "items": [
     {
-     "id": "2-2-1-activity-10",
+     "id": "2-ict-devices-used-daily-and-their-uses",
      "number": "2.1",
      "type": "activity",
      "title_en": "ICT devices used daily and their uses",
      "simulation_candidate": false
     },
     {
-     "id": "2-2-2-activity-11",
+     "id": "2-watching-cash-withdrawal-at-an-atm",
      "number": "2.2",
      "type": "activity",
      "title_en": "Watching cash withdrawal at an ATM",
      "simulation_candidate": true
     },
     {
-     "id": "2-2-3-activity-12",
+     "id": "2-making-a-photocopy",
      "number": "2.3",
      "type": "activity",
      "title_en": "Making a photocopy",
      "simulation_candidate": false
     },
     {
-     "id": "2-project-activity-13",
+     "id": "2-scanning-a-document",
      "number": null,
      "type": "activity",
      "title_en": "Scanning a document",
      "simulation_candidate": false
     },
     {
-     "id": "2-2-4-activity-14",
+     "id": "2-making-and-printing-a-bio-data-in-word",
      "number": "2.4",
      "type": "activity",
      "title_en": "Making and printing a bio-data in Word",
      "simulation_candidate": false
     },
     {
-     "id": "2-2-5-activity-15",
+     "id": "2-identifying-parts-of-a-tv-set-top-box",
      "number": "2.5",
      "type": "activity",
      "title_en": "Identifying parts of a TV set-top box",
      "simulation_candidate": false
     },
     {
-     "id": "2-2-6-activity-16",
+     "id": "2-finding-the-cdc-website-with-a-search-engine",
      "number": "2.6",
      "type": "activity",
      "title_en": "Finding the CDC website with a search engine",
      "simulation_candidate": true
     },
     {
-     "id": "2-2-7-activity-17",
+     "id": "2-browsing-www-moecdc-gov-np",
      "number": "2.7",
      "type": "activity",
      "title_en": "Browsing www.moecdc.gov.np",
      "simulation_candidate": true
     },
     {
-     "id": "2-2-8-activity-18",
+     "id": "2-writing-an-article-on-a-blog",
      "number": "2.8",
      "type": "activity",
      "title_en": "Writing an article on a blog",
      "simulation_candidate": false
     },
     {
-     "id": "2-2-9-activity-19",
+     "id": "2-searching-nced-virtual-on-youtube",
      "number": "2.9",
      "type": "activity",
      "title_en": "Searching \"NCED Virtual\" on YouTube",
      "simulation_candidate": false
     },
     {
-     "id": "2-project-project-20",
+     "id": "2-group-discussion-on-social-media-dangers-and-benefits",
      "number": null,
      "type": "project",
      "title_en": "Group discussion on social media dangers and benefits",
      "simulation_candidate": false
     },
     {
-     "id": "2-project-project-21",
+     "id": "2-cybercrimes-in-society",
      "number": null,
      "type": "project",
      "title_en": "Cybercrimes in society",
      "simulation_candidate": false
     },
     {
-     "id": "2-2-10-activity-22",
+     "id": "2-dos-and-don-ts-of-computer-use",
      "number": "2.10",
      "type": "activity",
      "title_en": "Dos and don'ts of computer use",
      "simulation_candidate": false
     },
     {
-     "id": "2-project-project-23",
+     "id": "2-computer-and-internet-offences-and-penalties",
      "number": null,
      "type": "project",
      "title_en": "Computer and internet offences and penalties",
      "simulation_candidate": false
     },
     {
-     "id": "2-project-project-24",
+     "id": "2-presentation-on-virtual-reality-in-nepal",
      "number": null,
      "type": "project",
      "title_en": "Presentation on virtual reality in Nepal",
@@ -187,42 +187,42 @@
    "title_en": "Cell",
    "items": [
     {
-     "id": "3-1-3-1-experiment-25",
+     "id": "3-1-slices-of-a-water-hyacinth-petiole-under-a-microscope",
      "number": "3.1",
      "type": "experiment",
      "title_en": "Slices of a water hyacinth petiole under a microscope",
      "simulation_candidate": true
     },
     {
-     "id": "3-1-3-2-experiment-26",
+     "id": "3-1-temporary-slide-of-onion-cells",
      "number": "3.2",
      "type": "experiment",
      "title_en": "Temporary slide of onion cells",
      "simulation_candidate": true
     },
     {
-     "id": "3-1-3-3-experiment-27",
+     "id": "3-1-temporary-slide-of-cheek-cells",
      "number": "3.3",
      "type": "experiment",
      "title_en": "Temporary slide of cheek cells",
      "simulation_candidate": true
     },
     {
-     "id": "3-1-3-4-experiment-28",
+     "id": "3-1-models-of-animal-and-plant-cells",
      "number": "3.4",
      "type": "experiment",
      "title_en": "Models of animal and plant cells",
      "simulation_candidate": true
     },
     {
-     "id": "3-1-3-5-activity-29",
+     "id": "3-1-drawing-a-cell-from-a-permanent-slide",
      "number": "3.5",
      "type": "activity",
      "title_en": "Drawing a cell from a permanent slide",
      "simulation_candidate": true
     },
     {
-     "id": "3-1-3-6-activity-30",
+     "id": "3-1-comparing-plant-and-animal-cell-slides-in-groups",
      "number": "3.6",
      "type": "activity",
      "title_en": "Comparing plant and animal cell slides in groups",
@@ -235,35 +235,35 @@
    "title_en": "Classification of Living Beings & Microorganisms",
    "items": [
     {
-     "id": "3-2-3-7-activity-31",
+     "id": "3-2-classifying-20-organisms-two-and-five-kingdom-systems",
      "number": "3.7",
      "type": "activity",
      "title_en": "Classifying 20 organisms (two and five kingdom systems)",
      "simulation_candidate": true
     },
     {
-     "id": "3-2-3-8-activity-32",
+     "id": "3-2-changes-in-a-broken-egg-left-in-a-beaker",
      "number": "3.8",
      "type": "activity",
      "title_en": "Changes in a broken egg left in a beaker",
      "simulation_candidate": false
     },
     {
-     "id": "3-2-3-9-activity-33",
+     "id": "3-2-presentation-on-microorganisms",
      "number": "3.9",
      "type": "activity",
      "title_en": "Presentation on microorganisms",
      "simulation_candidate": false
     },
     {
-     "id": "3-2-3-10-experiment-34",
+     "id": "3-2-temporary-slide-of-mucor",
      "number": "3.10",
      "type": "experiment",
      "title_en": "Temporary slide of mucor",
      "simulation_candidate": true
     },
     {
-     "id": "3-2-project-project-35",
+     "id": "3-2-community-awareness-on-epidemics-and-pandemics",
      "number": null,
      "type": "project",
      "title_en": "Community awareness on epidemics and pandemics",
@@ -276,21 +276,21 @@
    "title_en": "Biodiversity",
    "items": [
     {
-     "id": "4-1-4-1-experiment-36",
+     "id": "4-1-biodiversity-of-grassland-square-plot-survey",
      "number": "4.1",
      "type": "experiment",
      "title_en": "Biodiversity of grassland (square plot survey)",
      "simulation_candidate": true
     },
     {
-     "id": "4-1-4-2-activity-37",
+     "id": "4-1-visit-to-a-biodiversity-rich-place",
      "number": "4.2",
      "type": "activity",
      "title_en": "Visit to a biodiversity-rich place",
      "simulation_candidate": false
     },
     {
-     "id": "4-1-project-project-38",
+     "id": "4-1-report-on-a-protected-area-or-safari-park",
      "number": null,
      "type": "project",
      "title_en": "Report on a protected area or safari park",
@@ -303,14 +303,14 @@
    "title_en": "Sustainable Development",
    "items": [
     {
-     "id": "4-2-4-3-experiment-39",
+     "id": "4-2-model-of-a-clean-green-well-managed-village",
      "number": "4.3",
      "type": "experiment",
      "title_en": "Model of a clean, green, well-managed village",
      "simulation_candidate": true
     },
     {
-     "id": "4-2-4-4-activity-40",
+     "id": "4-2-essay-on-sustainable-development",
      "number": "4.4",
      "type": "activity",
      "title_en": "Essay on sustainable development",
@@ -323,42 +323,42 @@
    "title_en": "Asexual Reproduction",
    "items": [
     {
-     "id": "5-1-5-1-project-41",
+     "id": "5-1-reproduction-in-five-organisms-around-you",
      "number": "5.1",
      "type": "project",
      "title_en": "Reproduction in five organisms around you",
      "simulation_candidate": false
     },
     {
-     "id": "5-1-5-1-activity-42",
+     "id": "5-1-binary-and-multiple-fission-slides",
      "number": "5.1",
      "type": "activity",
      "title_en": "Binary and multiple fission slides",
      "simulation_candidate": true
     },
     {
-     "id": "5-1-5-2-experiment-43",
+     "id": "5-1-spores-of-a-fern",
      "number": "5.2",
      "type": "experiment",
      "title_en": "Spores of a fern",
      "simulation_candidate": true
     },
     {
-     "id": "5-1-5-3-activity-44",
+     "id": "5-1-video-on-plant-grafting",
      "number": "5.3",
      "type": "activity",
      "title_en": "Video on plant grafting",
      "simulation_candidate": false
     },
     {
-     "id": "5-1-5-4-activity-45",
+     "id": "5-1-propagating-a-rose-by-cutting",
      "number": "5.4",
      "type": "activity",
      "title_en": "Propagating a rose by cutting",
      "simulation_candidate": true
     },
     {
-     "id": "5-1-5-5-experiment-46",
+     "id": "5-1-grafting-a-fruit-plant",
      "number": "5.5",
      "type": "experiment",
      "title_en": "Grafting a fruit plant",
@@ -371,35 +371,35 @@
    "title_en": "Sexual Reproduction",
    "items": [
     {
-     "id": "5-2-5-6-experiment-47",
+     "id": "5-2-pollen-grains-under-a-microscope",
      "number": "5.6",
      "type": "experiment",
      "title_en": "Pollen grains under a microscope",
      "simulation_candidate": true
     },
     {
-     "id": "5-2-5-4-project-48",
+     "id": "5-2-observing-insect-pollination",
      "number": "5.4",
      "type": "project",
      "title_en": "Observing insect pollination",
      "simulation_candidate": false
     },
     {
-     "id": "5-2-5-7-activity-49",
+     "id": "5-2-video-on-pollination",
      "number": "5.7",
      "type": "activity",
      "title_en": "Video on pollination",
      "simulation_candidate": false
     },
     {
-     "id": "5-2-5-8-experiment-50",
+     "id": "5-2-germination-of-pollen-grains-on-the-stigma",
      "number": "5.8",
      "type": "experiment",
      "title_en": "Germination of pollen grains on the stigma",
      "simulation_candidate": true
     },
     {
-     "id": "5-2-5-9-experiment-51",
+     "id": "5-2-eggs-of-a-frog",
      "number": "5.9",
      "type": "experiment",
      "title_en": "Eggs of a frog",
@@ -412,28 +412,28 @@
    "title_en": "Seed",
    "items": [
     {
-     "id": "5-3-5-10-activity-52",
+     "id": "5-3-dispersal-methods-of-ten-seeds",
      "number": "5.10",
      "type": "activity",
      "title_en": "Dispersal methods of ten seeds",
      "simulation_candidate": true
     },
     {
-     "id": "5-3-5-11-experiment-53",
+     "id": "5-3-internal-structure-of-a-soybean-seed",
      "number": "5.11",
      "type": "experiment",
      "title_en": "Internal structure of a soybean seed",
      "simulation_candidate": true
     },
     {
-     "id": "5-3-5-12-experiment-54",
+     "id": "5-3-germination-of-seeds",
      "number": "5.12",
      "type": "experiment",
      "title_en": "Germination of seeds",
      "simulation_candidate": true
     },
     {
-     "id": "5-3-5-13-experiment-55",
+     "id": "5-3-effect-of-water-on-germination",
      "number": "5.13",
      "type": "experiment",
      "title_en": "Effect of water on germination",
@@ -446,14 +446,14 @@
    "title_en": "Motion",
    "items": [
     {
-     "id": "6-1-6-1-activity-56",
+     "id": "6-1-distance-time-and-speed-from-home-to-school",
      "number": "6.1",
      "type": "activity",
      "title_en": "Distance, time and speed from home to school",
      "simulation_candidate": true
     },
     {
-     "id": "6-1-project-project-57",
+     "id": "6-1-two-friends-running-in-opposite-directions-200-m",
      "number": null,
      "type": "project",
      "title_en": "Two friends running in opposite directions (200 m)",
@@ -466,21 +466,21 @@
    "title_en": "Lever",
    "items": [
     {
-     "id": "6-2-6-2-activity-58",
+     "id": "6-2-classifying-levers-from-pictures",
      "number": "6.2",
      "type": "activity",
      "title_en": "Classifying levers from pictures",
      "simulation_candidate": true
     },
     {
-     "id": "6-2-project-project-59",
+     "id": "6-2-collecting-and-classifying-everyday-levers",
      "number": null,
      "type": "project",
      "title_en": "Collecting and classifying everyday levers",
      "simulation_candidate": false
     },
     {
-     "id": "6-2-6-3-activity-60",
+     "id": "6-2-balancing-a-scale-the-lever-principle",
      "number": "6.3",
      "type": "activity",
      "title_en": "Balancing a scale: the lever principle",
@@ -577,7 +577,7 @@
      }
     },
     {
-     "id": "6-3-project-project-68",
+     "id": "6-3-instruments-that-use-atmospheric-pressure",
      "number": null,
      "type": "project",
      "title_en": "Instruments that use atmospheric pressure",
@@ -590,77 +590,77 @@
    "title_en": "Heat",
    "items": [
     {
-     "id": "7-1-7-1-activity-69",
+     "id": "7-1-conduction-wax-and-pin-on-a-heated-rod",
      "number": "7.1",
      "type": "activity",
      "title_en": "Conduction: wax and pin on a heated rod",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-1-project-70",
+     "id": "7-1-passing-a-stone-along-a-line-modes-of-heat-transfer",
      "number": "7.1",
      "type": "project",
      "title_en": "Passing a stone along a line (modes of heat transfer)",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-2-project-71",
+     "id": "7-1-daily-materials-that-rely-on-conduction",
      "number": "7.2",
      "type": "project",
      "title_en": "Daily materials that rely on conduction",
      "simulation_candidate": false
     },
     {
-     "id": "7-1-7-3-activity-72",
+     "id": "7-1-convection-in-water-with-red-ink",
      "number": "7.3",
      "type": "activity",
      "title_en": "Convection in water with red ink",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-4-activity-73",
+     "id": "7-1-rainfall-through-natural-convection",
      "number": "7.4",
      "type": "activity",
      "title_en": "Rainfall through natural convection",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-3-project-74",
+     "id": "7-1-hot-air-balloon-and-convection",
      "number": "7.3",
      "type": "project",
      "title_en": "Hot-air balloon and convection",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-5-activity-75",
+     "id": "7-1-ripples-from-a-stone-thrown-into-water",
      "number": "7.5",
      "type": "activity",
      "title_en": "Ripples from a stone thrown into water",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-6-activity-76",
+     "id": "7-1-heat-radiation-in-white-black-and-golden-boxes",
      "number": "7.6",
      "type": "activity",
      "title_en": "Heat radiation in white, black and golden boxes",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-7-activity-77",
+     "id": "7-1-looking-inside-a-thermos",
      "number": "7.7",
      "type": "activity",
      "title_en": "Looking inside a thermos",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-8-experiment-78",
+     "id": "7-1-model-of-an-artificial-greenhouse",
      "number": "7.8",
      "type": "experiment",
      "title_en": "Model of an artificial greenhouse",
      "simulation_candidate": true
     },
     {
-     "id": "7-1-7-4-project-79",
+     "id": "7-1-building-a-small-greenhouse-tunnel",
      "number": "7.4",
      "type": "project",
      "title_en": "Building a small greenhouse (tunnel)",
@@ -673,35 +673,35 @@
    "title_en": "Light",
    "items": [
     {
-     "id": "7-2-7-10-activity-80",
+     "id": "7-2-flashlight-and-its-concave-mirror",
      "number": "7.10",
      "type": "activity",
      "title_en": "Flashlight and its concave mirror",
      "simulation_candidate": true
     },
     {
-     "id": "7-2-7-5-project-81",
+     "id": "7-2-mirrors-used-in-street-lights",
      "number": "7.5",
      "type": "project",
      "title_en": "Mirrors used in street lights",
      "simulation_candidate": false
     },
     {
-     "id": "7-2-7-11-activity-82",
+     "id": "7-2-focal-length-of-a-concave-mirror",
      "number": "7.11",
      "type": "activity",
      "title_en": "Focal length of a concave mirror",
      "simulation_candidate": true
     },
     {
-     "id": "7-2-7-12-activity-83",
+     "id": "7-2-drawing-a-ray-diagram-for-a-concave-mirror",
      "number": "7.12",
      "type": "activity",
      "title_en": "Drawing a ray diagram for a concave mirror",
      "simulation_candidate": true
     },
     {
-     "id": "7-2-7-6-project-84",
+     "id": "7-2-devices-with-concave-or-convex-mirrors",
      "number": "7.6",
      "type": "project",
      "title_en": "Devices with concave or convex mirrors",
@@ -714,28 +714,28 @@
    "title_en": "Sound",
    "items": [
     {
-     "id": "7-3-7-13-activity-85",
+     "id": "7-3-vibrations-of-a-tuning-fork",
      "number": "7.13",
      "type": "activity",
      "title_en": "Vibrations of a tuning fork",
      "simulation_candidate": true
     },
     {
-     "id": "7-3-7-7-project-86",
+     "id": "7-3-visit-to-see-an-ultrasound-usg-machine",
      "number": "7.7",
      "type": "project",
      "title_en": "Visit to see an ultrasound (USG) machine",
      "simulation_candidate": false
     },
     {
-     "id": "7-3-7-8-activity-87",
+     "id": "7-3-loudness-of-different-animal-sounds-number-repeats-in-the-book",
      "number": "7.8",
      "type": "activity",
      "title_en": "Loudness of different animal sounds (number repeats in the book)",
      "simulation_candidate": true
     },
     {
-     "id": "7-3-7-9-project-88",
+     "id": "7-3-noise-pollution-in-your-area",
      "number": "7.9",
      "type": "project",
      "title_en": "Noise pollution in your area",
@@ -748,77 +748,77 @@
    "title_en": "Electricity and Magnetism",
    "items": [
     {
-     "id": "8-8-1-experiment-89",
+     "id": "8-properties-of-bar-magnets",
      "number": "8.1",
      "type": "experiment",
      "title_en": "Properties of bar magnets",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-1-project-90",
+     "id": "8-magnetic-and-non-magnetic-materials",
      "number": "8.1",
      "type": "project",
      "title_en": "Magnetic and non-magnetic materials",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-2-experiment-91",
+     "id": "8-making-an-electromagnet",
      "number": "8.2",
      "type": "experiment",
      "title_en": "Making an electromagnet",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-2-project-92",
+     "id": "8-chart-on-molecular-magnets",
      "number": "8.2",
      "type": "project",
      "title_en": "Chart on molecular magnets",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-3-experiment-93",
+     "id": "8-demagnetising-a-permanent-magnet",
      "number": "8.3",
      "type": "experiment",
      "title_en": "Demagnetising a permanent magnet",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-4-experiment-94",
+     "id": "8-navigating-with-a-magnetic-compass",
      "number": "8.4",
      "type": "experiment",
      "title_en": "Navigating with a magnetic compass",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-3-project-95",
+     "id": "8-finding-directions-with-a-compass-app",
      "number": "8.3",
      "type": "project",
      "title_en": "Finding directions with a compass app",
      "simulation_candidate": false
     },
     {
-     "id": "8-8-4-project-96",
+     "id": "8-electrical-devices-used-at-school",
      "number": "8.4",
      "type": "project",
      "title_en": "Electrical devices used at school",
      "simulation_candidate": false
     },
     {
-     "id": "8-8-5-project-97",
+     "id": "8-identifying-live-neutral-and-earth-wires",
      "number": "8.5",
      "type": "project",
      "title_en": "Identifying live, neutral and earth wires",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-5-experiment-98",
+     "id": "8-wiring-a-plug",
      "number": "8.5",
      "type": "experiment",
      "title_en": "Wiring a plug",
      "simulation_candidate": true
     },
     {
-     "id": "8-8-6-experiment-99",
+     "id": "8-building-a-lamp-circuit",
      "number": "8.6",
      "type": "experiment",
      "title_en": "Building a lamp circuit",
@@ -831,77 +831,77 @@
    "title_en": "Matter",
    "items": [
     {
-     "id": "9-9-1-activity-100",
+     "id": "9-matching-element-symbols-and-atomic-numbers",
      "number": "9.1",
      "type": "activity",
      "title_en": "Matching element symbols and atomic numbers",
      "simulation_candidate": false
     },
     {
-     "id": "9-9-2-activity-101",
+     "id": "9-parts-of-an-atom-picture-discussion",
      "number": "9.2",
      "type": "activity",
      "title_en": "Parts of an atom (picture discussion)",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-1-project-102",
+     "id": "9-atomic-models-of-five-elements",
      "number": "9.1",
      "type": "project",
      "title_en": "Atomic models of five elements",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-3-activity-103",
+     "id": "9-electronic-configuration-and-valency-table",
      "number": "9.3",
      "type": "activity",
      "title_en": "Electronic configuration and valency table",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-4-activity-104",
+     "id": "9-comparing-atomic-structures",
      "number": "9.4",
      "type": "activity",
      "title_en": "Comparing atomic structures",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-5-activity-105",
+     "id": "9-classifying-20-everyday-objects",
      "number": "9.5",
      "type": "activity",
      "title_en": "Classifying 20 everyday objects",
      "simulation_candidate": false
     },
     {
-     "id": "9-9-6-activity-106",
+     "id": "9-making-a-periodic-table-with-element-cards",
      "number": "9.6",
      "type": "activity",
      "title_en": "Making a periodic table with element cards",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-7-activity-107",
+     "id": "9-students-as-elements-in-a-floor-periodic-table",
      "number": "9.7",
      "type": "activity",
      "title_en": "Students as elements in a floor periodic table",
      "simulation_candidate": false
     },
     {
-     "id": "9-9-8-activity-108",
+     "id": "9-atomic-structures-of-group-1-elements",
      "number": "9.8",
      "type": "activity",
      "title_en": "Atomic structures of Group 1 elements",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-9-activity-109",
+     "id": "9-atomic-structures-of-period-3-elements",
      "number": "9.9",
      "type": "activity",
      "title_en": "Atomic structures of Period 3 elements",
      "simulation_candidate": true
     },
     {
-     "id": "9-9-2-project-110",
+     "id": "9-model-of-the-modern-periodic-table",
      "number": "9.2",
      "type": "project",
      "title_en": "Model of the modern periodic table",
@@ -914,119 +914,119 @@
    "title_en": "Materials Used in Daily Life",
    "items": [
     {
-     "id": "10-10-1-activity-111",
+     "id": "10-listing-sour-foods",
      "number": "10.1",
      "type": "activity",
      "title_en": "Listing sour foods",
      "simulation_candidate": false
     },
     {
-     "id": "10-10-2-activity-112",
+     "id": "10-matching-acids-with-their-sources",
      "number": "10.2",
      "type": "activity",
      "title_en": "Matching acids with their sources",
      "simulation_candidate": false
     },
     {
-     "id": "10-10-3-activity-113",
+     "id": "10-properties-of-lemon-juice-acid",
      "number": "10.3",
      "type": "activity",
      "title_en": "Properties of lemon juice (acid)",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-4-experiment-114",
+     "id": "10-reaction-of-a-metal-with-dilute-acid",
      "number": "10.4",
      "type": "experiment",
      "title_en": "Reaction of a metal with dilute acid",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-5-experiment-115",
+     "id": "10-reaction-of-acid-with-a-metal-carbonate",
      "number": "10.5",
      "type": "experiment",
      "title_en": "Reaction of acid with a metal carbonate",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-6-experiment-116",
+     "id": "10-reaction-between-acid-and-base",
      "number": "10.6",
      "type": "experiment",
      "title_en": "Reaction between acid and base",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-7-activity-117",
+     "id": "10-vinegar-as-a-food-preservative",
      "number": "10.7",
      "type": "activity",
      "title_en": "Vinegar as a food preservative",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-8-activity-118",
+     "id": "10-properties-of-ash-water-base",
      "number": "10.8",
      "type": "activity",
      "title_en": "Properties of ash water (base)",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-9-experiment-119",
+     "id": "10-reaction-of-a-base-with-an-ammonium-salt",
      "number": "10.9",
      "type": "experiment",
      "title_en": "Reaction of a base with an ammonium salt",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-10-activity-120",
+     "id": "10-properties-of-table-salt-or-copper-sulphate",
      "number": "10.10",
      "type": "activity",
      "title_en": "Properties of table salt or copper sulphate",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-11-experiment-121",
+     "id": "10-metal-displacement-iron-and-copper-sulphate",
      "number": "10.11",
      "type": "experiment",
      "title_en": "Metal displacement: iron and copper sulphate",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-12-activity-122",
+     "id": "10-testing-rainwater-with-litmus",
      "number": "10.12",
      "type": "activity",
      "title_en": "Testing rainwater with litmus",
      "simulation_candidate": true
     },
     {
-     "id": "10-project-project-123",
+     "id": "10-poster-on-preventing-acid-rain",
      "number": null,
      "type": "project",
      "title_en": "Poster on preventing acid rain",
      "simulation_candidate": false
     },
     {
-     "id": "10-10-13-activity-124",
+     "id": "10-soap-lather-test-for-hard-water",
      "number": "10.13",
      "type": "activity",
      "title_en": "Soap lather test for hard water",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-14-experiment-125",
+     "id": "10-removing-temporary-hardness-of-water",
      "number": "10.14",
      "type": "experiment",
      "title_en": "Removing temporary hardness of water",
      "simulation_candidate": true
     },
     {
-     "id": "10-10-15-activity-126",
+     "id": "10-pure-metal-and-alloy-items-in-the-kitchen",
      "number": "10.15",
      "type": "activity",
      "title_en": "Pure metal and alloy items in the kitchen",
      "simulation_candidate": false
     },
     {
-     "id": "10-10-16-activity-127",
+     "id": "10-steel-brass-and-bronze-items-at-home",
      "number": "10.16",
      "type": "activity",
      "title_en": "Steel, brass and bronze items at home",
@@ -1039,70 +1039,70 @@
    "title_en": "The Earth & Universe",
    "items": [
     {
-     "id": "11-11-1-project-128",
+     "id": "11-photographing-natural-minerals",
      "number": "11.1",
      "type": "project",
      "title_en": "Photographing natural minerals",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-1-activity-129",
+     "id": "11-table-of-mineral-properties",
      "number": "11.1",
      "type": "activity",
      "title_en": "Table of mineral properties",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-2-project-130",
+     "id": "11-minerals-used-traditionally-in-the-community",
      "number": "11.2",
      "type": "project",
      "title_en": "Minerals used traditionally in the community",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-2-experiment-131",
+     "id": "11-model-of-the-nebular-hypothesis",
      "number": "11.2",
      "type": "experiment",
      "title_en": "Model of the nebular hypothesis",
      "simulation_candidate": true
     },
     {
-     "id": "11-11-3-project-132",
+     "id": "11-chart-on-the-big-bang-scientists",
      "number": "11.3",
      "type": "project",
      "title_en": "Chart on the Big Bang scientists",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-3-experiment-133",
+     "id": "11-model-of-an-asteroid",
      "number": "11.3",
      "type": "experiment",
      "title_en": "Model of an asteroid",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-4-project-134",
+     "id": "11-presentation-on-asteroids-comets-and-meteors",
      "number": "11.4",
      "type": "project",
      "title_en": "Presentation on asteroids, comets and meteors",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-4-activity-135",
+     "id": "11-visit-to-an-observatory-or-planetarium",
      "number": "11.4",
      "type": "activity",
      "title_en": "Visit to an observatory or planetarium",
      "simulation_candidate": false
     },
     {
-     "id": "11-11-5-project-136",
+     "id": "11-virtual-tour-of-the-sky",
      "number": "11.5",
      "type": "project",
      "title_en": "Virtual tour of the sky",
      "simulation_candidate": true
     },
     {
-     "id": "11-11-5-activity-137",
+     "id": "11-night-sky-observation",
      "number": "11.5",
      "type": "activity",
      "title_en": "Night-sky observation",
