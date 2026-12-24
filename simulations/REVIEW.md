@@ -35,3 +35,13 @@ For each activity, the reviewing teacher should check:
 - 6.10: hydrostatic pressure P = ρgh, assuming water and an idealised equivalent water column.
 
 Do not mark Phase 1 complete for public release until the teacher review and device tests above are complete.
+
+
+## Visualisation layer (follow-up enhancement)
+
+- Pressure experiments now use responsive, original SVG illustrations for the pen, brick, water jets, inverted glass, can, manometer and submerged funnel.
+- The brick illustration offers an optional Three.js 3D view, loaded only after the learner requests it. The default SVG remains available without WebGL or a third-party CDN.
+- The visual layer is a small first-party JavaScript module; SVG is used as the primary rendering technology because it is crisp, accessible, lightweight and works well on mobile.
+- Three.js is deliberately not loaded for every simulation. It is reserved for concepts where spatial exploration adds learning value.
+- Matter.js is not included in the Pressure pilot: these activities are primarily about pressure relationships and do not need a general-purpose rigid-body physics engine. Consider it for later mechanics simulations only after defining the required physical model.
+- Three.js is loaded from a version-pinned jsDelivr URL only when the optional 3D brick view is selected. A failed CDN/WebGL load leaves the 2D model usable.
