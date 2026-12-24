@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eff6f1">
+  <meta name="description" content="Interactive Grade 8 science simulations in English and Nepali.">
+  <title>Science Simulations — Grade 8</title>
+  <link rel="stylesheet" href="../assets/css/design-system.css">
+  <link rel="stylesheet" href="assets/css/simulation.css">
+  <script src="assets/js/simulation-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to simulation</a>
+  <header class="sim-top">
+    <a class="sim-brand" href="../"><span class="sim-mark">8</span><span>Science &amp; Technology</span></a>
+    <a class="back-link" href="../practicals/">← Activities &amp; experiments</a>
+  </header>
+  <main id="main" class="sim-shell">
+    <div class="sim-heading">
+      <p class="eyebrow" id="unit-label">UNIT 6.3 · PRESSURE</p>
+      <div class="heading-row">
+        <div><h1 id="sim-title">Loading simulation…</h1><p class="lead" id="sim-subtitle">Interactive practical learning</p></div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-language="en" aria-pressed="true">English</button>
+          <button type="button" data-language="ne" aria-pressed="false">नेपाली</button>
+        </div>
+      </div>
+      <p class="notice"><strong>Learning model:</strong> This digital activity helps you prepare for or revise the practical. It does not replace the real experiment.</p>
+    </div>
+    <div id="load-error" class="error-panel" hidden role="alert"></div>
+    <div id="simulation-content" hidden>
+      <section class="intro-grid">
+        <article class="info-card"><span class="card-kicker" data-i18n="objective">OBJECTIVE</span><p id="objective"></p></article>
+        <article class="info-card"><span class="card-kicker" data-i18n="materials">MATERIALS</span><p id="materials"></p></article>
+      </section>
+      <section class="workspace-card">
+        <div class="section-heading"><div><span class="card-kicker" data-i18n="explore">INTERACTIVE MODEL</span><h2 data-i18n="modelTitle">Explore the experiment</h2></div><span class="live-tag"><span></span><span data-i18n="live">LIVE MODEL</span></span></div>
+        <div id="model" class="model-stage" aria-live="polite"></div>
+        <p class="model-hint" id="model-hint"></p>
+      </section>
+      <section class="lower-grid">
+        <article class="info-card steps-card"><span class="card-kicker" data-i18n="procedure">PROCEDURE</span><h2 data-i18n="trySteps">Try these steps</h2><ol id="steps"></ol><p class="small-note" data-i18n="stepsNote">Tick each step after you have tried it in the model.</p></article>
+        <article class="info-card observations-card"><span class="card-kicker" data-i18n="observations">OBSERVATIONS</span><h2 data-i18n="recordTitle">Record what you observe</h2><div class="table-wrap"><table><thead><tr><th data-i18n="observation">Observation</th><th data-i18n="result">Result</th></tr></thead><tbody id="observations"><tr class="empty-row"><td colspan="2" data-i18n="empty">Use the controls above to begin.</td></tr></tbody></table></div><button class="text-button" id="clear-observations" type="button" data-i18n="clear">Clear observations</button></article>
+      </section>
+      <section class="info-card conclusion-card">
+        <div class="section-heading"><div><span class="card-kicker" data-i18n="think">THINK ABOUT IT</span><h2 data-i18n="conclusionTitle">Conclusion</h2></div><span class="lock-icon" id="conclusion-lock">⌑</span></div>
+        <p id="conclusion" class="conclusion-copy" data-i18n="conclusionLocked">Complete at least one model action to unlock the conclusion.</p>
+        <button id="reveal-conclusion" class="primary-button" type="button" disabled data-i18n="reveal">Reveal conclusion</button>
+      </section>
+      <section class="info-card quiz-card"><span class="card-kicker" data-i18n="check">CHECK YOUR UNDERSTANDING</span><h2 data-i18n="quizTitle">Quick knowledge check</h2><div id="quiz"></div></section>
+      <aside class="safety-card" id="safety"><span class="safety-icon">!</span><div><strong data-i18n="safetyTitle">Safety reminder</strong><p id="safety-copy"></p></div></aside>
+      <footer class="sim-footer"><span data-i18n="footer">Grade 8 Science &amp; Technology · Pressure</span><a href="../practicals/" data-i18n="backList">Back to activities</a></footer>
+    </div>
+  </main>
+</body>
+</html>
