@@ -12,7 +12,7 @@ function label(c,x,y,t,size=13,color='#294d3e',align='center',weight='600'){c.fi
 function rounded(c,x,y,w,h,r,fill,stroke){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=fill;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=2;c.stroke()}}
 function tank(c,x,y,w,h,waterY){rounded(c,x,y,w,h,8,'#f9fcfa','#587d70');c.save();c.beginPath();c.rect(x+3,waterY,w-6,y+h-waterY-3);c.clip();const grd=c.createLinearGradient(0,waterY,0,y+h);grd.addColorStop(0,'#9bd9e9');grd.addColorStop(1,'#3d9fbe');c.fillStyle=grd;c.fillRect(x,waterY,w,y+h-waterY);line(c,x+3,waterY,x+w-3,waterY,'#2b8eae',2);c.restore()}
 function pressureGauge(c,x,y,w,p,max,txt){rounded(c,x,y,w,12,6,'#e3ece6');rounded(c,x,y,w*Math.max(0,Math.min(1,p/max)),12,6,'#31916b');label(c,x+w/2,y+31,txt,12)}
-function mount(canvas,kind,data,lang){const ne=lang==='ne';const draw=drawers[kind];if(draw) return setup(canvas,(c,w,h)=>draw(c,w,h,data,ne));}
+function mount(canvas,kind,data,lang){const ne=lang==='ne';const draw=drawers[kind];if(draw) return setup(canvas,(c,w,h,current)=>draw(c,w,h,current,ne),data);}
 const drawers={
  pen(c,w,h,d,ne){
   const p1=d.force/(d.area/1e6),p2=d.force/(20/1e6),base=220;
