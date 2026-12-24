@@ -21,6 +21,8 @@ button,input,select,a{-webkit-tap-highlight-color:transparent}button{touch-actio
 @media(max-width:650px){main{padding:22px 13px calc(40px + env(safe-area-inset-bottom))}.controls{padding:10px}.filters{gap:6px}.type-btn{padding:9px 12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
+.language{align-items:center}.language button{font-family:inherit;font-weight:600}.toggle{font-family:inherit}
+@media(max-width:650px){.language button{flex:1;min-height:36px}}
 </style></head><body>
 <header class="top"><a class="brand" href="../../"><span class="mark">8</span>Science & Technology</a><a class="back" href="../">← Exercise solutions</a></header><main><div class="eyebrow">Exercise solutions · Question-wise study</div><h1>Browse by Question Type</h1><p class="lead">Choose a question format to practise a particular skill across all chapters. Switch between English, नेपाली, or both.</p><div class="filters" id="types"></div><div class="controls"><input id="search" type="search" placeholder="Search within this question type…" aria-label="Search questions"><select id="chapter"><option value="">All chapters</option></select><div class="language"><button data-lang="both" class="active">Both</button><button data-lang="en">EN</button><button data-lang="np">नेपाली</button></div></div><div class="summary" id="summary">Loading questions…</div><div id="results"></div></main>
 <script>
