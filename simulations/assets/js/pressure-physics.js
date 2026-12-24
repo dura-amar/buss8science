@@ -59,7 +59,7 @@ const drawers={
   const hcol=d.height/100,dp=d.sealed?RHO*G*hcol:0,force=dp*(d.area/10000),waterTop=65,cardY=240;
   label(c,w/2,24,ne?'उल्टो गिलास: चाप र बलको सन्तुलन':'Inverted glass: pressure and force balance',15);
   const gx=w*.34,gw=w*.32;
-  c.beginPath();c.moveTo(gx,waterTop);c.lineTo(gx+12,cardY-5);c.lineTo(gx+gw-12,cardY-5);c.lineTo(gx+gw,waterTop);c.closePath();c.fillStyle='#d9eef1';c.fill();c.strokeStyle='#587d83';c.lineWidth=4;c.stroke();
+  c.beginPath();c.moveTo(gx+12,waterTop);c.lineTo(gx,cardY-5);c.lineTo(gx+gw,cardY-5);c.lineTo(gx+gw-12,waterTop);c.closePath();c.fillStyle='#d9eef1';c.fill();c.strokeStyle='#587d83';c.lineWidth=4;c.stroke();
   rounded(c,gx+8,waterTop+4,gw-16,cardY-waterTop-12,4,'#8fd0df');
   const cardYActual=d.released?278:cardY;rounded(c,gx-10,cardYActual-7,gw+20,12,4,d.released?'#d6a56f':'#9dabb0','#667a72');
   arrow(c,gx+gw/2,cardY+35,gx+gw/2,cardY+5,d.sealed?'#27835d':'#b34b43',4);
