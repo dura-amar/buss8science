@@ -1,0 +1,602 @@
+{
+  "version": 1,
+  "note": "Illustrative conceptual models. Textbook procedures and numerical values require teacher verification before status can be changed to ready.",
+  "simulations": [
+    {
+      "id": "pressure-pen-tip",
+      "number": "6.4",
+      "engine": "pressure",
+      "kind": "contact",
+      "title": {
+        "en": "Pen tip and pen back",
+        "ne": "कलमको टुप्पो र पछाडिको भाग"
+      },
+      "subtitle": {
+        "en": "Explore how contact area changes pressure.",
+        "ne": "सम्पर्क क्षेत्रफलले दबाबमा पार्ने प्रभाव हेर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Compare pressure when the same force acts on a small or large contact area.",
+        "ne": "एउटै बल सानो वा ठूलो सम्पर्क क्षेत्रफलमा लाग्दा हुने दबाब तुलना गर्नुहोस्।"
+      },
+      "materials": [
+        "Pen model",
+        "Force control"
+      ],
+      "steps": [
+        {
+          "en": "Choose the pen tip or the broad back.",
+          "ne": "कलमको टुप्पो वा फराकिलो पछाडिको भाग छान्नुहोस्।"
+        },
+        {
+          "en": "Change the applied force with the slider.",
+          "ne": "स्लाइडरबाट लगाइएको बल परिवर्तन गर्नुहोस्।"
+        },
+        {
+          "en": "Compare the pressure reading for both contact areas.",
+          "ne": "दुवै सम्पर्क क्षेत्रफलका लागि दबाबको मान तुलना गर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "For the same force, a smaller contact area produces greater pressure. Pressure is force divided by area (P = F/A).",
+        "ne": "एउटै बल हुँदा सानो सम्पर्क क्षेत्रफलमा बढी दबाब उत्पन्न हुन्छ। दबाब = बल ÷ क्षेत्रफल (P = F/A)।"
+      },
+      "materialsText": {
+        "en": "Model pen · Force slider",
+        "ne": "कलमको नमुना · बलको स्लाइडर"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "If the same force acts on a smaller area, pressure…",
+            "ne": "एउटै बल सानो क्षेत्रफलमा लागेमा दबाब…"
+          },
+          "options": [
+            {
+              "en": "Increases",
+              "ne": "बढ्छ"
+            },
+            {
+              "en": "Decreases",
+              "ne": "घट्छ"
+            },
+            {
+              "en": "Stays the same",
+              "ne": "उस्तै रहन्छ"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "Which part has the smaller contact area?",
+            "ne": "कुन भागको सम्पर्क क्षेत्रफल सानो हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "Pen tip",
+              "ne": "कलमको टुप्पो"
+            },
+            {
+              "en": "Pen back",
+              "ne": "कलमको पछाडि"
+            },
+            {
+              "en": "Both are equal",
+              "ne": "दुवै बराबर"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-brick-foam",
+      "number": "6.5",
+      "engine": "pressure",
+      "kind": "brick",
+      "title": {
+        "en": "Brick on foam",
+        "ne": "फोममाथि इँटा"
+      },
+      "subtitle": {
+        "en": "Compare pressure for different contact areas.",
+        "ne": "फरक सम्पर्क क्षेत्रफलमा हुने दबाब तुलना गर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Investigate how the contact area of an object affects pressure.",
+        "ne": "वस्तुको सम्पर्क क्षेत्रफलले दबाबमा पार्ने प्रभाव अध्ययन गर्नुहोस्।"
+      },
+      "steps": [
+        {
+          "en": "Place the model brick on its broad face.",
+          "ne": "इँटाको नमुनालाई फराकिलो सतहमा राख्नुहोस्।"
+        },
+        {
+          "en": "Turn it onto its narrow face.",
+          "ne": "यसलाई साँघुरो सतहमा फर्काउनुहोस्।"
+        },
+        {
+          "en": "Compare the pressure indicator for each position.",
+          "ne": "प्रत्येक अवस्थामा दबाब सूचक तुलना गर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "The brick's weight is unchanged, but its smaller contact face produces greater pressure.",
+        "ne": "इँटाको तौल उस्तै रहन्छ, तर सानो सम्पर्क सतहले बढी दबाब उत्पन्न गर्छ।"
+      },
+      "materialsText": {
+        "en": "Model brick · Foam surface",
+        "ne": "इँटाको नमुना · फोमको सतह"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "When the brick stands on its narrow face, the pressure is…",
+            "ne": "इँटा साँघुरो सतहमा राख्दा दबाब…"
+          },
+          "options": [
+            {
+              "en": "Greater",
+              "ne": "बढी"
+            },
+            {
+              "en": "Smaller",
+              "ne": "कम"
+            },
+            {
+              "en": "Zero",
+              "ne": "शून्य"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "What changes when the brick is turned?",
+            "ne": "इँटा फर्काउँदा के परिवर्तन हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "Contact area",
+              "ne": "सम्पर्क क्षेत्रफल"
+            },
+            {
+              "en": "Its weight",
+              "ne": "यसको तौल"
+            },
+            {
+              "en": "Gravity",
+              "ne": "गुरुत्वाकर्षण"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-water-jets",
+      "number": "6.6",
+      "engine": "pressure",
+      "kind": "jets",
+      "title": {
+        "en": "Water jets at different depths",
+        "ne": "फरक गहिराइमा पानीका धाराहरू"
+      },
+      "subtitle": {
+        "en": "Explore how liquid pressure changes with depth.",
+        "ne": "गहिराइसँगै तरलको दबाब कसरी बदलिन्छ हेर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Observe the relationship between depth and liquid pressure.",
+        "ne": "गहिराइ र तरलको दबाबबीचको सम्बन्ध अवलोकन गर्नुहोस्।"
+      },
+      "steps": [
+        {
+          "en": "Set the water depth using the slider.",
+          "ne": "स्लाइडरबाट पानीको गहिराइ मिलाउनुहोस्।"
+        },
+        {
+          "en": "Observe the streams emerging from the holes.",
+          "ne": "प्वालहरूबाट निस्केका पानीका धाराहरू हेर्नुहोस्।"
+        },
+        {
+          "en": "Compare the reach of the streams at different depths.",
+          "ne": "फरक गहिराइमा धाराको दूरी तुलना गर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "Liquid pressure increases with depth. A lower hole experiences greater pressure, so its water jet travels farther in this model.",
+        "ne": "गहिराइ बढेसँगै तरलको दबाब बढ्छ। तलको प्वालमा बढी दबाब हुने भएकाले यस नमुनामा पानीको धारा टाढासम्म पुग्छ।"
+      },
+      "materialsText": {
+        "en": "Water tank model · Depth control",
+        "ne": "पानीको ट्याङ्की नमुना · गहिराइ नियन्त्रण"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "Where is liquid pressure greater?",
+            "ne": "तरलको दबाब कहाँ बढी हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "Deeper below the surface",
+              "ne": "सतहभन्दा तल बढी गहिराइमा"
+            },
+            {
+              "en": "Near the surface",
+              "ne": "सतह नजिक"
+            },
+            {
+              "en": "It is always equal",
+              "ne": "सधैँ बराबर"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "What happens to pressure as depth increases?",
+            "ne": "गहिराइ बढ्दा दबाबमा के हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "It increases",
+              "ne": "बढ्छ"
+            },
+            {
+              "en": "It decreases",
+              "ne": "घट्छ"
+            },
+            {
+              "en": "It disappears",
+              "ne": "हराउँछ"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-inverted-glass",
+      "number": "6.7",
+      "engine": "glass",
+      "kind": "glass",
+      "title": {
+        "en": "Card under an inverted glass",
+        "ne": "उल्टो गिलासमुनिको कार्ड"
+      },
+      "subtitle": {
+        "en": "Explore the supporting effect of atmospheric pressure.",
+        "ne": "वायुमण्डलीय दबाबको सहारा दिने प्रभाव हेर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Model how atmospheric pressure can support a card under an inverted water-filled glass.",
+        "ne": "पानी भरिएको उल्टो गिलासमुनि वायुमण्डलीय दबाबले कार्डलाई कसरी अड्याउन सक्छ भन्ने नमुना हेर्नुहोस्।"
+      },
+      "steps": [
+        {
+          "en": "Place the card over the mouth of the model glass.",
+          "ne": "नमुना गिलासको मुखमा कार्ड राख्नुहोस्।"
+        },
+        {
+          "en": "Use the control to invert the glass carefully in the model.",
+          "ne": "नियन्त्रण प्रयोग गरी नमुना गिलासलाई सावधानीपूर्वक उल्ट्याउनुहोस्।"
+        },
+        {
+          "en": "Observe whether the card remains in place.",
+          "ne": "कार्ड आफ्नो ठाउँमा रहन्छ कि रहँदैन हेर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "Atmospheric pressure pushes upward on the card. In the real activity, the result also depends on a good seal and the pressure inside the glass.",
+        "ne": "वायुमण्डलीय दबाबले कार्डलाई माथितिर धकेल्छ। वास्तविक क्रियाकलापमा नतिजा राम्रोसँग बन्द भएको अवस्था र गिलासभित्रको दबाबमा पनि निर्भर हुन्छ।"
+      },
+      "materialsText": {
+        "en": "Glass model · Card · Water",
+        "ne": "गिलासको नमुना · कार्ड · पानी"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "Which pressure helps support the card?",
+            "ne": "कार्डलाई अड्याउन कुन दबाबले सहयोग गर्छ?"
+          },
+          "options": [
+            {
+              "en": "Atmospheric pressure",
+              "ne": "वायुमण्डलीय दबाब"
+            },
+            {
+              "en": "Sound pressure",
+              "ne": "ध्वनि दबाब"
+            },
+            {
+              "en": "Magnetic pressure",
+              "ne": "चुम्बकीय दबाब"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "What is important for this activity to work?",
+            "ne": "यो क्रियाकलाप सफल हुन के महत्त्वपूर्ण हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "A good seal",
+              "ne": "राम्रोसँग बन्द हुनु"
+            },
+            {
+              "en": "A hot glass",
+              "ne": "तातो गिलास"
+            },
+            {
+              "en": "A metal card",
+              "ne": "धातुको कार्ड"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-crushed-can",
+      "number": "6.8",
+      "engine": "pressure",
+      "kind": "can",
+      "title": {
+        "en": "Crushing a can with air pressure",
+        "ne": "हावाको दबाबले क्यान खुम्च्याउनु"
+      },
+      "subtitle": {
+        "en": "Model the effect of a pressure difference.",
+        "ne": "दबाबको अन्तरको प्रभाव नमुनामा हेर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Understand how a pressure difference can cause a container to collapse.",
+        "ne": "दबाबको अन्तरले भाँडोलाई कसरी खुम्च्याउन सक्छ बुझ्नुहोस्।"
+      },
+      "steps": [
+        {
+          "en": "Use the model control to increase the pressure difference.",
+          "ne": "नियन्त्रणबाट दबाबको अन्तर बढाउनुहोस्।"
+        },
+        {
+          "en": "Watch the can model change shape.",
+          "ne": "क्यानको नमुनाको आकार परिवर्तन भएको हेर्नुहोस्।"
+        },
+        {
+          "en": "Compare the inside and outside pressure indicators.",
+          "ne": "भित्र र बाहिरको दबाब सूचक तुलना गर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "When pressure inside a container becomes lower than the pressure outside, the greater external pressure can crush it. This is a concept model, not a heating procedure.",
+        "ne": "भाँडोभित्रको दबाब बाहिरको भन्दा कम हुँदा बाहिरको बढी दबाबले यसलाई खुम्च्याउन सक्छ। यो अवधारणात्मक नमुना हो, तताउने विधि होइन।"
+      },
+      "materialsText": {
+        "en": "Can model · Pressure-difference control",
+        "ne": "क्यानको नमुना · दबाब अन्तर नियन्त्रण"
+      },
+      "safety": {
+        "en": "Do not heat or crush a real can as a home experiment. The real demonstration involves hot materials and must only be performed by a teacher with proper laboratory safety.",
+        "ne": "घरमा वास्तविक क्यान तताउने वा खुम्च्याउने प्रयास नगर्नुहोस्। वास्तविक प्रदर्शनमा तातो पदार्थ प्रयोग हुन सक्छ र उचित प्रयोगशाला सुरक्षासहित शिक्षकले मात्र गर्नुपर्छ।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "A container is more likely to collapse when…",
+            "ne": "भाँडो खुम्चिने सम्भावना बढी कहिले हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "Outside pressure is greater",
+              "ne": "बाहिरको दबाब बढी हुँदा"
+            },
+            {
+              "en": "Inside pressure is greater",
+              "ne": "भित्रको दबाब बढी हुँदा"
+            },
+            {
+              "en": "Both pressures are zero",
+              "ne": "दुवै दबाब शून्य हुँदा"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "Is this model a safe real heating experiment?",
+            "ne": "के यो नमुना वास्तविक तताउने सुरक्षित प्रयोग हो?"
+          },
+          "options": [
+            {
+              "en": "No, it is a concept model",
+              "ne": "होइन, यो अवधारणात्मक नमुना हो"
+            },
+            {
+              "en": "Yes, heat a can at home",
+              "ne": "हो, घरमा क्यान तताउनुहोस्"
+            },
+            {
+              "en": "Only with a plastic can",
+              "ne": "प्लास्टिकको क्यानमा मात्र"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-lung-manometer",
+      "number": "6.9",
+      "engine": "pressure",
+      "kind": "lung",
+      "title": {
+        "en": "Lung pressure and a manometer",
+        "ne": "फोक्सोको दबाब र म्यानोमिटर"
+      },
+      "subtitle": {
+        "en": "Explore pressure changes during breathing.",
+        "ne": "सास फेर्दा दबाबमा हुने परिवर्तन हेर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Relate changes in air pressure to movement in a manometer.",
+        "ne": "हावाको दबाबमा हुने परिवर्तन र म्यानोमिटरमा हुने चालबीच सम्बन्ध बुझ्नुहोस्।"
+      },
+      "steps": [
+        {
+          "en": "Move the breathing control towards exhale or inhale.",
+          "ne": "सास छोड्ने वा तान्ने दिशामा नियन्त्रण सार्नुहोस्।"
+        },
+        {
+          "en": "Observe the liquid levels in the U-tube.",
+          "ne": "U-आकारको नलीमा तरलको सतह हेर्नुहोस्।"
+        },
+        {
+          "en": "Compare the direction of level difference with the pressure change.",
+          "ne": "तरल सतहको अन्तरको दिशा र दबाब परिवर्तन तुलना गर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "A pressure difference between the air in the tube and the surrounding air causes the liquid levels in the manometer to differ.",
+        "ne": "नलीभित्रको हावा र वरपरको हावाबीच दबाबको अन्तर हुँदा म्यानोमिटरमा तरलका सतह फरक हुन्छन्।"
+      },
+      "materialsText": {
+        "en": "U-tube model · Air pressure control",
+        "ne": "U-आकारको नली नमुना · हावाको दबाब नियन्त्रण"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "A manometer indicates pressure difference through…",
+            "ne": "म्यानोमिटरले दबाबको अन्तर कसरी देखाउँछ?"
+          },
+          "options": [
+            {
+              "en": "Different liquid levels",
+              "ne": "तरलका फरक सतह"
+            },
+            {
+              "en": "A change in colour",
+              "ne": "रङ परिवर्तन"
+            },
+            {
+              "en": "A sound",
+              "ne": "ध्वनि"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "What causes the levels to differ?",
+            "ne": "तरलका सतह फरक हुनुको कारण के हो?"
+          },
+          "options": [
+            {
+              "en": "Pressure difference",
+              "ne": "दबाबको अन्तर"
+            },
+            {
+              "en": "Light intensity",
+              "ne": "प्रकाशको तीव्रता"
+            },
+            {
+              "en": "Temperature of the ruler",
+              "ne": "स्केलको तापक्रम"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-liquid-manometer",
+      "number": "6.10",
+      "engine": "pressure",
+      "kind": "liquid",
+      "title": {
+        "en": "Liquid pressure with a funnel and U-tube",
+        "ne": "फनेल र U-नलीबाट तरलको दबाब"
+      },
+      "subtitle": {
+        "en": "Model how liquid pressure changes with depth.",
+        "ne": "गहिराइसँगै तरलको दबाबमा हुने परिवर्तनको नमुना हेर्नुहोस्।"
+      },
+      "objective": {
+        "en": "Observe the pressure exerted by a liquid at different depths.",
+        "ne": "फरक गहिराइमा तरलले दिने दबाब अवलोकन गर्नुहोस्।"
+      },
+      "steps": [
+        {
+          "en": "Place the funnel sensor at a chosen depth in the liquid model.",
+          "ne": "तरलको नमुनामा फनेल सेन्सर चाहेको गहिराइमा राख्नुहोस्।"
+        },
+        {
+          "en": "Move the sensor deeper or closer to the surface.",
+          "ne": "सेन्सरलाई गहिरो वा सतह नजिक सार्नुहोस्।"
+        },
+        {
+          "en": "Observe the difference between the U-tube levels.",
+          "ne": "U-नलीका सतहबीचको अन्तर हेर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "The pressure at a point in a liquid increases with depth. The U-tube level difference represents the pressure difference in this model.",
+        "ne": "तरलभित्र कुनै बिन्दुमा हुने दबाब गहिराइसँगै बढ्छ। यस नमुनामा U-नलीको सतह अन्तरले दबाबको अन्तर देखाउँछ।"
+      },
+      "materialsText": {
+        "en": "Funnel sensor · U-tube model · Water",
+        "ne": "फनेल सेन्सर · U-नली नमुना · पानी"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "What does a larger U-tube level difference indicate in this model?",
+            "ne": "यस नमुनामा U-नलीको सतह अन्तर बढी हुँदा के जनाउँछ?"
+          },
+          "options": [
+            {
+              "en": "A greater pressure difference",
+              "ne": "बढी दबाब अन्तर"
+            },
+            {
+              "en": "Less liquid",
+              "ne": "कम तरल"
+            },
+            {
+              "en": "No pressure",
+              "ne": "दबाब छैन"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "At which position is liquid pressure greater?",
+            "ne": "कुन स्थानमा तरलको दबाब बढी हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "At greater depth",
+              "ne": "धेरै गहिराइमा"
+            },
+            {
+              "en": "At the surface",
+              "ne": "सतहमा"
+            },
+            {
+              "en": "Outside the liquid",
+              "ne": "तरल बाहिर"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
