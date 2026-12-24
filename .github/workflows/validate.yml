@@ -20,3 +20,9 @@ jobs:
           node-version: 22
       - name: Validate navigation, assets and learning data
         run: node scripts/validate-site.mjs
+
+      - name: Check simulation JavaScript syntax
+        run: |
+          node --check assets/js/practicals.js
+          node --check simulations/assets/js/simulation-core.js
+          node --check simulations/engines/pressure.js
