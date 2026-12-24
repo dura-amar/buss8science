@@ -1,0 +1,674 @@
+{
+  "schema_version": 1,
+  "language": [
+    "en",
+    "ne"
+  ],
+  "simulations": [
+    {
+      "id": "pressure-pen-tip",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Pen tip and pen back",
+        "ne": "कलमको टुप्पो र पछाडिको भाग"
+      },
+      "subtitle": {
+        "en": "How contact area changes pressure",
+        "ne": "सम्पर्क क्षेत्रफलले चापमा पार्ने प्रभाव"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Compare the pressure produced by the same force acting on different contact areas.",
+        "ne": "फरक सम्पर्क क्षेत्रफलमा उही बल लगाउँदा उत्पन्न हुने चाप तुलना गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A pen model, a soft surface and a force comparison.",
+        "ne": "कलमको नमुना, नरम सतह र बलको तुलना।"
+      },
+      "steps": [
+        {
+          "en": "Select the pen tip.",
+          "ne": "कलमको टुप्पो छान्नुहोस्।"
+        },
+        {
+          "en": "Apply a force and note the calculated pressure.",
+          "ne": "बल लगाएर गणना गरिएको चाप टिपोट गर्नुहोस्।"
+        },
+        {
+          "en": "Select the back of the pen and compare.",
+          "ne": "कलमको पछाडिको भाग छानेर तुलना गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "Choose either end. The model keeps the force the same while changing the contact area.",
+        "ne": "कुनै एक छेउ छान्नुहोस्। नमुनाले बल उही राखेर सम्पर्क क्षेत्रफल परिवर्तन गर्छ।"
+      },
+      "conclusion": {
+        "en": "For the same applied force, a smaller contact area produces greater pressure. This is why a pointed tip produces more pressure than a broad end.",
+        "ne": "उही बल लगाउँदा सानो सम्पर्क क्षेत्रफलमा बढी चाप उत्पन्न हुन्छ। त्यसैले फराकिलो भागको तुलनामा टुप्पोले बढी चाप दिन्छ।"
+      },
+      "safety": {
+        "en": "Do not press a real pen tip into your skin. This is a calculation model, not an instruction to test pressure on your body.",
+        "ne": "वास्तविक कलमको टुप्पो छालामा नघोच्नुहोस्। यो गणनाको नमुना हो, शरीरमा चाप परीक्षण गर्ने निर्देशन होइन।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "If force stays the same and area becomes smaller, what happens to pressure?",
+            "ne": "बल उही राखेर क्षेत्रफल घटाउँदा चापमा के हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "It increases",
+              "ne": "बढ्छ"
+            },
+            {
+              "en": "It decreases",
+              "ne": "घट्छ"
+            },
+            {
+              "en": "It becomes zero",
+              "ne": "शून्य हुन्छ"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "Which end has the smaller contact area?",
+            "ne": "कुन भागको सम्पर्क क्षेत्रफल सानो हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "The broad back",
+              "ne": "फराकिलो पछाडिको भाग"
+            },
+            {
+              "en": "The pointed tip",
+              "ne": "टुप्पो"
+            },
+            {
+              "en": "Both are always equal",
+              "ne": "दुवै सधैँ बराबर"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "pressure-brick-foam",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Brick on foam",
+        "ne": "फोममाथि इँटा"
+      },
+      "subtitle": {
+        "en": "Explore pressure and contact area",
+        "ne": "चाप र सम्पर्क क्षेत्रफलको अध्ययन"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Explore how the contact area of a brick affects the pressure it exerts on a surface.",
+        "ne": "इँटाको सम्पर्क क्षेत्रफलले सतहमा पर्ने चापमा पार्ने प्रभाव अध्ययन गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A brick model, foam surface and three possible contact faces.",
+        "ne": "इँटाको नमुना, फोमको सतह र तीनवटा सम्पर्क सतह।"
+      },
+      "steps": [
+        {
+          "en": "Choose a face of the brick.",
+          "ne": "इँटाको एउटा सतह छान्नुहोस्।"
+        },
+        {
+          "en": "Place the brick on the foam model.",
+          "ne": "फोमको नमुनामाथि इँटा राख्नुहोस्।"
+        },
+        {
+          "en": "Compare the calculated pressure for each face.",
+          "ne": "प्रत्येक सतहका लागि गणना गरिएको चाप तुलना गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "The model uses a constant weight of 20 N. Only the contact area changes.",
+        "ne": "नमुनामा २० N तौल स्थिर राखिएको छ। सम्पर्क क्षेत्रफल मात्र परिवर्तन हुन्छ।"
+      },
+      "conclusion": {
+        "en": "With the same weight, the smallest contact face produces the greatest pressure. A larger contact area spreads the force over a wider surface and reduces pressure.",
+        "ne": "उही तौलमा सबैभन्दा सानो सम्पर्क सतहले सबैभन्दा बढी चाप उत्पन्न गर्छ। ठूलो क्षेत्रफलले बललाई फराकिलो सतहमा फैलाएर चाप घटाउँछ।"
+      },
+      "safety": {
+        "en": "Use a lightweight model only. Do not place heavy bricks on a person's body or on fragile objects.",
+        "ne": "हलुका नमुना मात्र प्रयोग गर्नुहोस्। मानिसको शरीर वा फुट्न सक्ने वस्तुमाथि गह्रौँ इँटा नराख्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "Which face produces the greatest pressure for the same weight?",
+            "ne": "उही तौलमा कुन सतहले सबैभन्दा बढी चाप दिन्छ?"
+          },
+          "options": [
+            {
+              "en": "Largest area",
+              "ne": "सबैभन्दा ठूलो क्षेत्रफल"
+            },
+            {
+              "en": "Smallest area",
+              "ne": "सबैभन्दा सानो क्षेत्रफल"
+            },
+            {
+              "en": "All faces give equal pressure",
+              "ne": "सबै सतहमा बराबर चाप"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "question": {
+            "en": "What is the relationship between pressure and area when force is constant?",
+            "ne": "बल स्थिर हुँदा चाप र क्षेत्रफलबीच कस्तो सम्बन्ध हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "Direct",
+              "ne": "प्रत्यक्ष"
+            },
+            {
+              "en": "Inverse",
+              "ne": "व्युत्क्रमानुपाती"
+            },
+            {
+              "en": "No relationship",
+              "ne": "सम्बन्ध हुँदैन"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "pressure-water-jets",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Water jets at different depths",
+        "ne": "फरक गहिराइका पानीका धारा"
+      },
+      "subtitle": {
+        "en": "How liquid pressure changes with depth",
+        "ne": "गहिराइसँगै तरलको चापमा हुने परिवर्तन"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Explore how the pressure of a liquid changes with depth below its surface.",
+        "ne": "तरलको सतहबाट गहिराइ बढ्दा चाप कसरी परिवर्तन हुन्छ अध्ययन गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A water tank model with holes at different depths.",
+        "ne": "फरक गहिराइमा प्वाल भएको पानीको ट्याङ्कीको नमुना।"
+      },
+      "steps": [
+        {
+          "en": "Move the depth control to choose a hole.",
+          "ne": "प्वालको गहिराइ छान्न नियन्त्रण सार्नुहोस्।"
+        },
+        {
+          "en": "Observe the calculated liquid pressure.",
+          "ne": "गणना गरिएको तरलको चाप हेर्नुहोस्।"
+        },
+        {
+          "en": "Compare shallow and deep positions.",
+          "ne": "कम र बढी गहिराइका स्थान तुलना गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "This idealised model uses water density 1000 kg/m³ and g = 9.8 m/s². Jet range is illustrative, not a measured textbook value.",
+        "ne": "यस आदर्शीकृत नमुनामा पानीको घनत्व १००० kg/m³ र g = ९.८ m/s² लिइएको छ। धारको दूरी चित्रात्मक हो, पाठ्यपुस्तकको मापन होइन।"
+      },
+      "conclusion": {
+        "en": "Liquid pressure increases with depth. At a greater depth, there is a taller column of liquid above the point, so the pressure is greater.",
+        "ne": "तरलको चाप गहिराइसँगै बढ्छ। बढी गहिराइमा त्यस बिन्दुमाथि तरलको स्तम्भ अग्लो हुने भएकाले चाप बढी हुन्छ।"
+      },
+      "safety": {
+        "en": "Do not use electrical devices near real water. Keep this activity on screen or use a teacher-supervised water model.",
+        "ne": "वास्तविक पानीनजिक विद्युतीय उपकरण प्रयोग नगर्नुहोस्। यो गतिविधि स्क्रिनमा गर्नुहोस् वा शिक्षकको निगरानीमा पानीको नमुना प्रयोग गर्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "Where is liquid pressure greatest in a still tank?",
+            "ne": "स्थिर ट्याङ्कीमा तरलको चाप कहाँ सबैभन्दा बढी हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "Near the surface",
+              "ne": "सतह नजिक"
+            },
+            {
+              "en": "At greater depth",
+              "ne": "बढी गहिराइमा"
+            },
+            {
+              "en": "It is the same everywhere",
+              "ne": "सबै ठाउँमा उस्तै"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "question": {
+            "en": "Which expression gives liquid pressure due to depth?",
+            "ne": "गहिराइका कारण तरलको चाप कुन सूत्रले दिन्छ?"
+          },
+          "options": [
+            {
+              "en": "P = ρgh",
+              "ne": "P = ρgh"
+            },
+            {
+              "en": "P = F/A only",
+              "ne": "P = F/A मात्र"
+            },
+            {
+              "en": "P = mv",
+              "ne": "P = mv"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-inverted-glass",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Inverted glass and cardboard",
+        "ne": "उल्टो गिलास र गत्ता"
+      },
+      "subtitle": {
+        "en": "Explore atmospheric pressure",
+        "ne": "वायुमण्डलीय चापको अध्ययन"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Explore how a pressure difference can help support water and a card in an inverted-glass model.",
+        "ne": "चापको अन्तरले उल्टो गिलासमा पानी र गत्तालाई कसरी थाम्न सक्छ अध्ययन गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A transparent glass model, water and a card.",
+        "ne": "पारदर्शी गिलासको नमुना, पानी र गत्ता।"
+      },
+      "steps": [
+        {
+          "en": "Start with the glass upright.",
+          "ne": "गिलासलाई सिधा अवस्थाबाट सुरु गर्नुहोस्।"
+        },
+        {
+          "en": "Turn the model upside down.",
+          "ne": "नमुनालाई उल्ट्याउनुहोस्।"
+        },
+        {
+          "en": "Release the supporting hand in the model and observe.",
+          "ne": "नमुनामा समातिरहेको हात हटाएर अवलोकन गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "The illustration is a simplified pressure-balance model. It is not a measured force diagram.",
+        "ne": "यो चित्र चाप सन्तुलनको सरल नमुना हो। यो बलको मापन गरिएको चित्र होइन।"
+      },
+      "conclusion": {
+        "en": "In the classic demonstration, atmospheric pressure acting upward on the card helps balance the water pressure acting downward. A good seal is important.",
+        "ne": "प्रचलित प्रदर्शनमा गत्तामाथि तलबाट लाग्ने वायुमण्डलीय चापले पानीका कारण तलतिर लाग्ने चापलाई सन्तुलन गर्न मद्दत गर्छ। राम्रोसँग टाँसिएको हुनु महत्त्वपूर्ण हुन्छ।"
+      },
+      "safety": {
+        "en": "If trying the real demonstration, use a lightweight plastic cup over a tray with teacher supervision. Keep water away from electronics.",
+        "ne": "वास्तविक प्रदर्शन गर्दा शिक्षकको निगरानीमा ट्रेमाथि हलुका प्लास्टिकको कप प्रयोग गर्नुहोस्। पानीलाई विद्युतीय उपकरणबाट टाढा राख्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "What helps support the card in the classic demonstration?",
+            "ne": "प्रचलित प्रदर्शनमा गत्तालाई थाम्न केले मद्दत गर्छ?"
+          },
+          "options": [
+            {
+              "en": "Atmospheric pressure",
+              "ne": "वायुमण्डलीय चाप"
+            },
+            {
+              "en": "Magnetism",
+              "ne": "चुम्बकत्व"
+            },
+            {
+              "en": "Sound waves",
+              "ne": "ध्वनि तरङ्ग"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "Why is a good seal useful?",
+            "ne": "राम्रोसँग टाँसिएको हुनु किन उपयोगी हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "It prevents air entering easily",
+              "ne": "यसले हावा सजिलै पस्न रोक्छ"
+            },
+            {
+              "en": "It increases the glass weight",
+              "ne": "यसले गिलासको तौल बढाउँछ"
+            },
+            {
+              "en": "It removes gravity",
+              "ne": "यसले गुरुत्व हटाउँछ"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-crushed-can",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Crushing a can with air pressure",
+        "ne": "हावाको चापले क्यान खुम्च्याउनु"
+      },
+      "subtitle": {
+        "en": "Compare pressure inside and outside",
+        "ne": "भित्र र बाहिरको चाप तुलना"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Explore how a difference between internal and external pressure can compress a container.",
+        "ne": "भित्री र बाहिरी चापको अन्तरले भाँडोलाई कसरी खुम्च्याउन सक्छ अध्ययन गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A digital sealed-can model and a cooling control.",
+        "ne": "डिजिटल बन्द क्यानको नमुना र चिस्याउने नियन्त्रण।"
+      },
+      "steps": [
+        {
+          "en": "Begin with similar pressure inside and outside.",
+          "ne": "भित्र र बाहिरको चाप लगभग उस्तै अवस्थाबाट सुरु गर्नुहोस्।"
+        },
+        {
+          "en": "Increase the cooling level in the model.",
+          "ne": "नमुनामा चिस्याउने मात्रा बढाउनुहोस्।"
+        },
+        {
+          "en": "Compare internal and atmospheric pressure.",
+          "ne": "भित्री र वायुमण्डलीय चाप तुलना गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "This is a conceptual model of steam condensation and pressure difference. Values are illustrative, not experimental measurements.",
+        "ne": "यो बाफ सङ्घनन र चापको अन्तरको अवधारणात्मक नमुना हो। देखाइएका मान चित्रात्मक हुन्, प्रयोगबाट मापन गरिएका होइनन्।"
+      },
+      "conclusion": {
+        "en": "When vapour inside a container condenses, the internal pressure can fall. If the outside atmospheric pressure is then greater, it can push inward and crush the container.",
+        "ne": "भाँडाभित्रको बाफ सङ्घनन हुँदा भित्री चाप घट्न सक्छ। त्यसपछि बाहिरको वायुमण्डलीय चाप बढी भएमा यसले भित्रतिर धकेलेर भाँडो खुम्च्याउन सक्छ।"
+      },
+      "safety": {
+        "en": "Do not heat or crush a real can for this activity. Heating, steam and sudden collapse can cause serious burns or injury. Use the digital model only unless a trained teacher leads a safe demonstration.",
+        "ne": "यस गतिविधिका लागि वास्तविक क्यान नतताउनुहोस् वा नखुम्च्याउनुहोस्। ताप, बाफ र अचानक खुम्चिने प्रक्रियाले गम्भीर पोलाइ वा चोट पुर्‍याउन सक्छ। प्रशिक्षित शिक्षकले सुरक्षित प्रदर्शन नगरेसम्म डिजिटल नमुना मात्र प्रयोग गर्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "What happens to internal pressure when vapour condenses?",
+            "ne": "बाफ सङ्घनन हुँदा भित्री चापमा के हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "It can decrease",
+              "ne": "घट्न सक्छ"
+            },
+            {
+              "en": "It always doubles",
+              "ne": "सधैँ दोब्बर हुन्छ"
+            },
+            {
+              "en": "It becomes zero instantly",
+              "ne": "तुरुन्त शून्य हुन्छ"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "What can crush the can when its internal pressure is lower?",
+            "ne": "क्यानभित्रको चाप कम हुँदा कुन चापले यसलाई खुम्च्याउन सक्छ?"
+          },
+          "options": [
+            {
+              "en": "Outside atmospheric pressure",
+              "ne": "बाहिरी वायुमण्डलीय चाप"
+            },
+            {
+              "en": "Sound pressure only",
+              "ne": "ध्वनिको चाप मात्र"
+            },
+            {
+              "en": "Magnetic force",
+              "ne": "चुम्बकीय बल"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-lung-manometer",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Lung pressure and a manometer",
+        "ne": "फोक्सोको चाप र म्यानोमिटर"
+      },
+      "subtitle": {
+        "en": "Relate pressure difference to liquid levels",
+        "ne": "चापको अन्तर र तरलको तहबीच सम्बन्ध"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Explore how a pressure difference is represented by a difference in liquid levels in a U-tube manometer.",
+        "ne": "U-ट्युब म्यानोमिटरमा चापको अन्तरलाई तरलको तहको अन्तरले कसरी देखाउँछ अध्ययन गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A U-tube manometer model, coloured liquid and a pressure control.",
+        "ne": "U-ट्युब म्यानोमिटरको नमुना, रङ्गीन तरल र चाप नियन्त्रण।"
+      },
+      "steps": [
+        {
+          "en": "Set the pressure difference to zero.",
+          "ne": "चापको अन्तर शून्यमा मिलाउनुहोस्।"
+        },
+        {
+          "en": "Increase or decrease the simulated breath pressure.",
+          "ne": "नमुना श्वासको चाप बढाउनुहोस् वा घटाउनुहोस्।"
+        },
+        {
+          "en": "Observe the difference between the two liquid levels.",
+          "ne": "दुई तरल सतहबीचको अन्तर अवलोकन गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "The displayed level difference uses Δh = ΔP/(ρg), assuming water. This is a simplified manometer model.",
+        "ne": "देखाइएको तहको अन्तर Δh = ΔP/(ρg) सूत्रमा आधारित छ, जहाँ पानी मानिएको छ। यो म्यानोमिटरको सरल नमुना हो।"
+      },
+      "conclusion": {
+        "en": "A pressure difference across the two arms of a U-tube causes a difference in liquid levels. A larger pressure difference produces a larger level difference.",
+        "ne": "U-ट्युबका दुई भागमा चापको अन्तर हुँदा तरलको सतहमा अन्तर देखिन्छ। चापको अन्तर जति ठूलो हुन्छ, सतहको अन्तर पनि त्यति ठूलो हुन्छ।"
+      },
+      "safety": {
+        "en": "This is not a medical test and does not measure lung health. Do not share mouthpieces or blow forcefully into real glass tubing.",
+        "ne": "यो चिकित्सकीय परीक्षण होइन र यसले फोक्सोको स्वास्थ्य मापन गर्दैन। मुखमा राख्ने पाइप साझा नगर्नुहोस् र वास्तविक सिसाको ट्युबमा जोडले नफुक्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "What does a U-tube manometer show?",
+            "ne": "U-ट्युब म्यानोमिटरले के देखाउँछ?"
+          },
+          "options": [
+            {
+              "en": "Pressure difference",
+              "ne": "चापको अन्तर"
+            },
+            {
+              "en": "Temperature only",
+              "ne": "तापक्रम मात्र"
+            },
+            {
+              "en": "Mass only",
+              "ne": "पिण्ड मात्र"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "What happens to the level difference when pressure difference increases?",
+            "ne": "चापको अन्तर बढ्दा तरलको तहको अन्तरमा के हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "It increases",
+              "ne": "बढ्छ"
+            },
+            {
+              "en": "It always becomes zero",
+              "ne": "सधैँ शून्य हुन्छ"
+            },
+            {
+              "en": "It does not change",
+              "ne": "परिवर्तन हुँदैन"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "pressure-liquid-manometer",
+      "unit": "6.3",
+      "engine": "pressure",
+      "title": {
+        "en": "Liquid pressure with a funnel and U-tube",
+        "ne": "फनेल र U-ट्युबबाट तरलको चाप"
+      },
+      "subtitle": {
+        "en": "Explore pressure at different depths",
+        "ne": "फरक गहिराइमा चापको अध्ययन"
+      },
+      "unitTitle": {
+        "en": "Pressure",
+        "ne": "चाप"
+      },
+      "objective": {
+        "en": "Explore how pressure at a submerged funnel opening changes with depth and how a manometer represents it.",
+        "ne": "पानीभित्र डुबाइएको फनेलको मुखमा गहिराइसँगै चाप कसरी बदलिन्छ र म्यानोमिटरले कसरी देखाउँछ अध्ययन गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "A funnel, flexible tube, U-tube manometer model and water.",
+        "ne": "फनेल, लचिलो पाइप, U-ट्युब म्यानोमिटरको नमुना र पानी।"
+      },
+      "steps": [
+        {
+          "en": "Set the funnel opening at a chosen depth.",
+          "ne": "फनेलको मुखलाई छानिएको गहिराइमा राख्नुहोस्।"
+        },
+        {
+          "en": "Observe the calculated liquid pressure.",
+          "ne": "गणना गरिएको तरलको चाप अवलोकन गर्नुहोस्।"
+        },
+        {
+          "en": "Compare the manometer level difference at other depths.",
+          "ne": "अन्य गहिराइमा म्यानोमिटरको तहको अन्तर तुलना गर्नुहोस्।"
+        }
+      ],
+      "hint": {
+        "en": "The model assumes water and uses hydrostatic pressure P = ρgh. The U-tube level difference is an idealised equivalent water column.",
+        "ne": "नमुनामा पानी मानिएको छ र P = ρgh सूत्र प्रयोग गरिएको छ। U-ट्युबको तहको अन्तर आदर्शीकृत पानीको स्तम्भ हो।"
+      },
+      "conclusion": {
+        "en": "The pressure of a liquid increases with depth. In a water manometer, the difference in liquid levels represents the pressure difference.",
+        "ne": "तरलको चाप गहिराइसँगै बढ्छ। पानीको म्यानोमिटरमा तरलको सतहको अन्तरले चापको अन्तर देखाउँछ।"
+      },
+      "safety": {
+        "en": "Keep real water away from electrical devices. Use a plastic funnel and flexible tubing under teacher supervision.",
+        "ne": "वास्तविक पानीलाई विद्युतीय उपकरणबाट टाढा राख्नुहोस्। शिक्षकको निगरानीमा प्लास्टिकको फनेल र लचिलो पाइप प्रयोग गर्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "At a greater depth in the same liquid, pressure is…",
+            "ne": "एउटै तरलमा बढी गहिराइमा चाप..."
+          },
+          "options": [
+            {
+              "en": "Greater",
+              "ne": "बढी हुन्छ"
+            },
+            {
+              "en": "Smaller",
+              "ne": "कम हुन्छ"
+            },
+            {
+              "en": "Always zero",
+              "ne": "सधैँ शून्य हुन्छ"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "Which factors appear in P = ρgh?",
+            "ne": "P = ρgh मा कुन-कुन परिमाण हुन्छन्?"
+          },
+          "options": [
+            {
+              "en": "Density, gravity and depth",
+              "ne": "घनत्व, गुरुत्व र गहिराइ"
+            },
+            {
+              "en": "Mass and speed",
+              "ne": "पिण्ड र चाल"
+            },
+            {
+              "en": "Current and voltage",
+              "ne": "धारा र विभवान्तर"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
