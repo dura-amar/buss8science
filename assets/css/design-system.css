@@ -1,0 +1,76 @@
+/* Shared design system — Class 8 Science & Technology
+   Keep page-specific layouts in their own documents; use these tokens and primitives everywhere. */
+:root{
+  color-scheme:light;
+  --color-ink:#172b28;--color-muted:#62736e;--color-paper:#f3f7f4;--color-surface:#fff;
+  --color-line:#dfe9e2;--color-primary:#17634e;--color-primary-strong:#104b3d;
+  --color-primary-soft:#e5f3eb;--color-accent:#e4a64d;--color-accent-soft:#fbf3e5;
+  --color-focus:#a85d00;--radius-sm:9px;--radius-md:14px;--radius-lg:20px;
+  --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.25rem;--space-6:1.5rem;
+  --shadow-card:0 8px 24px rgba(24,65,49,.07);--shadow-raised:0 16px 38px rgba(24,65,49,.12);
+  --font-body:'DM Sans','Noto Sans Devanagari',Arial,sans-serif;
+  --font-display:'Literata',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--font-body);color:var(--color-ink);background-color:var(--color-paper);-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+button{touch-action:manipulation}
+a{color:var(--color-primary)}
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--color-focus)!important;outline-offset:3px!important}
+:where(button,input,select){min-height:44px}
+img,svg,video,canvas{max-width:100%;height:auto}
+.np,[lang="ne"]{font-family:'Noto Sans Devanagari','Mangal',sans-serif;line-height:1.9}
+.skip-link{position:fixed;z-index:1000;top:8px;left:8px;padding:11px 16px;border-radius:10px;background:#fff;color:var(--color-primary-strong);font-weight:700;box-shadow:var(--shadow-raised);transform:translateY(-160%);transition:transform .16s}
+.skip-link:focus{transform:translateY(0)}
+:where(.topbar,.top,.topbar *){min-width:0}
+:where(.topbar,.top){padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));}
+:where(.brand,.back,.foot,.links a){text-decoration:none}
+:where(.card,.topic,.item,.unit,.panel,.sidebar,.controls){border-color:var(--color-line)}
+:where(.card,.topic,.item,.unit,.panel){box-shadow:var(--shadow-card)}
+:where(.card,.topic,.item,.unit,.panel){border-radius:var(--radius-md)}
+:where(.card,.topic,.item,.unit,.panel){background:var(--color-surface)}
+:where(.card,.topic,.item,.unit,.panel){transition:box-shadow .18s ease,border-color .18s ease,transform .18s ease}
+:where(.card,.topic,.item,.unit,.panel):hover{border-color:#b8d1c1}
+:where(.section-head h2,.side-title,.unit-head h2,.section-title,.topic h4,.group,.unit h2){letter-spacing:-.025em}
+:where(.search,.controls input,.controls select,.bar input,.bar select){font-size:16px}
+:where(.unit-btn,.type-btn,.toggle,.lang button,.language button,.bar button,.retry,.quiet-btn){min-height:44px}
+:where(.unit-btn,.type-btn,.toggle,.lang button,.language button,.bar button){touch-action:manipulation}
+:where(.unit-btn[aria-current="page"],.unit-btn.active,.type-btn.active){font-weight:700}
+:where(.empty,[role="status"],[role="alert"]){overflow-wrap:anywhere}
+:where(.topic-content,.answer,.question,.translation,.overview p,.summary p){overflow-wrap:anywhere}
+@media(hover:hover) and (pointer:fine){
+  :where(.card,.topic,.item,.unit,.panel):hover{box-shadow:var(--shadow-raised)}
+}
+@media(max-width:700px){
+  html{scroll-padding-top:5rem}
+  :where(main){min-width:0}
+  :where(.topbar,.top){min-height:60px;height:auto;min-height:60px}
+  :where(main,.layout){padding-bottom:calc(42px + env(safe-area-inset-bottom))}
+  :where(.grid,.topic-grid){grid-template-columns:minmax(0,1fr)}
+  :where(.card,.topic,.item,.unit,.panel){min-width:0}
+  :where(.card){gap:13px}
+  :where(.unit-list){scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  :where(.unit-btn){scroll-snap-align:start;flex:0 0 auto}
+  :where(.unit-list,.filters,.bar){max-width:100%}
+  :where(.unit-list,.filters){scrollbar-width:thin}
+  :where(table){display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  :where(.footer,footer){padding-bottom:env(safe-area-inset-bottom)}
+}
+@media(max-width:420px){
+  :where(.stats){flex-wrap:wrap;gap:12px 18px}
+  :where(.unit-head){flex-direction:column}
+  :where(.controls){min-width:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+@media(forced-colors:active){
+  :where(.card,.topic,.item,.unit,.panel,.sidebar){border:1px solid CanvasText}
+  :where(.type-btn.active,.unit-btn.active){outline:2px solid Highlight}
+}
+@media print{
+  .skip-link{display:none!important}
+  body{background:#fff!important;color:#000!important}
+}
