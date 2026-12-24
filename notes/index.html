@@ -78,10 +78,12 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e4a6
 .formula{font-size:14px}.diagram .rich{font-size:14px}
 .overview,.outcomes,.summary,.topic{padding:20px}.terms,.formulas,.diagram{margin-top:18px;padding-top:14px}
 @media(max-width:600px){.overview,.outcomes,.summary,.topic{padding:16px}.lang button{padding:8px 10px;min-height:36px}.brand,.back{font-size:13px}.intro p{font-size:14px}.stat span{font-size:12px}.outcomes ul,.rich ol,.rich ul{padding-left:20px}}
-</style></head><body>
+</style><link rel="stylesheet" href="../assets/css/design-system.css">
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar"><a class="brand" href="../"><span class="mark">8</span>Science & Technology</a><div class="top-actions"><a class="back" href="../">← Learning hub</a><div class="lang" role="group" aria-label="Content language"><button data-lang="both" class="active">Both</button><button data-lang="en">English</button><button data-lang="np">नेपाली</button></div></div></header>
 <div class="layout"><aside class="sidebar"><div class="kicker">Study library</div><div class="side-title">Chapter Notes</div><div class="side-meta" id="unitCount">Loading units…</div><input class="search" id="search" type="search" placeholder="Search notes, terms and formulas…" aria-label="Search notes"><nav class="unit-list" id="unitList" aria-label="Units"></nav></aside>
-<main class="content"><section class="intro"><div class="kicker">Government of Nepal · CDC curriculum</div><h1>Class 8 Science & Technology</h1><p>Complete lesson notes organized by unit and topic. Study key concepts, definitions, formulas and activities in English, नेपाली, or both.</p><div class="stats"><div class="stat"><strong id="statUnits">—</strong><span>Units</span></div><div class="stat"><strong id="statTopics">—</strong><span>Topics</span></div><div class="stat"><strong>2</strong><span>Languages</span></div></div></section><div id="notes" aria-live="polite"></div><footer class="footer"><span>Class 8 Science & Technology · Bilingual chapter notes</span><span>English and Nepali · CDC Nepal Grade 8</span></footer></main></div>
+<main id="main-content" class="content"><section class="intro"><div class="kicker">Government of Nepal · CDC curriculum</div><h1>Class 8 Science & Technology</h1><p>Complete lesson notes organized by unit and topic. Study key concepts, definitions, formulas and activities in English, नेपाली, or both.</p><div class="stats"><div class="stat"><strong id="statUnits">—</strong><span>Units</span></div><div class="stat"><strong id="statTopics">—</strong><span>Topics</span></div><div class="stat"><strong>2</strong><span>Languages</span></div></div></section><div id="notes" aria-live="polite"></div><footer class="footer"><span>Class 8 Science & Technology · Bilingual chapter notes</span><span>English and Nepali · CDC Nepal Grade 8</span></footer></main></div>
 <script>
 const state={data:null,unit:null,lang:'both',query:''},$=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Turns the plain-text notes into paragraphs, numbered lists and bullet lists.
@@ -106,4 +108,8 @@ function renderSearch(){const q=state.query.trim().toLowerCase();if(!q){$('#note
 function render(){renderNav();renderSearch();document.documentElement.lang=state.lang==='np'?'ne':'en';document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('active',b.dataset.lang===state.lang);b.setAttribute('aria-pressed',String(b.dataset.lang===state.lang))})}
 async function init(){try{const r=await fetch('../data/notes.json');if(!r.ok)throw Error('Notes data could not be loaded');state.data=await r.json();state.unit=state.data.units[0];$('#unitCount').textContent=state.data.units.length+' units in this lesson library';$('#statUnits').textContent=state.data.units.length;$('#statTopics').textContent=allTopics().length;render()}catch(e){$('#unitCount').textContent='Content unavailable';$('#notes').innerHTML='<div class="empty" role="alert"><strong>Lesson notes could not be loaded.</strong><p>Please check your connection and try again.</p><button type="button" class="retry" id="retryNotes">Retry loading notes</button></div>';const retry=$('#retryNotes');if(retry)retry.onclick=init;console.error(e)}}
 $('#search').addEventListener('input',e=>{state.query=e.target.value;renderSearch()});document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{state.lang=b.dataset.lang;render()});init();
-</script></body></html>
+</script><script>
+/* Give Nepali passages an explicit language for assistive technology and pronunciation. */
+(()=>{const mark=()=>document.querySelectorAll('.np:not([lang])').forEach(node=>node.setAttribute('lang','ne'));mark();new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});})();
+</script>
+</body></html>
