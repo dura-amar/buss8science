@@ -36,7 +36,7 @@ function mount(root,cfg,lang){
   $('#conclusion-area',root).innerHTML=s.revealed?'<div class="conclusion"><strong>'+t.conclusion+'</strong><p>'+text(cfg.conclusion,lang)+'</p></div>':'';
  }
  function recordAction(label){s.revealed=false;update(label)}
- root.addEventListener('input',e=>{
+ if(root.__pressureInputHandler)root.removeEventListener('input',root.__pressureInputHandler);\n const inputHandler=e=>{
   if(e.target.id==='force'){s.force=Number(e.target.value);$('#force-value',root).textContent=s.force+' N';recordAction(t.force+': '+s.force+' N')}
   if(e.target.id==='depth'){s.depth=Number(e.target.value);$('#depth-value',root).textContent=s.depth+' cm';recordAction(t.depth+': '+s.depth+' cm')}
   if(e.target.id==='pressure'){s.pressure=Number(e.target.value);$('#pressure-value',root).textContent=s.pressure+' kPa';recordAction(t.inside+': '+s.pressure+' kPa')}
@@ -44,7 +44,7 @@ function mount(root,cfg,lang){
  });
  root.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.mode){s.mode=b.dataset.mode;recordAction(b.textContent.trim());root.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return}
+  if(b.dataset.mode){s.mode=b.dataset.mode;if(cfg.kind==='lung'){s.breath=b.dataset.mode==='inhale'?-3:b.dataset.mode==='exhale'?3:0;const slider=$('#breath',root);if(slider)slider.value=s.breath;const out=$('#breath-value',root);if(out)out.textContent=(s.breath>0?'+':'')+s.breath+' kPa'}recordAction(b.textContent.trim());root.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return}
   if(b.id==='invert'){s.mode=s.mode==='inverted'?'upright':'inverted';b.textContent=s.mode==='inverted'?(lang==='ne'?'गिलास सीधा गर्नुहोस्':'Return glass upright'):t.invert;recordAction(s.mode==='inverted'?t.invert:(lang==='ne'?'गिलास सीधा गरियो':'Glass returned upright'));return}
   if(b.id==='reveal'){s.revealed=true;update();return}
   if(b.id==='reset'){s.attempts=0;s.history=[];s.revealed=false;s.force=5;s.depth=50;s.pressure=60;s.breath=0;s.mode=cfg.kind==='contact'?'tip':cfg.kind==='brick'?'wide':cfg.kind==='glass'?'upright':'';mount(root,cfg,lang);return}
@@ -68,7 +68,7 @@ function calculate(c,s,t,l){
  let svg='',metrics='',summary='';
  const metric=(label,value)=>'<div class="metric"><span>'+label+'</span><strong>'+value+'</strong></div>';
  if(c.kind==='contact'){
-  const area=s.mode==='tip'?.02:1, p=s.force/area;
+  const area=s.mode==='tip' ? 0.02 : 1, p=s.force/area;
   svg='<svg viewBox="0 0 500 250" role="img" aria-label="Pen contact area model"><rect x="65" y="48" width="370" height="155" rx="16" fill="#e5f1e9"/><rect x="120" y="86" width="260" height="35" rx="10" fill="#2d5d4a"/><path d="M120 103 L85 103 L70 115 L85 127 L120 127Z" fill="#d79b43"/><rect x="120" y="86" width="260" height="35" rx="10" fill="#2d5d4a"/><path d="M250 125 V160" stroke="#d79b43" stroke-width="4" stroke-dasharray="5 5"/><path d="M238 153 L250 166 L262 153" fill="none" stroke="#d79b43" stroke-width="4"/><text x="250" y="190" text-anchor="middle" font-size="13" fill="#315d49">'+(s.mode==='tip'?(l==='ne'?'सानो टुप्पो क्षेत्र':'Small tip area'):(l==='ne'?'फराकिलो पछाडिको क्षेत्र':'Broad back area'))+'</text></svg>';
   metrics=metric(t.force,s.force+' N')+metric(t.area,area+' cm²')+metric(t.pressure,p.toFixed(1)+' N/cm²');summary=p.toFixed(1)+' N/cm²';}
  if(c.kind==='brick'){
