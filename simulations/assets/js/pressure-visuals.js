@@ -68,7 +68,7 @@ async function threeBrick(host,d,lang,button){
   if('ResizeObserver'in window)new ResizeObserver(resize).observe(host);
   renderer.render(scene,camera);
   const caption=document.createElement('p');caption.className='visual-caption';caption.textContent=lang==='ne'?'औँला वा माउसले तानेर इँटालाई घुमाउनुहोस्।':'Drag with a finger or mouse to rotate the brick.';holder.append(caption);
- }catch(error){button.disabled=false;button.textContent=lang==='ne'?'३D उपलब्ध छैन — २D नमुना प्रयोग गर्नुहोस्':'3D unavailable — use the 2D model';button.title='Three.js could not be loaded: '+error.message}
+ }catch(error){render(host,'brick',d,lang);const note=document.createElement('p');note.className='visual-caption';note.textContent=lang==='ne'?'३D लोड भएन; २D नमुना देखाइएको छ।':'3D could not load; the 2D model is shown.';host.append(note);}
 }
 function jets(host,d,lang){
  const s=base(host,lang==='ne'?'पानीको गहिराइ र धारको दूरी':'Water depth and jet reach');
