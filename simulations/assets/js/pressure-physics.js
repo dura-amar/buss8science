@@ -1,7 +1,6 @@
 (function(){
 'use strict';
-const G=9.81, RHO=1000, PATM=101325;
-const $=(o)=>Object.entries(o).forEach(([k,v])=>{});
+const G=9.81, RHO=1000;
 function setup(canvas,draw,initial){let current=initial;
  const paint=()=>{const w=Math.max(300,canvas.clientWidth||640),h=320,dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);canvas.style.height=h+'px';const c=canvas.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);draw(c,w,h,current)};
  if('ResizeObserver'in window)new ResizeObserver(paint).observe(canvas.parentElement);paint();return data=>{current=data;paint()};
@@ -67,7 +66,7 @@ const drawers={
   arrow(c,gx+gw/2,cardY-35,gx+gw/2,cardY-2,'#c17b36',4);
   label(c,w/2,cardY+58,(force).toFixed(2)+' N '+(ne?'मोडेलको थाम्ने बल':'model holding force'),12,'#17634e');
   label(c,w/2,80,(dp/1000).toFixed(2)+' kPa '+(ne?'चाप अन्तर':'pressure difference'),13,'#17634e','center','800');
-  label(c,w/2,300,d.sealed?(ne?'सील कायम: बाहिरी वायुमण्डलीय चापले पानीको तौल थाम्छ':'Seal intact: atmospheric pressure balances the water column'):(ne?'हावा छिरेको: चाप अन्तर हरायो':'Air leak: pressure difference is lost'),11,d.sealed?'#17634e':'#ad4b43');
+  label(c,w/2,300,d.released?(ne?'कार्ड छोडियो':'Card released'):d.sealed?(ne?'सील कायम: बाहिरी वायुमण्डलीय चापले पानीको तौल थाम्छ':'Seal intact: atmospheric pressure balances the water column'):(ne?'हावा छिरेको: चाप अन्तर हरायो':'Air leak: pressure difference is lost'),11,d.sealed?'#17634e':'#ad4b43');
  },
  can(c,w,h,d,ne){
   const T=d.temp,A=8.07131,B=1730.63,C=233.426,mmHg=Math.pow(10,A-B/(C+T)),pin=mmHg*133.322/1000,dp=Math.max(0,101.325-pin),ratio=dp/101.325;
@@ -82,10 +81,10 @@ const drawers={
   label(c,w/2,307,ne?'क्यानको वास्तविक खुम्चाइ सामग्री र आकारमा निर्भर हुन्छ':'Can deformation is schematic; real buckling depends on can strength and geometry',10,'#6b8176');
  },
  lung(c,w,h,d,ne){
-  const delta=Math.abs(d.pressure)/(RHO*G),half=delta*1000/2,mid=184,scale=2.1,top=mid-half*scale,bottom=mid+half*scale,x1=w*.38,x2=w*.62;
+  const delta=Math.abs(d.pressure)/(RHO*G),half=delta*100*2.1/2,mid=184,top=mid-half,bottom=mid+half,x1=w*.38,x2=w*.62;
   label(c,w/2,24,ne?'U-ट्युब म्यानोमिटर: श्वासको गेज चाप':'U-tube manometer: breathing gauge pressure',15);
   c.beginPath();c.moveTo(x1,65);c.lineTo(x1,mid+62);c.quadraticCurveTo(x1,mid+82,w/2,mid+82);c.quadraticCurveTo(x2,mid+82,x2,mid+62);c.lineTo(x2,65);c.strokeStyle='#617d73';c.lineWidth=7;c.lineJoin='round';c.stroke();
-  const leftY=d.pressure>=0?top:bottom,rightY=d.pressure>=0?bottom:top;
+  const leftY=d.pressure>=0?bottom:top,rightY=d.pressure>=0?top:bottom;
   line(c,x1,leftY,x1,mid+60,'#4ca7c3',5);line(c,x2,rightY,x2,mid+60,'#4ca7c3',5);
   rounded(c,x1-10,mid+55,20,28,6,'#4ca7c3');rounded(c,x2-10,mid+55,20,28,6,'#4ca7c3');
   line(c,x1,65,x1,Math.min(mid-20,leftY),'#617d73',5);line(c,x2,65,x2,Math.min(mid-20,rightY),'#617d73',5);
@@ -100,7 +99,7 @@ const drawers={
   const fy=55+depth*4.1;line(c,195,fy,245,fy,'#567d83',4);label(c,125,42,ne?'पानीको सतह':'Water surface',11);
   const top=mid-half,bottom=mid+half;
   c.beginPath();c.moveTo(x1,70);c.lineTo(x1,mid+60);c.quadraticCurveTo(x1,mid+82,w/2,mid+82);c.quadraticCurveTo(x2,mid+82,x2,mid+60);c.lineTo(x2,70);c.strokeStyle='#617d73';c.lineWidth=7;c.stroke();
-  line(c,x1,top,x1,mid+60,'#4ca7c3',5);line(c,x2,bottom,x2,mid+60,'#4ca7c3',5);
+  line(c,x1,bottom,x1,mid+60,'#4ca7c3',5);line(c,x2,top,x2,mid+60,'#4ca7c3',5);
   label(c,w*.78,95,(d.depth).toFixed(0)+' cm',16,'#17634e','center','800');label(c,w*.78,118,ne?'गहिराइ':'Depth',11);
   label(c,w*.78,160,p.toFixed(0)+' Pa',16,'#17634e','center','800');label(c,w*.78,182,ne?'जलस्थैतिक चाप':'Hydrostatic pressure',11);
   label(c,w/2,295,'Δh = '+(dh*100).toFixed(1)+' cm',15,'#17634e','center','800');
