@@ -8,6 +8,7 @@ const pages = [
   'solutions/index.html',
   'solutions/types/index.html',
   'practicals/index.html',
+  'simulations/index.html',
 ];
 const errors = [];
 const exists = async (file) => {
@@ -47,6 +48,7 @@ const pageScripts = [
   { page: 'solutions/index.html', script: 'assets/js/solutions.js' },
   { page: 'solutions/types/index.html', script: 'assets/js/solution-types.js' },
   { page: 'practicals/index.html', script: 'assets/js/practicals.js' },
+  { page: 'simulations/index.html', script: 'simulations/assets/js/app.js' },
 ];
 for (const { page, script } of pageScripts) {
   const source = await readFile(path.join(root, script), 'utf8');
@@ -59,6 +61,23 @@ const notes = JSON.parse(await readFile(path.join(root, 'data/notes.json'), 'utf
 const solutions = JSON.parse(await readFile(path.join(root, 'data/solutions.json'), 'utf8'));
 const activities = JSON.parse(await readFile(path.join(root, 'data/activities.json'), 'utf8'));
 const chapterMap = JSON.parse(await readFile(path.join(root, 'data/chapter-map.json'), 'utf8'));
+const simulationData = JSON.parse(await readFile(path.join(root, 'simulations/data/simulations.json'), 'utf8'));
+const activityItems = activities.chapters.flatMap((chapter) => chapter.items);
+const activityIds = activityItems.map((item) => item.id);
+if (activityIds.some((id) => !id)) errors.push('activities.json: every activity must have a stable id');
+if (new Set(activityIds).size !== activityIds.length) errors.push('activities.json: activity IDs must be unique');
+const simulationIds = simulationData.simulations.map((item) => item.id);
+if (new Set(simulationIds).size !== simulationIds.length) errors.push('simulations.json: simulation IDs must be unique');
+for (const simulation of simulationData.simulations) {
+  const activity = activityItems.find((item) => item.simulation?.id === simulation.id);
+  if (!activity) errors.push(`simulations.json: ${simulation.id} is not linked from activities.json`);
+  const engine = path.join(root, 'simulations/engines', `${simulation.engine}.js`);
+  if (!(await exists(engine))) errors.push(`simulations.json: missing engine ${simulation.engine}.js`);
+}
+for (const activity of activityItems.filter((item) => item.simulation)) {
+  if (!simulationIds.includes(activity.simulation.id)) errors.push(`activities.json: ${activity.id} points to missing simulation ${activity.simulation.id}`);
+  if (!['teacher-review', 'ready'].includes(activity.simulation.status)) errors.push(`activities.json: ${activity.id} has an invalid simulation status`);
+}
 const canonical = new Map(chapterMap.units.map((unit) => [unit.unit_id, unit]));
 
 for (const unit of notes.units) {
@@ -90,5 +109,5 @@ if (errors.length) {
 } else {
   const questionCount = solutions.chapters.reduce((total, chapter) =>
     total + chapter.sections.reduce((subtotal, section) => subtotal + section.items.length, 0), 0);
-  console.log(`Site validation passed: ${pages.length} pages, ${chapterMap.units.length} canonical units, ${questionCount} solution questions, and all local navigation/data references resolved.`);
+  console.log(`Site validation passed: ${pages.length} pages, ${chapterMap.units.length} canonical units, ${questionCount} solution questions, ${simulationData.simulations.length} simulations, and all local navigation/data references resolved.`);
 }
