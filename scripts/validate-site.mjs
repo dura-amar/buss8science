@@ -50,7 +50,7 @@ const jsFiles = [
 ];
 for (const jsFile of jsFiles) {
   const source = await readFile(path.join(root, jsFile), 'utf8');
-  for (const match of source.matchAll(/fetch\(\\s*["']([^"']+)["']/g)) {
+  for (const match of source.matchAll(/fetch\(\s*["']([^"']+)["']/g)) {
     const target = path.resolve(root, path.dirname(jsFile), match[1]);
     if (!(await exists(target))) errors.push(`${jsFile}: fetch target does not exist "${match[1]}"`);
   }
