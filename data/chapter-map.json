@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "description": "Canonical chapter/unit cross-reference used to keep notes, solutions and practical activities aligned.",
+  "units": [
+    {
+      "unit_id": "1",
+      "title_en": "Scientific Learning",
+      "notes_unit_id": "1",
+      "activities_unit_id": "1",
+      "solution_chapter_ids": [
+        "1",
+        "10a",
+        "10b",
+        "11a",
+        "11b"
+      ]
+    },
+    {
+      "unit_id": "2",
+      "title_en": "Information and Communication Technology (ICT)",
+      "notes_unit_id": "2",
+      "activities_unit_id": "2",
+      "solution_chapter_ids": [
+        "2"
+      ]
+    },
+    {
+      "unit_id": "3.1",
+      "title_en": "Cell",
+      "notes_unit_id": "3.1",
+      "activities_unit_id": "3.1",
+      "solution_chapter_ids": [
+        "3.1"
+      ]
+    },
+    {
+      "unit_id": "3.2",
+      "title_en": "Classification of Living Beings & Microorganisms",
+      "notes_unit_id": "3.2",
+      "activities_unit_id": "3.2",
+      "solution_chapter_ids": [
+        "3.2"
+      ]
+    },
+    {
+      "unit_id": "4.1",
+      "title_en": "Biodiversity",
+      "notes_unit_id": "4.1",
+      "activities_unit_id": "4.1",
+      "solution_chapter_ids": [
+        "4.1"
+      ]
+    },
+    {
+      "unit_id": "4.2",
+      "title_en": "Sustainable Development",
+      "notes_unit_id": "4.2",
+      "activities_unit_id": "4.2",
+      "solution_chapter_ids": [
+        "4.2"
+      ]
+    },
+    {
+      "unit_id": "5.1",
+      "title_en": "Reproduction",
+      "notes_unit_id": "5.1",
+      "activities_unit_id": "5.1",
+      "solution_chapter_ids": [
+        "5.1"
+      ]
+    },
+    {
+      "unit_id": "5.2",
+      "title_en": "Sexual Reproduction in Plants and Animals",
+      "notes_unit_id": "5.2",
+      "activities_unit_id": "5.2",
+      "solution_chapter_ids": [
+        "5.2"
+      ]
+    },
+    {
+      "unit_id": "5.3",
+      "title_en": "Seed: Structure, Dispersal & Germination",
+      "notes_unit_id": "5.3",
+      "activities_unit_id": "5.3",
+      "solution_chapter_ids": [
+        "5.3"
+      ]
+    },
+    {
+      "unit_id": "6.1",
+      "title_en": "Motion",
+      "notes_unit_id": "6.1",
+      "activities_unit_id": "6.1",
+      "solution_chapter_ids": [
+        "6.1"
+      ]
+    },
+    {
+      "unit_id": "6.2",
+      "title_en": "Lever",
+      "notes_unit_id": "6.2",
+      "activities_unit_id": "6.2",
+      "solution_chapter_ids": [
+        "6.2"
+      ]
+    },
+    {
+      "unit_id": "6.3",
+      "title_en": "Pressure",
+      "notes_unit_id": "6.3",
+      "activities_unit_id": "6.3",
+      "solution_chapter_ids": [
+        "6.3"
+      ]
+    },
+    {
+      "unit_id": "7.1",
+      "title_en": "Heat",
+      "notes_unit_id": "7.1",
+      "activities_unit_id": "7.1",
+      "solution_chapter_ids": [
+        "7.1"
+      ]
+    },
+    {
+      "unit_id": "7.2",
+      "title_en": "Light",
+      "notes_unit_id": "7.2",
+      "activities_unit_id": "7.2",
+      "solution_chapter_ids": [
+        "7.2"
+      ]
+    },
+    {
+      "unit_id": "7.3",
+      "title_en": "Sound",
+      "notes_unit_id": "7.3",
+      "activities_unit_id": "7.3",
+      "solution_chapter_ids": [
+        "7.3"
+      ]
+    },
+    {
+      "unit_id": "8",
+      "title_en": "Electricity and Magnetism",
+      "notes_unit_id": "8",
+      "activities_unit_id": "8",
+      "solution_chapter_ids": [
+        "8"
+      ]
+    },
+    {
+      "unit_id": "9",
+      "title_en": "Matter",
+      "notes_unit_id": "9",
+      "activities_unit_id": "9",
+      "solution_chapter_ids": [
+        "9a",
+        "9b"
+      ]
+    },
+    {
+      "unit_id": "10",
+      "title_en": "Materials Used in Daily Life",
+      "notes_unit_id": "10",
+      "activities_unit_id": "10",
+      "solution_chapter_ids": [
+        "10a",
+        "10b"
+      ]
+    },
+    {
+      "unit_id": "11",
+      "title_en": "The Earth and Universe",
+      "notes_unit_id": "11",
+      "activities_unit_id": "11",
+      "solution_chapter_ids": [
+        "11a",
+        "11b"
+      ]
+    }
+  ]
+}
