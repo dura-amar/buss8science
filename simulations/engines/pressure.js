@@ -36,20 +36,24 @@ function mount(root,cfg,lang){
   $('#conclusion-area',root).innerHTML=s.revealed?'<div class="conclusion"><strong>'+t.conclusion+'</strong><p>'+text(cfg.conclusion,lang)+'</p></div>':'';
  }
  function recordAction(label){s.revealed=false;update(label)}
- if(root.__pressureInputHandler)root.removeEventListener('input',root.__pressureInputHandler);\n const inputHandler=e=>{
+ if(root.__pressureInputHandler)root.removeEventListener('input',root.__pressureInputHandler);
+ const inputHandler=e=>{
   if(e.target.id==='force'){s.force=Number(e.target.value);$('#force-value',root).textContent=s.force+' N';recordAction(t.force+': '+s.force+' N')}
   if(e.target.id==='depth'){s.depth=Number(e.target.value);$('#depth-value',root).textContent=s.depth+' cm';recordAction(t.depth+': '+s.depth+' cm')}
   if(e.target.id==='pressure'){s.pressure=Number(e.target.value);$('#pressure-value',root).textContent=s.pressure+' kPa';recordAction(t.inside+': '+s.pressure+' kPa')}
   if(e.target.id==='breath'){s.breath=Number(e.target.value);$('#breath-value',root).textContent=(s.breath>0?'+':'')+s.breath+' kPa';recordAction(t.difference+': '+s.breath+' kPa')}
- });
- root.addEventListener('click',e=>{
+ };
+ root.__pressureInputHandler=inputHandler;root.addEventListener('input',inputHandler);
+ if(root.__pressureClickHandler)root.removeEventListener('click',root.__pressureClickHandler);
+ const clickHandler=e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.mode){s.mode=b.dataset.mode;if(cfg.kind==='lung'){s.breath=b.dataset.mode==='inhale'?-3:b.dataset.mode==='exhale'?3:0;const slider=$('#breath',root);if(slider)slider.value=s.breath;const out=$('#breath-value',root);if(out)out.textContent=(s.breath>0?'+':'')+s.breath+' kPa'}recordAction(b.textContent.trim());root.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return}
   if(b.id==='invert'){s.mode=s.mode==='inverted'?'upright':'inverted';b.textContent=s.mode==='inverted'?(lang==='ne'?'गिलास सीधा गर्नुहोस्':'Return glass upright'):t.invert;recordAction(s.mode==='inverted'?t.invert:(lang==='ne'?'गिलास सीधा गरियो':'Glass returned upright'));return}
   if(b.id==='reveal'){s.revealed=true;update();return}
   if(b.id==='reset'){s.attempts=0;s.history=[];s.revealed=false;s.force=5;s.depth=50;s.pressure=60;s.breath=0;s.mode=cfg.kind==='contact'?'tip':cfg.kind==='brick'?'wide':cfg.kind==='glass'?'upright':'';mount(root,cfg,lang);return}
   if(b.id==='check-quiz'){checkQuiz(root,cfg,lang);return}
- });
+ };
+ root.__pressureClickHandler=clickHandler;root.addEventListener('click',clickHandler);
  update();
 }
 function $(sel,root){return root.querySelector(sel)}
