@@ -14,7 +14,7 @@ async function boot(){
 }
 function render(){
  document.documentElement.lang=lang==='ne'?'ne':'en';
- setText('page-title',lang==='ne'?'दबाब प्रयोगशाला':'Pressure Lab');
+ setText('page-title',lang==='ne'?'दबाब प्रयोगशाला':'Pressure Lab');\n setText('hero-eyebrow',lang==='ne'?'अन्तरक्रियात्मक विज्ञान प्रयोगशाला · एकाइ ६.३':'INTERACTIVE SCIENCE LAB · UNIT 6.3');\n setText('back-link',lang==='ne'?'← क्रियाकलाप':'← Activities');\n setText('footer-label',lang==='ne'?'कक्षा ८ · विज्ञान तथा प्रविधि':'Grade 8 · Science and Technology');\n setText('footer-back',lang==='ne'?'क्रियाकलापमा फर्कनुहोस्':'Back to activities');\n document.title=lang==='ne'?'दबाब प्रयोगशाला — कक्षा ८ विज्ञान':'Pressure Lab — Grade 8 Science';
  setText('page-subtitle',lang==='ne'?'बल, क्षेत्रफल र गहिराइले दबाबमा पार्ने प्रभाव अन्वेषण गर्नुहोस्।':'Explore how pressure changes with force, area and depth.');
  setText('review-note',lang==='ne'?'शिक्षक पूर्वावलोकन · यो नमुना पाठ्यपुस्तक र विज्ञानसम्बन्धी समीक्षा हुन बाँकी छ। यसले सिकाइमा सहयोग गर्छ, वास्तविक प्रयोगको विकल्प होइन।':'Teacher preview · This model is awaiting textbook and science review. It supports learning and does not replace the real practical activity.');
  $('#language').textContent=lang==='en'?'नेपाली':'English';
