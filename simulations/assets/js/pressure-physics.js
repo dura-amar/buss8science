@@ -2,9 +2,9 @@
 'use strict';
 const G=9.81, RHO=1000, PATM=101325;
 const $=(o)=>Object.entries(o).forEach(([k,v])=>{});
-function setup(canvas,draw){
- const paint=()=>{const w=Math.max(300,canvas.clientWidth||640),h=320,dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);canvas.style.height=h+'px';const c=canvas.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);draw(c,w,h)};
- if('ResizeObserver'in window)new ResizeObserver(paint).observe(canvas.parentElement);paint();return paint;
+function setup(canvas,draw,initial){let current=initial;
+ const paint=()=>{const w=Math.max(300,canvas.clientWidth||640),h=320,dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);canvas.style.height=h+'px';const c=canvas.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);draw(c,w,h,current)};
+ if('ResizeObserver'in window)new ResizeObserver(paint).observe(canvas.parentElement);paint();return data=>{current=data;paint()};
 }
 function line(c,x1,y1,x2,y2,color='#2c7055',width=3){c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=color;c.lineWidth=width;c.stroke()}
 function arrow(c,x1,y1,x2,y2,color='#287c5b',width=3){line(c,x1,y1,x2,y2,color,width);const a=Math.atan2(y2-y1,x2-x1),s=9;c.beginPath();c.moveTo(x2,y2);c.lineTo(x2-s*Math.cos(a-.5),y2-s*Math.sin(a-.5));c.lineTo(x2-s*Math.cos(a+.5),y2-s*Math.sin(a+.5));c.closePath();c.fillStyle=color;c.fill()}
@@ -25,7 +25,7 @@ const drawers={
   label(c,w/2,300,ne?'सानो क्षेत्रफलमा उही बलले बढी चाप दिन्छ':'The same force produces greater pressure over a smaller area',12);
  },
  brick(c,w,h,d,ne){
-  const area=d.area/10000,p=d.weight/area,E=60000,thick=.025,compression=Math.min(.012,Math.max(0,p/E*thick)),foamY=226,foamH=36,scale=foamH/.012;
+  const area=d.area/10000,p=d.weight/area,compression=d.compression||0,foamY=226,foamH=36,scale=foamH/.012;
   label(c,w/2,24,ne?'इँटाको तौल र सम्पर्क क्षेत्रफल':'Brick weight and contact area',16);
   const bw=d.area===20?72:d.area===50?116:160,bh=62,bx=w*.5-bw/2,by=foamY-bh+compression*scale;
   rounded(c,w*.13,foamY,w*.74,foamH,7,'#b9ddc5','#78a98a');
@@ -35,7 +35,7 @@ const drawers={
   label(c,w/2,286,(ne?'दबिएको फोम (मोडेल): ':'Foam compression (model): ')+(compression*1000).toFixed(1)+' mm',13);
   label(c,w/2,66,(p/1000).toFixed(2)+' kPa',20,'#17634e','center','800');
   label(c,w/2,88,ne?'औसत सम्पर्क चाप':'Average contact pressure',12);
-  label(c,w/2,310,ne?'फोम: ६० kPa आदर्शीकृत प्रत्यास्थता मोडेल':'Foam response uses an idealised 60 kPa elastic modulus',10,'#6b8176');
+  label(c,w/2,310,(ne?'फोमको प्रत्यास्थता: ':'Foam elastic modulus: ')+(d.stiffness||60)+' kPa (idealised)',10,'#6b8176');
  },
  jets(c,w,h,d,ne){
   const H=d.height/100,depth=d.depth/100,drop=Math.max(.001,H-depth),v=Math.sqrt(2*G*depth),flight=Math.sqrt(2*drop/G),range=v*flight,scale=Math.min(220/H,Math.max(110,w*.34/H)),tankX=60,tankY=35,tankW=105,tankH=245,ground=tankY+tankH,waterY=ground-H*scale,holeY=ground-drop*scale;
@@ -62,7 +62,7 @@ const drawers={
   const gx=w*.34,gw=w*.32;
   c.beginPath();c.moveTo(gx,waterTop);c.lineTo(gx+12,cardY-5);c.lineTo(gx+gw-12,cardY-5);c.lineTo(gx+gw,waterTop);c.closePath();c.fillStyle='#d9eef1';c.fill();c.strokeStyle='#587d83';c.lineWidth=4;c.stroke();
   rounded(c,gx+8,waterTop+4,gw-16,cardY-waterTop-12,4,'#8fd0df');
-  rounded(c,gx-10,cardY-7,gw+20,12,4,d.released?'#d6a56f':'#9dabb0','#667a72');
+  const cardYActual=d.released?278:cardY;rounded(c,gx-10,cardYActual-7,gw+20,12,4,d.released?'#d6a56f':'#9dabb0','#667a72');
   arrow(c,gx+gw/2,cardY+35,gx+gw/2,cardY+5,d.sealed?'#27835d':'#b34b43',4);
   arrow(c,gx+gw/2,cardY-35,gx+gw/2,cardY-2,'#c17b36',4);
   label(c,w/2,cardY+58,(force).toFixed(2)+' N '+(ne?'मोडेलको थाम्ने बल':'model holding force'),12,'#17634e');
@@ -97,7 +97,7 @@ const drawers={
   const depth=d.depth/100,p=RHO*G*depth,dh=p/(RHO*G),mid=195,scale=2.1,half=dh*100*scale/2,x1=w*.38,x2=w*.62;
   label(c,w/2,24,ne?'तरलको गहिराइ र U-ट्युबको तह अन्तर':'Liquid depth and U-tube level difference',15);
   tank(c,45,55,150,205,55);
-  const fy=55+depth*100*1.5;line(c,195,fy,245,fy,'#567d83',4);label(c,125,42,ne?'पानीको सतह':'Water surface',11);
+  const fy=55+depth*4.1;line(c,195,fy,245,fy,'#567d83',4);label(c,125,42,ne?'पानीको सतह':'Water surface',11);
   const top=mid-half,bottom=mid+half;
   c.beginPath();c.moveTo(x1,70);c.lineTo(x1,mid+60);c.quadraticCurveTo(x1,mid+82,w/2,mid+82);c.quadraticCurveTo(x2,mid+82,x2,mid+60);c.lineTo(x2,70);c.strokeStyle='#617d73';c.lineWidth=7;c.stroke();
   line(c,x1,top,x1,mid+60,'#4ca7c3',5);line(c,x2,bottom,x2,mid+60,'#4ca7c3',5);
