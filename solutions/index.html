@@ -72,8 +72,10 @@ button,input,a{-webkit-tap-highlight-color:transparent}button{touch-action:manip
 .top-actions>a{text-decoration:none;font-weight:700;color:var(--green)}
 @media(max-width:460px){html{scroll-padding-top:116px}}
 </style>
+<link rel="stylesheet" href="../assets/css/design-system.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar">
 <a class="brand" href="../"><span class="brand-mark">8</span><span><span class="brand-name">Science & Technology</span><span class="brand-sub">Grade 8 · Learning hub</span></span></a>
 <div class="top-actions"><a class="quiet-btn" href="./types/">Browse by question type</a><div class="lang-switch" role="group" aria-label="Content language"><button data-lang="both" class="active">Both</button><button data-lang="en">English</button><button data-lang="np">नेपाली</button></div></div>
@@ -84,7 +86,7 @@ button,input,a{-webkit-tap-highlight-color:transparent}button{touch-action:manip
 <div class="search-wrap"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search questions…" aria-label="Search all questions"></div>
 <nav class="chapter-list" id="chapterList" aria-label="Chapters"></nav>
 </aside>
-<main class="content">
+<main id="main-content" class="content">
 <section class="intro"><div class="eyebrow">Government of Nepal · CDC curriculum</div><h1>Class 8 Science & Technology</h1><p>Complete exercise solutions, organized chapter by chapter. Read in English, नेपाली, or both languages together.</p><div class="stats"><div class="stat"><strong id="unitStat">—</strong><span>Learning units</span></div><div class="stat"><strong id="questionStat">—</strong><span>Solution entries</span></div><div class="stat"><strong>2</strong><span>Languages</span></div></div></section>
 <div class="toolbar"><div class="current-chapter"><div class="eyebrow" id="chapterEyebrow">Chapter 01</div><h2 id="chapterHeading">Loading…</h2><p id="chapterSub"></p></div><div class="toolbar-actions"><button class="quiet-btn" id="expandAll">Show all answers</button><button class="quiet-btn" id="print">Print chapter</button></div></div>
 <div id="results" aria-live="polite"></div>
@@ -113,5 +115,9 @@ $('#search').addEventListener('input',e=>{state.query=e.target.value;renderResul
 $('#expandAll').onclick=()=>{const items=state.query?allItems():state.chapter.sections.flatMap((s,si)=>s.items.map((it,ii)=>({...it,_key:state.chapter.chapter_id+'|'+si+'|'+ii})));const keys=items.map(i=>i._key);const collapse=keys.length>0&&keys.every(k=>state.expanded.has(k));keys.forEach(k=>collapse?state.expanded.delete(k):state.expanded.add(k));$('#expandAll').textContent=collapse?'Show all answers':'Hide all answers';renderResults()};
 $('#print').onclick=()=>window.print();
 init();
+</script>
+<script>
+/* Give Nepali passages an explicit language for assistive technology and pronunciation. */
+(()=>{const mark=()=>document.querySelectorAll('.np:not([lang])').forEach(node=>node.setAttribute('lang','ne'));mark();new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});})();
 </script>
 </body></html>
