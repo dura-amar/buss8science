@@ -35,27 +35,26 @@ for (const page of pages) {
     if (resolved && !(await exists(resolved))) errors.push(`${page}: missing local link or asset "${target}"`);
   }
   for (const match of html.matchAll(/href=["']#([^"']+)["']/gi)) {
-    if (!new RegExp(`\bid=["']${match[1]}["']`).test(html)) {
+    if (!html.includes(`id="${match[1]}"`) && !html.includes(`id='${match[1]}'`)) {
       errors.push(`${page}: fragment "#${match[1]}" has no matching element`);
     }
   }
   if (!/<main\b[^>]*id=["']main-content["']/.test(html)) errors.push(`${page}: missing main-content landmark`);
 }
 
-const jsFiles = [
-  'assets/js/notes.js',
-  'assets/js/solutions.js',
-  'assets/js/solution-types.js',
-  'assets/js/practicals.js',
+const pageScripts = [
+  { page: 'notes/index.html', script: 'assets/js/notes.js' },
+  { page: 'solutions/index.html', script: 'assets/js/solutions.js' },
+  { page: 'solutions/types/index.html', script: 'assets/js/solution-types.js' },
+  { page: 'practicals/index.html', script: 'assets/js/practicals.js' },
 ];
-for (const jsFile of jsFiles) {
-  const source = await readFile(path.join(root, jsFile), 'utf8');
+for (const { page, script } of pageScripts) {
+  const source = await readFile(path.join(root, script), 'utf8');
   for (const match of source.matchAll(/fetch\(\s*["']([^"']+)["']/g)) {
-    const target = path.resolve(root, path.dirname(jsFile), match[1]);
-    if (!(await exists(target))) errors.push(`${jsFile}: fetch target does not exist "${match[1]}"`);
+    const target = resolveLocal(page, match[1]);
+    if (target && !(await exists(target))) errors.push(`${page}: fetch target does not exist "${match[1]}"`);
   }
 }
-
 const notes = JSON.parse(await readFile(path.join(root, 'data/notes.json'), 'utf8'));
 const solutions = JSON.parse(await readFile(path.join(root, 'data/solutions.json'), 'utf8'));
 const activities = JSON.parse(await readFile(path.join(root, 'data/activities.json'), 'utf8'));
