@@ -14,7 +14,9 @@ function renderStatic(){
  document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(words[language][key])el.textContent=words[language][key]});
  if(!current)return;
  $('sim-title').textContent=t(current.title);$('sim-subtitle').textContent=t(current.subtitle);$('objective').textContent=t(current.objective);$('materials').textContent=t(current.materials);$('safety-copy').textContent=t(current.safety);
- $('unit-label').textContent=(language==='en'?'UNIT ':'एकाइ ')+current.unit+' · '+t(current.unitTitle).toUpperCase();\n if(conclusionShown){$('conclusion').textContent=t(current.conclusion);$('conclusion-lock').textContent='✓'}else{$('conclusion').textContent=words[language].conclusionLocked;$('conclusion-lock').textContent='⌑'}\n $('reveal-conclusion').disabled=!observations||conclusionShown;
+ $('unit-label').textContent=(language==='en'?'UNIT ':'एकाइ ')+current.unit+' · '+t(current.unitTitle).toUpperCase();
+ if(conclusionShown){$('conclusion').textContent=t(current.conclusion);$('conclusion-lock').textContent='✓'}else{$('conclusion').textContent=words[language].conclusionLocked;$('conclusion-lock').textContent='⌑'}
+ $('reveal-conclusion').disabled=!observations||conclusionShown;
  $('model-hint').textContent=t(current.hint);
  const steps=$('steps');steps.textContent='';current.steps.forEach(step=>{const li=make('li');const label=make('label');const cb=document.createElement('input');cb.type='checkbox';cb.style.marginRight='8px';label.append(cb,document.createTextNode(t(step)));li.append(label);steps.append(li)});
  renderQuiz();
