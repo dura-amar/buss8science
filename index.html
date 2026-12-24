@@ -31,13 +31,20 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .brand-name,.brand-sub{display:block}.body{position:relative;z-index:1}
-</style></head><body>
-<header class="topbar"><a class="brand" href="./"><span class="mark">8</span><span><span class="brand-name">Science & Technology</span><span class="brand-sub">Grade 8 · Learning hub</span></span></a><span class="top-note">Government of Nepal · CDC curriculum</span></header><main>
+</style><link rel="stylesheet" href="./assets/css/design-system.css">
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="topbar"><a class="brand" href="./"><span class="mark">8</span><span><span class="brand-name">Science & Technology</span><span class="brand-sub">Grade 8 · Learning hub</span></span></a><span class="top-note">Government of Nepal · CDC curriculum</span></header><main id="main-content">
 <section class="hero"><div class="eyebrow">A learning space for Grade 8</div><h1>Learn science.<br>Explore the world.</h1><p>Explore textbook exercise solutions, build understanding with chapter notes, and connect science concepts with practical experiments and activities.</p><div class="meta"><span>English & नेपाली</span><span class="dot"></span><span>Class 8 Science & Technology</span></div></section>
 <section><div class="section-head"><div><h2>Exercise solutions</h2><p>Choose how you want to explore the textbook answers.</p></div></div><div class="grid">
 <a class="card" href="./solutions/"><span class="icon">▤</span><span class="body"><span class="kicker">Explore by chapter</span><h3>Browse by Chapter</h3><p>Open a chapter and work through its exercise solutions in English, नेपाली, or both.</p><span class="foot">View chapter solutions <span>↗</span></span></span></a>
 <a class="card" href="./solutions/types/"><span class="icon">☷</span><span class="body"><span class="kicker">Explore by question type</span><h3>Browse by Question Type</h3><p>Focus revision on MCQs, differences, give-reasons, short and long answers, or numericals.</p><span class="foot">Explore question types <span>↗</span></span></span></a></div></section>
+<div class="dashboard-stats" aria-label="Learning hub contents"><div><strong>19</strong><span>lesson units</span></div><div><strong>29</strong><span>notes topics</span></div><div><strong>508</strong><span>exercise questions</span></div><div><strong>137</strong><span>activities</span></div></div>
 <section class="divider"><div class="section-head"><div><h2>Learn beyond the exercises</h2><p>Study concepts and connect them to hands-on learning.</p></div></div><div class="grid">
 <a class="card" href="./notes/"><span class="icon gold">▧</span><span class="body"><span class="kicker">Understand the concepts</span><h3>Chapter Notes</h3><p>Concise chapter-wise notes, key terms, definitions, diagrams and summaries.</p><span class="foot">Explore chapter notes <span>↗</span></span></span></a>
-<a class="card" href="./practicals/"><span class="icon gold">⚗</span><span class="body"><span class="kicker">Learn by doing</span><h3>Experiments & Activities</h3><p>Explore practical work, science experiments and classroom activities with clear steps.</p><span class="soon">Coming soon</span><span class="foot">Explore practical learning <span>↗</span></span></span></a></div></section>
-<footer><span>Class 8 Science & Technology · Learning Hub</span><span>Designed for bilingual learning · English and Nepali</span></footer></main></body></html>
+<a class="card" href="./practicals/"><span class="icon gold">⚗</span><span class="body"><span class="kicker">Learn by doing</span><h3>Experiments & Activities</h3><p>Explore practical work, science experiments and classroom activities with clear steps.</p><span class="foot">Explore practical learning <span>↗</span></span></span></a></div></section>
+<footer><span>Class 8 Science & Technology · Learning Hub</span><span>Designed for bilingual learning · English and Nepali</span></footer></main><script>
+/* Give Nepali passages an explicit language for assistive technology and pronunciation. */
+(()=>{const mark=()=>document.querySelectorAll('.np:not([lang])').forEach(node=>node.setAttribute('lang','ne'));mark();new MutationObserver(mark).observe(document.body,{childList:true,subtree:true});})();
+</script>
+</body></html>
