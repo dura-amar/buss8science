@@ -27,3 +27,4 @@ jobs:
           node --check simulations/assets/js/simulation-core.js
           node --check simulations/engines/pressure.js
           node --check simulations/assets/js/pressure-visuals.js
+          node --check simulations/assets/js/pressure-physics.js

@@ -9,3 +9,11 @@
 .visual-caption{margin:0;color:var(--sim-muted);font-size:12px;text-align:center}
 @media(max-width:600px){.science-visual svg{max-height:230px}.science-visual{overflow:hidden}.visual-3d-button{width:100%}}
 @media(prefers-reduced-motion:reduce){.three-stage canvas{touch-action:pan-y}}
+
+/* Physics-driven pressure simulation stage */
+.physics-stage{width:100%;border:1px solid #dce9e0;border-radius:16px;background:linear-gradient(145deg,#f5faf7,#edf6f2);padding:10px;overflow:hidden}
+.physics-canvas{display:block;width:100%;height:320px;max-width:100%;border-radius:10px}
+.physics-metrics{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.physics-results{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.physics-results .visual-box{flex:1 1 130px;min-width:120px;min-height:74px}
+@media(max-width:600px){.physics-stage{padding:5px}.physics-canvas{height:320px}.physics-results .visual-box{flex:1 1 42%}}

@@ -45,3 +45,26 @@ Do not mark Phase 1 complete for public release until the teacher review and dev
 - Three.js is deliberately not loaded for every simulation. It is reserved for concepts where spatial exploration adds learning value.
 - Matter.js is not included in the Pressure pilot: these activities are primarily about pressure relationships and do not need a general-purpose rigid-body physics engine. Consider it for later mechanics simulations only after defining the required physical model.
 - Three.js is loaded from a version-pinned jsDelivr URL only when the optional 3D brick view is selected. A failed CDN/WebGL load leaves the 2D model usable.
+
+
+## Physics-driven engine follow-up
+
+The seven pressure models now use a first-party Canvas 2D renderer. The calculations drive the diagrams directly; no general-purpose rigid-body library is used because these experiments are governed by pressure, hydrostatics, gas behaviour and manometer relations rather than collisions.
+
+| Activity | Model used | Important idealisation |
+|---|---|---|
+| 6.4 Pen contact | \\(P=F/A\\) | Contact areas are adjustable illustrative values; the drawing is not a calibrated material test. |
+| 6.5 Brick on foam | \\(P=F/A\\), with \\(\\delta=(P/E)L\\) | Foam is treated as a linear elastic layer with adjustable illustrative modulus; real foam is nonlinear. |
+| 6.6 Water jets | \\(P=\\rho gh\\), \\(v=\\sqrt{2gh}\\), projectile flight time and range | Ideal horizontal orifice flow, constant tank level during the short demonstration, no air resistance or viscosity. |
+| 6.7 Inverted glass/card | Hydrostatic pressure difference \\(\\Delta P=\\rho gh\\) and holding force \\(F=\\Delta P A\\) | Ideal airtight seal; the leak control removes the pressure difference. |
+| 6.8 Crushing can | Antoine saturation-vapour-pressure relation for water, compared with atmospheric pressure | Assumes steam has displaced most air; shell deformation is deliberately schematic, not a strength prediction. |
+| 6.9 Lung manometer | \\(\\Delta h=\\Delta P/(\\rho g)\\) | Water manometer; gauge pressure is an adjustable educational input, not a medical measurement. |
+| 6.10 Liquid pressure | \\(P=\\rho gh\\) and U-tube relation | Water and same-fluid manometer; ideal static fluid. |
+
+The canvas is redrawn from the current control state, with responsive sizing and no external runtime dependency. These are physics-based educational models, not full computational-fluid-dynamics or material-failure solvers. Their diagrams must be checked against the printed textbook procedure and by a science teacher before public release.
+
+### Remaining validation
+- [ ] Run the repository validator and JavaScript syntax checks.
+- [ ] Test all seven activities on iOS Safari and Android Chrome.
+- [ ] Check keyboard operation, screen-reader descriptions and Nepali labels.
+- [ ] Teacher review of textbook alignment, model assumptions, units and safety.
