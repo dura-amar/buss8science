@@ -5,4 +5,32 @@ body{background:radial-gradient(ellipse at 8% 0%,#b8e0c933,transparent 32rem),va
 .mark{background:linear-gradient(145deg,#1d7659,#104b3d);border-radius:11px;box-shadow:0 5px 13px #17634e35}
 .panel{border-radius:16px;box-shadow:0 7px 22px #1841310a}
 .links a{border-radius:10px;padding:11px 15px}
-</style></head><body><header class="top"><a class="brand" href="../"><span class="mark">8</span>Science & Technology</a></header><main><div class="eyebrow">Practical learning</div><h1>Experiments & Activities</h1><p class="lead">Explore science experiments, practical work and classroom activities with materials, procedures, observations and conclusions.</p><section class="panel"><span class="icon">⚗</span><div><h2>Content is being prepared</h2><p>This section is part of the learning hub structure. Its chapter-wise content will be added later. You can continue using the exercise solutions in the meantime.</p></div></section><div class="links"><a href="../solutions/">Explore exercise solutions</a><a class="secondary" href="../">Back to learning hub</a></div></main></body></html>
+
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;align-items:center}.bar button,.bar select,.bar input{font:600 12px 'DM Sans',Arial,sans-serif;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px;padding:9px 13px}.bar select{max-width:100%}.bar input{flex:1;min-width:180px;font-weight:500}.bar button{cursor:pointer}.bar button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.count{color:var(--muted);font-size:12px;margin:14px 0 0}.unit{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:16px}.unit h2{font:600 19px Literata,Georgia,serif;margin:2px 0 10px}.unit ul{list-style:none;margin:0;padding:0}.unit li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line)}.tag{flex:0 0 122px;font-size:11px;font-weight:700;color:var(--green)}.sim{margin-left:auto;white-space:nowrap;font-size:10px;font-weight:700;background:#f7f0e4;color:#80591f;border-radius:99px;padding:2px 8px}
+@media(max-width:600px){.unit{padding:16px}.unit li{flex-wrap:wrap;gap:2px 10px}.tag{flex-basis:100%}}
+@media print{.top,.bar,.links{display:none}body{background:#fff}main{padding:0}.unit{border:0;padding:0;box-shadow:none}.unit li{break-inside:avoid}.unit h2{break-after:avoid}}
+</style></head><body><header class="top"><a class="brand" href="../"><span class="mark">8</span>Science & Technology</a></header><main><div class="eyebrow">Practical learning</div><h1>Experiments & Activities</h1><p class="lead">Experiments, activities and project work from the Grade 8 textbook, listed unit by unit.</p><div class="bar" role="group" aria-label="Filter the list"><button data-type="" aria-pressed="true">All</button><button data-type="experiment" aria-pressed="false">Experiments</button><button data-type="activity" aria-pressed="false">Activities</button><button data-type="project" aria-pressed="false">Project work</button><button id="sim" aria-pressed="false">Simulation candidates</button><select id="unit" aria-label="Unit"><option value="">All units</option></select><input id="q" type="search" placeholder="Search by title or number" aria-label="Search"><button id="print">Print list</button></div><p class="count" id="count" role="status">Loading…</p><div id="list"></div><noscript><p>Turn on JavaScript to see the list.</p></noscript><div class="links"><a href="../solutions/">Explore exercise solutions</a><a class="secondary" href="../">Back to learning hub</a></div></main><script>
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+const names={experiment:'Experiment',activity:'Activity',project:'Project work'};
+let chapters=[],type='',simOnly=false;
+function render(){
+  const q=$('q').value.trim().toLowerCase(),unit=$('unit').value,list=$('list');let n=0;list.textContent='';
+  for(const c of chapters){
+    if(unit&&c.unit!==unit)continue;
+    const items=c.items.filter(i=>(!type||i.type===type)&&(!simOnly||i.simulation_candidate)&&(!q||(names[i.type]+' '+(i.number||'')+' '+i.title_en).toLowerCase().includes(q)));
+    if(!items.length)continue;n+=items.length;
+    const box=el('section','','unit'),ul=el('ul');
+    box.append(el('div','Unit '+c.unit,'eyebrow'),el('h2',c.title_en),ul);
+    for(const i of items){const li=el('li');li.append(el('span',names[i.type]+(i.number?' '+i.number:''),'tag'),el('span',i.title_en));if(i.simulation_candidate)li.append(el('span','Simulation idea','sim'));ul.append(li)}
+    list.append(box);
+  }
+  $('count').textContent=n?n+(n===1?' item':' items'):'Nothing matches these filters.';
+}
+document.querySelectorAll('[data-type]').forEach(b=>b.onclick=()=>{type=b.dataset.type;document.querySelectorAll('[data-type]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('sim').onclick=()=>{simOnly=!simOnly;$('sim').setAttribute('aria-pressed',simOnly);render()};
+$('q').oninput=$('unit').onchange=render;
+$('print').onclick=()=>print();
+fetch('../data/activities.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{chapters=d.chapters;for(const c of chapters)$('unit').add(new Option('Unit '+c.unit+': '+c.title_en,c.unit));render()}).catch(()=>{$('count').textContent='The list could not be loaded. Please refresh the page.'});
+</script></body></html>
