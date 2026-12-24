@@ -1,0 +1,1196 @@
+{
+  "metadata": {
+    "title": "Class 8 Science and Technology - Complete Lesson Notes (Start to Finish)",
+    "curriculum": "CDC Nepal (Grade 8)",
+    "language": "Bilingual (English & Nepali)",
+    "total_units": 19,
+    "description": "Comprehensive, start-to-finish structured lesson notes covering all concepts, definitions, formulas, procedures, diagrams, and summaries across all units of Grade 8 Science and Technology."
+  },
+  "units": [
+    {
+      "unit_id": "1",
+      "unit_title_en": "Scientific Learning",
+      "unit_title_np": "वैज्ञानिक सिकाइ",
+      "overview_en": "Scientific learning is a systematic process of gaining knowledge about the natural world through observation, experimentation, hypothesis testing, and logical analysis.",
+      "overview_np": "वैज्ञानिक सिकाइ भनेको अवलोकन, प्रयोग, उपकल्पना परीक्षण र तार्किक विश्लेषणद्वारा प्राकृतिक संसारको बारेमा ज्ञान हासिल गर्ने एक व्यवस्थित प्रक्रिया हो।",
+      "key_learning_outcomes_en": [
+        "Understand and apply steps of scientific methodology.",
+        "Identify lab equipment and safety protocols.",
+        "Measure physical quantities with appropriate units and minimize errors.",
+        "Write structured research and experimental reports."
+      ],
+      "key_learning_outcomes_np": [
+        "वैज्ञानिक पद्धतिका चरणहरू बुझ्न र प्रयोग गर्न।",
+        "प्रयोगशालाका सामग्री र सुरक्षा नियमहरू पहिचान गर्न।",
+        "उपयुक्त एकाइहरू प्रयोग गरी भौतिक परिमाण नाप्न र त्रुटि कम गर्न।",
+        "व्यवस्थित अनुसन्धान तथा प्रयोग प्रतिवेदन तयार गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "1.1 Steps of Scientific Inquiry",
+          "section_title_np": "१.१ वैज्ञानिक अनुसन्धानका चरणहरू",
+          "topics": [
+            {
+              "topic_title_en": "Scientific Method Steps",
+              "topic_title_np": "वैज्ञानिक पद्धतिका चरणहरू",
+              "content_en": "Scientific inquiry follows a structured pathway: 1. Identification of Problem / Question: Curiosity leads to defining a specific scientific question. 2. Observation & Background Research: Gathering information through senses and previous literature. 3. Formulating Hypothesis: Proposing a testable educated guess. 4. Experimentation & Data Collection: Conducting controlled tests while maintaining independent, dependent, and controlled variables. 5. Data Analysis: Organising data into tables, graphs, and charts. 6. Conclusion: Confirming or rejecting the hypothesis based on evidence.",
+              "content_np": "वैज्ञानिक अनुसन्धान व्यवस्थित चरणहरूमा आधारित हुन्छ: १. समस्याको पहिचान: उत्सुकताबाट स्पष्ट वैज्ञानिक प्रश्न खडा गर्ने। २. अवलोकन र पूर्व अध्ययन: ज्ञानेन्द्रिय र पूर्व साहित्य प्रयोग गरी सूचना संकलन गर्ने। ३. उपकल्पना निर्माण: परीक्षण गर्न सकिने अनुमानित निष्कर्ष प्रस्तुत गर्ने। ४. प्रयोग र तथ्य संकलन: नियन्त्रित, स्वतन्त्र र आश्रित चरहरू कायम राखी प्रयोग गर्ने। ५. तथ्य विश्लेषण: संकलित तथ्याङ्कलाई तालिका र रेखाचित्रमा प्रस्तुत गर्ने। ६. निष्कर्ष: प्रमाणको आधारमा उपकल्पना स्वीकार वा अस्वीकार गर्ने।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Hypothesis",
+                  "term_np": "उपकल्पना",
+                  "definition_en": "A proposed testable explanation for a phenomenon based on observation.",
+                  "definition_np": "अवलोकनको आधारमा कुनै घटनाको परीक्षण योग्य अनुमानित स्पष्टीकरण।"
+                },
+                {
+                  "term_en": "Controlled Variable",
+                  "term_np": "नियन्त्रित चर",
+                  "definition_en": "Factors kept constant during an experiment to ensure a fair test.",
+                  "definition_np": "प्रयोगलाई निष्पक्ष बनाउन सम्पूर्ण प्रक्रियाभरि स्थिर राखिने तत्व।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Flowchart showing Problem -> Observation -> Hypothesis -> Experiment -> Analysis -> Conclusion.",
+              "diagram_or_activity_notes_np": "समस्या -> अवलोकन -> उपकल्पना -> प्रयोग -> विश्लेषण -> निष्कर्ष दर्शाइएको फ्लोचार्ट।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "1.2 Laboratory Safety & Scientific Report",
+          "section_title_np": "१.२ प्रयोगशाला सुरक्षा र वैज्ञानिक प्रतिवेदन",
+          "topics": [
+            {
+              "topic_title_en": "Lab Safety Rules & Report Writing",
+              "topic_title_np": "प्रयोगशाला सुरक्षा नियम र प्रतिवेदन लेखन",
+              "content_en": "Safety Rules: Wear safety goggles, lab coat, and gloves. Never taste or directly inhale chemicals. Know the location of fire extinguishers and first aid kits. Dispose of chemical waste according to safety protocols.\nScientific Report Structure: Title, Objectives, Materials Required, Theory/Principle, Methodology/Procedure, Observation Table, Calculations, Result, Precautions, and Conclusion.",
+              "content_np": "सुरक्षा नियमहरू: चश्मा, ल्याब कोट र पन्जा लगाउने। रसायनहरू चाख्न वा सिधै सुँघ्न नहुने। अग्नि शामक र प्राथमिक उपचार बक्सको स्थान थाहा पाउने। रसायनिक फोहोरको उचित व्यवस्थापन गर्ने।\nवैज्ञानिक प्रतिवेदनको ढाँचा: शीर्षक, उद्देश्य, आवश्यक सामग्री, सिद्धान्त, विधि, अवलोकन तालिका, हिसाब, परिणाम, सावधानी र निष्कर्ष।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Scientific Report",
+                  "term_np": "वैज्ञानिक प्रतिवेदन",
+                  "definition_en": "A formal document describing the objectives, procedures, results, and conclusions of a scientific experiment.",
+                  "definition_np": "वैज्ञानिक प्रयोगका उद्देश्य, विधि, नतिजा र निष्कर्षको औपचारिक दस्ताबेज।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Hazard symbols diagram including Flammable, Toxic, Corrosive, and Explosive labels.",
+              "diagram_or_activity_notes_np": "ज्वलनशील, विषाक्त, क्षयात्मक र विस्फोटक जस्ता खतराका संकेतहरूको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 1 establishes foundational inquiry skills, lab safety protocols, and standard formats for conducting experiments and writing scientific reports.",
+      "summary_np": "एकाइ १ ले वैज्ञानिक अनुसन्धानका आधारभूत सीप, प्रयोगशाला सुरक्षा र वैज्ञानिक प्रतिवेदन तयार पार्ने तरिका सिकाउँछ।"
+    },
+    {
+      "unit_id": "2",
+      "unit_title_en": "Information and Communication Technology (ICT)",
+      "unit_title_np": "सूचना तथा सञ्चार प्रविधि",
+      "overview_en": "ICT encompasses digital tools, hardware, software, networking, cyber security, and emerging technological innovations like AI, Virtual Reality, Cloud Computing, and Robotics.",
+      "overview_np": "सूचना तथा सञ्चार प्रविधिमा डिजिटल उपकरण, हार्डवेयर, सफ्टवेयर, नेटवर्किङ, साइबर सुरक्षा र एआई, भर्चुअल रियालिटी, क्लाउड कम्प्युटिङ जस्ता आधुनिक प्रविधिहरू समावेश छन्।",
+      "key_learning_outcomes_en": [
+        "Understand functions of modern ICT hardware (ATM, Router, Wi-Fi).",
+        "Utilize web search engines, blogs, and online research tools safely.",
+        "Adhere to computer code of conduct and Cyber Laws.",
+        "Comprehend applications of Artificial Intelligence, Cloud Computing, and Robotics."
+      ],
+      "key_learning_outcomes_np": [
+        "आधुनिक सूचना प्रविधिका उपकरणहरू (ATM, Router, Wi-Fi) को कार्य बुझ्न।",
+        "वेब सर्च इन्जिन, ब्लग र डिजिटल सामग्री सुरक्षित रूपमा प्रयोग गर्न।",
+        "कम्प्युटर आचारसंहिता र साइबर ऐनको पालना गर्न।",
+        "कृत्रिम बौद्धिकता (AI), क्लाउड कम्प्युटिङ र रोबोटिक्सका प्रयोगहरू बुझ्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "2.1 ICT Hardware & Digital Ecosystem",
+          "section_title_np": "२.१ डिजिटल उपकरण र सञ्चार माध्यम",
+          "topics": [
+            {
+              "topic_title_en": "Modern ICT Devices & Web Tools",
+              "topic_title_np": "आधुनिक प्रविधि उपकरण र वेब टुलहरू",
+              "content_en": "1. Automated Teller Machine (ATM): An electronic telecommunications outlet enabling banking transactions without human tellers.\n2. Router & Wi-Fi: Routers direct data packets between computer networks; Wi-Fi provides wireless local networking based on IEEE 802.11 standards.\n3. Search Engines & Blogs: Search engines (e.g., Google, Bing) index internet pages using crawlers; blogs provide digital publishing platforms for information sharing.",
+              "content_np": "१. एटिएम (ATM): बैंक प्रतिनिधि बिना नै वित्तीय कारोबार गर्न सकिने इलेक्ट्रोनिक उपकरण। २. राउटर र वाइफाइ: राउटरले नेटवर्क बिच डेटा प्याकेट पठाउँछ भने वाइफाइले ताररहित इन्टरनेट सेवा प्रदान गर्छ। ३. सर्च इन्जिन र ब्लग: सर्च इन्जिन (जस्तै गुगल) ले इन्टरनेट सामग्री खोज्छ भने ब्लगले विचार र जानकारी प्रकाशन गर्न मद्दत गर्छ।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Router",
+                  "term_np": "राउटर",
+                  "definition_en": "A networking device that forwards data packets between computer networks.",
+                  "definition_np": "कम्प्युटर नेटवर्कहरूबिच डेटा ट्रान्सफर गर्ने उपकरण।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Network topology showing Router connecting Devices wirelessly.",
+              "diagram_or_activity_notes_np": "राउटरले विभिन्न डिजिटल उपकरणहरूलाई ताररहित रूपमा जोडेको रेखाचित्र।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "2.2 Cybersecurity & Emerging Technologies",
+          "section_title_np": "२.२ साइबर सुरक्षा र आधुनिक प्रविधिहरू",
+          "topics": [
+            {
+              "topic_title_en": "Cyber Law, AI, VR, Cloud & Robotics",
+              "topic_title_np": "साइबर ऐन, एआई, भर्चुअल रियालिटी, क्लाउड र रोबोटिक्स",
+              "content_en": "1. Cyber Ethics & Cyber Law: Regulations preventing digital crimes like hacking, identity theft, software piracy, and online harassment (e.g., Electronic Transactions Act in Nepal).\n2. Artificial Intelligence (AI): Simulation of human intelligence processes by computer systems, such as machine learning and natural language processing.\n3. Virtual Reality (VR): Computer-generated 3D simulation of environments used in education, simulation, and entertainment.\n4. Cloud Computing: On-demand delivery of computing services (servers, storage, databases) over the Internet.\n5. Robotics: Interdisciplinary branch combining engineering and computer science to design automated machines (robots) capable of assisting human tasks.",
+              "content_np": "१. साइबर नीति र ऐन: ह्याकिङ, चरित्र हत्या र डिजिटल अपराध रोक्न बनाइएको नियम (जस्तै नेपालको विद्युतीय कारोबार ऐन)। २. कृत्रिम बौद्धिकता (AI): कम्प्युटर प्रणालीद्वारा मानव बुद्धिमत्ताको अनुकरण गर्ने प्रविधि। ३. भर्चुअल रियालिटी (VR): कम्प्युटर निर्मित त्रि-आयामी (3D) कृत्रिम वातावरण। ४. क्लाउड कम्प्युटिङ: इन्टरनेटमार्फत डेटा र सफ्टवेयर भण्डारण तथा प्रयोग गर्ने प्रविधि। ५. रोबोटिक्स: स्वचालित मेसिन (रोबोट) निर्माण र सञ्चालन गर्ने प्रविधि।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Cloud Computing",
+                  "term_np": "क्लाउड कम्प्युटिङ",
+                  "definition_en": "Storing and accessing data and programs over the internet instead of a local hard drive.",
+                  "definition_np": "स्थानीय कम्प्युटरको सट्टा इन्टरनेटमार्फत डेटा र सफ्टवेयर भण्डारण र प्रयोग गर्ने प्रविधि।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Diagram illustrating Cloud Storage connecting Servers, Mobiles, and Laptops.",
+              "diagram_or_activity_notes_np": "क्लाउड सर्भरसँग मोबाइल, ल्यापटप जोडिएको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 2 provides comprehensive coverage of hardware tools, internet applications, cybersecurity ethics, and emerging frontiers like AI and Cloud Computing.",
+      "summary_np": "एकाइ २ ले कम्प्युटर हार्डवेयर, इन्टरनेट प्रयोग, साइबर सुरक्षा र आधुनिक प्रविधिहरूको व्यावहारिक जानकारी दिन्छ।"
+    },
+    {
+      "unit_id": "3.1",
+      "unit_title_en": "Cell",
+      "unit_title_np": "कोशिका",
+      "overview_en": "The cell is the structural and functional fundamental unit of life. All living organisms are made up of cells that undergo metabolic processes and biological organization.",
+      "overview_np": "कोशिका सजीवहरूको संरचनात्मक र कार्यात्मक आधारभूत एकाइ हो। सबै सजीवहरू कोशिकाबाट बनेका हुन्छन् र यसैमा जीवन सञ्चालनका प्रक्रियाहरू हुन्छन्।",
+      "key_learning_outcomes_en": [
+        "Describe the structure and functions of cell organelles.",
+        "Compare plant cells and animal cells with Venn diagrams.",
+        "Trace the levels of biological organization from cell to organism."
+      ],
+      "key_learning_outcomes_np": [
+        "कोशिकाका अङ्गकहरूको संरचना र कार्य वर्णन गर्न।",
+        "वनस्पति कोशिका र जनावर कोशिकाबिच तुलना गर्न।",
+        "कोशिकादेखि सजीवसम्मको जैविक संगठनको तह बुझ्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "3.1.1 Cell Structure and Organelles",
+          "section_title_np": "३.१.१ कोशिकाको संरचना र अङ्गकहरू",
+          "topics": [
+            {
+              "topic_title_en": "Cell Wall, Membrane, Nucleus, and Organelles",
+              "topic_title_np": "कोशिका भित्ता, प्लाज्मा झिल्ली, केन्द्रक र अन्य अङ्गकहरू",
+              "content_en": "1. Cell Wall: Rigid outer layer present only in plant cells made of cellulose, providing structural support.\n2. Cell Membrane (Plasma Membrane): Semi-permeable lipid bilayer surrounding all cells, regulating transport.\n3. Cytoplasm: Jelly-like fluid holding cell organelles.\n4. Nucleus: The control center of the cell containing genetic material (DNA/chromosomes).\n5. Mitochondria: Powerhouse of the cell responsible for cellular respiration and ATP energy production.\n6. Plastids (Chloroplasts): Present in plants for photosynthesis.\n7. Vacuole: Storage sac; large in plant cells, small/absent in animal cells.\n8. Endoplasmic Reticulum & Ribosomes: Protein and lipid synthesis.\n9. Lysosomes: Suicidal bags containing digestive enzymes.",
+              "content_np": "१. कोशिका भित्ता: वनस्पति कोशिकामा मात्र पाइने सेल्युलोजले बनेको कडा बाहिरी तह। २. प्लाज्मा झिल्ली: सबै कोशिकामा पाइने अर्ध-पारगम्य बाहिरी झिल्ली। ३. साइटोप्लाज्म: कोशिकाभित्रको लेदो पदार्थ जहाँ अङ्गकहरू पौडिएका हुन्छन्। ४. केन्द्रक (Nucleus): कोशिकाको नियन्त्रण केन्द्र जहाँ क्रोमोसोम र डिएनए हुन्छ। ५. माइतोकोन्ड्रिया: कोशिकाको शक्तिगृह (Powerhouse) जसले ऊर्जा उत्पन्‍न गर्छ। ६. प्लास्टिड (क्लोरोप्लास्ट): वनस्पतिमा प्रकाश संश्लेषण गराउने अङ्गक। ७. रसधानी (Vacuole): भण्डारण गर्ने अङ्गक (वनस्पतिमा ठुलो हुन्छ)। ८. राइबोसोम: प्रोटिन संश्लेषण गर्ने स्थान। ९. लाइसोसोम: पाचक इन्जाइम भएको अङ्गक।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Mitochondria",
+                  "term_np": "माइतोकोन्ड्रिया",
+                  "definition_en": "Organelle that converts nutrients into ATP energy through cellular respiration.",
+                  "definition_np": "कोशीय श्वासप्रश्वासद्वारा ऊर्जा उत्पादित गर्ने अङ्गक।"
+                },
+                {
+                  "term_en": "Chloroplast",
+                  "term_np": "क्लोरोप्लास्ट",
+                  "definition_en": "Plastid containing chlorophyll responsible for photosynthesis in plants.",
+                  "definition_np": "हरितक (क्लोरोफिल) भएको अङ्गक जसले वनस्पतिमा खाना बनाउँछ।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Labeled diagrams comparing Plant Cell (rectangular, wall, large vacuole) and Animal Cell (spherical, no cell wall).",
+              "diagram_or_activity_notes_np": "वनस्पति कोशिका (कोशिका भित्ता, ठुलो रसधानी) र जनावर कोशिका (गोलाकार, कोशिका भित्ता नभएको) को तुलनात्मक चित्र।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "3.1.2 Levels of Biological Organization",
+          "section_title_np": "३.१.२ जैविक संगठनका तहहरू",
+          "topics": [
+            {
+              "topic_title_en": "Hierarchy from Cell to Organism",
+              "topic_title_np": "कोशिकादेखि सजीवसम्मको संगठनक्रम",
+              "content_en": "Biological organization proceeds in increasing complexity: Cell -> Tissue -> Organ -> Organ System -> Organism.\n- Cell: Fundamental structural unit (e.g., Muscle cell).\n- Tissue: Group of similar cells performing a specific function (e.g., Muscle tissue).\n- Organ: Structure made of different tissues working together (e.g., Heart).\n- System: Group of organs working together (e.g., Circulatory System).\n- Organism: Complete living individual.",
+              "content_np": "जैविक संगठनका तहहरू: कोशिका -> तन्तु -> अङ्ग -> प्रणाली -> सजीव।\n- कोशिका: आधारभूत एकाइ (जस्तै मांसपेसी कोशिका)।\n- तन्तु: उस्तै कार्य गर्ने कोशिकाहरूको समूह (जस्तै मांसपेसी तन्तु)।\n- अङ्ग: विभिन्न तन्तुहरू मिलेर बनेको भाग (जस्तै मुटु)।\n- प्रणाली: धेरै अङ्गहरू मिलेर बनेको तन्त्र (जस्तै रक्तसञ्चार प्रणाली)।\n- सजीव: पूर्ण जीवन बोकेको प्राणी।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Tissue",
+                  "term_np": "तन्तु",
+                  "definition_en": "A group of similar cells specialized to perform a specific function.",
+                  "definition_np": "एउटै प्रकारको कार्य गर्न निश्चित रूपमा बनेको कोशिकाहरूको समूह।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Pyramid flow chart illustrating Cell -> Tissue -> Organ -> System -> Organism.",
+              "diagram_or_activity_notes_np": "कोशिका देखि सजीवसम्मको तहगत पिरामिड प्रवाह चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 3.1 detail cell structure, organelle functions, plant vs animal cell differences, and the biological hierarchy of life.",
+      "summary_np": "एकाइ ३.१ ले कोशिकाका अङ्गक, वनस्पति र जनावर कोशिकाका फरक तथा जैविक संगठनका तहहरू प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "3.2",
+      "unit_title_en": "Classification of Living Beings & Microorganisms",
+      "unit_title_np": "सजीवहरूको वर्गीकरण तथा सूक्ष्मजीव",
+      "overview_en": "Living organisms are classified into systematic kingdoms (Monera, Protista, Fungi, Plantae, Animalia) based on evolutionary and structural traits. Microorganisms play vital ecological, economic, and medical roles.",
+      "overview_np": "सजीवहरूलाई तिनीहरूको संरचना र विकासक्रमको आधारमा ५ वटा जगत् (मोनेरा, प्रोटिस्टा, फन्जाई, प्लान्टी, एनिमेलिया) मा वर्गीकरण गरिएको छ।",
+      "key_learning_outcomes_en": [
+        "Compare Two-Kingdom and Five-Kingdom classification systems.",
+        "Identify key characteristics of Kingdoms Monera, Protista, Fungi, Plantae, and Animalia.",
+        "Understand beneficial and harmful roles of Microorganisms (Viruses, Bacteria, Amoeba, Fungi).",
+        "Apply food preservation techniques."
+      ],
+      "key_learning_outcomes_np": [
+        "दुई-जगत् र पाँच-जगत् वर्गीकरण प्रणालीको तुलना गर्न।",
+        "पाँच वटै जगत्का मुख्य विशेषताहरू पहिचान गर्न।",
+        "सूक्ष्मजीवहरू (भाइरस, ब्याक्टेरिया, अमिबा, फन्जाई) का फाइदा र बेफाइदा बुझ्न।",
+        "खाद्य संरक्षणका विधिहरू प्रयोग गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "3.2.1 Five-Kingdom Classification System",
+          "section_title_np": "३.२.१ पाँच-जगत् वर्गीकरण प्रणाली",
+          "topics": [
+            {
+              "topic_title_en": "Whittaker's Five Kingdoms",
+              "topic_title_np": "विटेकरको पाँच जगत् वर्गीकरण",
+              "content_en": "Proposed by R.H. Whittaker (1969), replacing Linnaeus's Two-Kingdom system:\n1. Kingdom Monera: Prokaryotic, unicellular (e.g., Bacteria, Cyanobacteria).\n2. Kingdom Protista: Eukaryotic, unicellular (e.g., Amoeba, Paramecium).\n3. Kingdom Fungi: Eukaryotic, heterotrophic/saprophytic, chitin cell wall (e.g., Mushroom, Yeast, Mould).\n4. Kingdom Plantae: Eukaryotic, multicellular, autotrophic with chlorophyll (e.g., Moss, Fern, Pinus, Mustard).\n5. Kingdom Animalia: Eukaryotic, multicellular, heterotrophic, no cell wall (Invertebrates & Vertebrates).",
+              "content_np": "आर.एच. विटेकरद्वारा प्रतिपादित पाँच जगत् प्रणाली:\n१. मोनेरा: प्रोक्यारियोटिक, एककोशीय (जस्तै ब्याक्टेरिया)। २. प्रोटिस्टा: युक्यारियोटिक, एककोशीय (जस्तै अमिबा, प्यारामेसियम)। ३. फन्जाई: मृतोपजीवी, काइटिनको कोशिका भित्ता भएको (जस्तै च्याउ, इस्ट)। ४. प्लान्टी: स्वपोषी, बहुकोशीय वनस्पति (जस्तै लेउ, उनिउ, तोरी)। ५. एनिमेलिया: बहुकोशीय, परपोषी जनावरहरू।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Prokaryotic",
+                  "term_np": "प्रोक्यारियोटिक",
+                  "definition_en": "Cells lacking a distinct membrane-bound nucleus and membrane-bound organelles.",
+                  "definition_np": "स्पष्ट केन्द्रक झिल्ली नभएको आधारभूत कोशिका।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Tree diagram of 5 Kingdoms based on cell type, body organization, and mode of nutrition.",
+              "diagram_or_activity_notes_np": "पाँच जगत्‌को वर्गीकरण रुख रेखाचित्र।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "3.2.2 Microorganisms & Food Preservation",
+          "section_title_np": "३.२.२ सूक्ष्मजीव र खाद्य संरक्षण",
+          "topics": [
+            {
+              "topic_title_en": "Microbes and Preservation Techniques",
+              "topic_title_np": "सूक्ष्मजीव र संरक्षण विधिहरू",
+              "content_en": "Microorganisms include Viruses (acellular particles requiring host), Bacteria (prokaryotic shapes: cocci, bacilli, spirilla), Fungi, and Protozoa.\nBeneficial Roles: Decomposing waste, nitrogen fixation (Rhizobium), fermentation (Yeast in baking/brewing), antibiotics production (Penicillium).\nHarmful Roles: Communicable diseases (TB, Cholera, Covid-19), food spoilage.\nFood Preservation Methods: 1. Drying (Dehydration). 2. Salting and Sugaring (Osmotic action). 3. Heating & Pasteurization (Boiling milk/canned goods). 4. Refrigeration/Freezing. 5. Chemical preservatives (Sodium benzoate).",
+              "content_np": "सूक्ष्मजीवमा भाइरस (अकोशीय कण), ब्याक्टेरिया, फन्जाई र प्रोटोजोआ पर्छन्।\nफाइदाहरू: फोहोर कुहाउने, नाइट्रोजन स्थिरीकरण (राइजोबियम), मदिरा र पाउरोटी निर्माण (इस्ट), एन्टिबायोटिक उत्पादन।\nबेफाइदाहरू: हैजा, क्षयरोग, कोभिड जस्ता रोग फैलाउने, खाना कुहाउने।\nखाद्य संरक्षणका विधिहरू: १. सुकाउने (निर्जलीकरण)। २. नुन वा चिनी राख्ने। ३. तताउने वा पाश्चराइजेसन। ४. फ्रिजमा राख्ने (चिस्याउने)। ५. रासायनिक संरक्षक प्रयोग गर्ने।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Pasteurization",
+                  "term_np": "पाश्चराइजेसन",
+                  "definition_en": "Heating liquids to a specific temperature to destroy pathogenic microbes without altering taste.",
+                  "definition_np": "दूध जस्ता तरल पदार्थलाई निश्चित तापक्रममा तताएर जीवाणुरहित बनाउने प्रक्रिया।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Illustrations of Bacteria shapes (Coccus, Bacillus, Spirillum) and Pasteurization process.",
+              "diagram_or_activity_notes_np": "ब्याक्टेरियाका विभिन्न आकारहरू र पाश्चराइजेसन प्रक्रियाको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 3.2 outlines Whittaker's classification, structural profiles of microbes, their ecological/industrial roles, and food preservation protocols.",
+      "summary_np": "एकाइ ३.२ ले जीवहरूको वर्गीकरण, सूक्ष्मजीवका उपयोगी तथा हानिकारक भूमिका र खाना सुरक्षित राख्ने विधिहरू प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "4.1",
+      "unit_title_en": "Biodiversity",
+      "unit_title_np": "जैविक विविधता",
+      "overview_en": "Biodiversity refers to the variety of life on Earth across genetic, species, and ecosystem levels. Conservation ensures environmental balance and essential ecosystem services.",
+      "overview_np": "जैविक विविधता भन्नाले आनुवंशिक, प्रजातीय र पारिस्थितिक प्रणालीको तहमा पृथ्वीमा पाइने जीवहरूको विविधतालाई बुझाउँछ।",
+      "key_learning_outcomes_en": [
+        "Differentiate between Genetic, Species, and Ecosystem diversity.",
+        "Identify threats to biodiversity in Nepal.",
+        "Explain In-situ and Ex-situ conservation methods."
+      ],
+      "key_learning_outcomes_np": [
+        "आनुवंशिक, प्रजातीय र पारिस्थितिक विविधता छुड्याउन।",
+        "नेपालमा जैविक विविधतामा परेका असर र खतराहरू पहिचान गर्न।",
+        "स्व-स्थानीय (In-situ) र पर-स्थानीय (Ex-situ) संरक्षण विधिहरू वर्णन गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "4.1.1 Levels of Biodiversity & Threats",
+          "section_title_np": "४.१.१ जैविक विविधताका तह र संकट",
+          "topics": [
+            {
+              "topic_title_en": "Genetic, Species, and Ecosystem Diversity",
+              "topic_title_np": "आनुवंशिक, प्रजातीय र पारिस्थितिक विविधता",
+              "content_en": "1. Genetic Diversity: Variations in genes within a single species (e.g., different varieties of rice).\n2. Species Diversity: Variety of distinct species within a region (e.g., Tigers, Rhinos, Rhododendron).\n3. Ecosystem Diversity: Range of habitats and ecological processes (e.g., Forests, Wetlands, Grasslands, Alpine ecosystems).\nThreats to Biodiversity: Habitat destruction, deforestation, poaching, pollution, climate change, invasive alien species.",
+              "content_np": "१. आनुवंशिक विविधता: एउटै प्रजातिका जीवहरूमा पाइने वंशानुगत फरक (जस्तै धानका विभिन्न जात)। २. प्रजातीय विविधता: निश्चित क्षेत्रमा पाइने विभिन्न प्रजातिका जीवहरू। ३. पारिस्थितिक विविधता: जैविक र अजैविक वातावरणबिचको अन्तरसम्बन्ध र बासस्थानको विविधता।\nजैविक विविधतामा संकट: बासस्थानको विनाश, वन फँडानी, चोरी-शिकार, प्रदूषण, जलवायु परिवर्तन, मिचाहा प्रजाति।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Invasive Species",
+                  "term_np": "मिचाहा प्रजाति",
+                  "definition_en": "Non-native species that spread aggressively and threaten local ecosystems.",
+                  "definition_np": "बाहिरी वातावरणबाट आएर स्थानीय जीव र बासस्थानलाई असर पुऱ्याउने प्रजाति।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Map of Nepal highlighting ecological zones (Terai, Hills, Mountains) and endemic species.",
+              "diagram_or_activity_notes_np": "नेपालका भौगोलिक क्षेत्र (तराई, पहाड, हिमाल) र त्यहाँका दुर्लभ जीवहरूको नक्सा।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "4.1.2 Biodiversity Conservation Strategies",
+          "section_title_np": "४.१.२ संरक्षणका उपायहरू",
+          "topics": [
+            {
+              "topic_title_en": "In-situ vs Ex-situ Conservation",
+              "topic_title_np": "स्व-स्थानीय र पर-स्थानीय संरक्षण",
+              "content_en": "1. In-situ Conservation: Protecting species in their natural habitats. Examples: National Parks (Chitwan NP), Wildlife Reserves (Koshi Tappu), Conservation Areas (Annapurna CA).\n2. Ex-situ Conservation: Protecting species outside their natural habitats in artificial or controlled environments. Examples: Botanical Gardens (Godavari), Central Zoo (Jawalakhel), Seed Banks, Gene Banks.",
+              "content_np": "१. स्व-स्थानीय संरक्षण (In-situ): जीवहरूलाई तिनीहरूकै प्राकृतिक बासस्थानमा संरक्षण गर्ने। उदाहरण: राष्ट्रिय निकुञ्ज (चितवन), वन्यजन्तु आरक्ष (कोशी टप्पु), संरक्षण क्षेत्र (अन्नपूर्ण)। २. पर-स्थानीय संरक्षण (Ex-situ): जीवहरूलाई प्राकृतिक बासस्थान बाहिर कृत्रिम वातावरणमा संरक्षण गर्ने। उदाहरण: वनस्पति उद्यान (गोदावरी), सदर चिडियाखाना (जावलाखेल), बीउ बैंक।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "In-situ Conservation",
+                  "term_np": "स्व-स्थानीय संरक्षण",
+                  "definition_en": "Conservation of ecosystems and natural habitats in their original location.",
+                  "definition_np": "जीवहरूलाई तिनीहरूकै प्राकृतिक वातावरण वा थलोमा गरिने संरक्षण।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Comparison table between In-situ and Ex-situ protected zones in Nepal.",
+              "diagram_or_activity_notes_np": "नेपालका स्व-स्थानीय र पर-स्थानीय संरक्षण स्थलहरूको तुलनात्मक तालिका।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 4.1 covers biodiversity classification, threats in Nepal, and legal in-situ/ex-situ conservation mechanisms.",
+      "summary_np": "एकाइ ४.१ ले जैविक विविधताका तह, खतराका कारक र नेपालका संरक्षण रणनीतिहरू स्पष्ट पार्छ।"
+    },
+    {
+      "unit_id": "4.2",
+      "unit_title_en": "Sustainable Development",
+      "unit_title_np": "दिगो विकास",
+      "overview_en": "Sustainable development meets the needs of the present without compromising the ability of future generations to meet their own needs, harmonizing economic growth, social inclusion, and environmental protection.",
+      "overview_np": "दिगो विकासले भावी पुस्ताको आवश्यकता पूर्ति गर्ने क्षमतामा सम्झौता नगरी वर्तमान पुस्ताका आवश्यकताहरू पूरा गर्दछ।",
+      "key_learning_outcomes_en": [
+        "Define sustainable development and explain its core principles.",
+        "Analyze the three pillars: Economic, Social, and Environmental sustainability.",
+        "Relate global SDGs to local community practices in Nepal."
+      ],
+      "key_learning_outcomes_np": [
+        "दिगो विकासको परिभाषा र सिद्धान्त बुझ्न।",
+        "आर्थिक, सामाजिक र वातावरणीय दिगोपनका तीन खम्बाहरूको विश्लेषण गर्न।",
+        "नेपालमा दिगो विकासका लक्ष्यहरू (SDGs) को कार्यान्वयन बुझ्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "4.2.1 Principles & Pillars of Sustainable Development",
+          "section_title_np": "४.२.१ सिद्धान्त र खम्बाहरू",
+          "topics": [
+            {
+              "topic_title_en": "The Three Pillars and UN SDGs",
+              "topic_title_np": "तीन खम्बा र संयुक्त राष्ट्रसंघका दिगो विकास लक्ष्यहरू",
+              "content_en": "Three Pillars:\n1. Economic Sustainability: Efficient resource utilization generating long-term prosperity.\n2. Social Equity: Inclusive development ensuring equal access to health, education, and rights.\n3. Environmental Conservation: Preserving ecosystems, mitigating climate change, and promoting renewable energy.\nUN Sustainable Development Goals (SDGs): 17 global goals established in 2015 to be achieved by 2030 (e.g., SDG 13 Climate Action, SDG 15 Life on Land).",
+              "content_np": "तीन मुख्य खम्बाहरू:\n१. आर्थिक दिगोपन: स्रोतको सदुपयोग गरी दीर्घकालीन समृद्धि प्राप्त गर्ने। २. सामाजिक समानता: शिक्षा, स्वास्थ्य र अधिकारमा पहुँच सुनिश्चित गर्ने। ३. वातावरणीय संरक्षण: पारिस्थितिक प्रणालीको रक्षा र नवीकरणीय ऊर्जाको प्रयोग।\nसंयुक्त राष्ट्रसंघका दिगो विकास लक्ष्यहरू (SDGs): सन् २०१५ मा तय गरिएका १७ वैश्विक लक्ष्यहरू (जस्तै जलवायु कार्य, जमिनको जीवन)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Sustainable Development",
+                  "term_np": "दिगो विकास",
+                  "definition_en": "Development that balances economic growth, environmental care, and social well-being for present and future generations.",
+                  "definition_np": "वर्तमान र भावी पुस्ताको हितका लागि आर्थिक, सामाजिक र वातावरणीय सन्तुलन कायम गर्ने विकास।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Venn diagram of Sustainable Development showing overlap of Economic, Social, and Environmental circles.",
+              "diagram_or_activity_notes_np": "आर्थिक, सामाजिक र वातावरणीय वृत्तहरूको दोहोरो overlap दर्शाइएको दिगो विकासको भेन चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 4.2 focuses on resource management, ecological preservation, and national/global sustainable development goals.",
+      "summary_np": "एकाइ ४.२ ले स्रोतको दिगो प्रयोग, वातावरणीय सन्तुलन र दिगो विकास लक्ष्यहरूको महत्त्व बुझाउँछ।"
+    },
+    {
+      "unit_id": "5.1",
+      "unit_title_en": "Reproduction",
+      "unit_title_np": "प्रजनन",
+      "overview_en": "Reproduction is the biological process by which living organisms produce new individuals of their own kind to maintain species continuity and prevent extinction.",
+      "overview_np": "प्रजनन भनेको जीवहरूले आफ्नो प्रजातिको निरन्तरता दिन र लोप हुनबाट जोगाउन आफ्नै जस्तै नयाँ सन्तति उत्पन्न गर्ने जैविक प्रक्रिया हो।",
+      "key_learning_outcomes_en": [
+        "Differentiate between sexual and asexual reproduction.",
+        "Detail methods of asexual reproduction (Fission, Budding, Fragmentation, Regeneration, Sporulation, Parthenogenesis).",
+        "Explain natural and artificial vegetative propagation methods."
+      ],
+      "key_learning_outcomes_np": [
+        "मैथुनिक र अलैंगिक प्रजननबिच फरक छुट्याउन।",
+        "अलैंगिक प्रजननका विधिहरू (विखण्डन, मुकुलन, खण्डीकरण, पुनरुत्पादन, बिजानु उत्पादन) को व्याख्या गर्न।",
+        "प्राकृतिक र कृत्रिम कायिक प्रवर्द्धन विधिहरू वर्णन गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "5.1.1 Asexual Reproduction Methods",
+          "section_title_np": "५.१.१ अलैंगिक प्रजननका विधिहरू",
+          "topics": [
+            {
+              "topic_title_en": "Fission, Budding, Sporulation & Regeneration",
+              "topic_title_np": "विखण्डन, मुकुलन, बिजानु र पुनरुत्पादन",
+              "content_en": "Asexual reproduction involves a single parent without fusion of gametes:\n1. Fission: Division of parent organism into two (Binary: Amoeba) or many (Multiple: Plasmodium) daughter cells.\n2. Budding: Outgrowth (bud) develops on parent body, detaches, and forms new individual (Hydra, Yeast).\n3. Fragmentation: Body breaks into fragments, each growing into a new organism (Spirogyra).\n4. Regeneration: Lost body parts regrow into complete organisms (Planaria, Starfish).\n5. Sporulation: Formation of microscopic spores inside sporangium (Mucor, Rhizopus, Fern).\n6. Parthenogenesis: Development of unfertilized egg into an offspring (Honeybee drones).",
+              "content_np": "अलैंगिक प्रजननमा एउटै भाले वा पोथीबाट नयाँ जीव बन्छ:\n१. विखण्डन (Fission): एउटा जीव दुई (द्विविखण्डन: अमिबा) वा धेरै (बहुविखण्डन: प्लाज्मोडियम) भागमा बाँडिने। २. मुकुलन (Budding): शरीरमा टुसा (Bud) उम्रिएर नयाँ जीव बन्ने (हाईड्रा, इस्ट)। ३. खण्डीकरण (Fragmentation): शरीर खण्ड-खण्डमा टुक्रिएर नयाँ जीव बन्ने (स्पाइरोगाइरा)। ४. पुनरुत्पादन (Regeneration): गुमेको अङ्गबाट नयाँ जीव बन्ने (प्लानेरिया, तारामाछा)। ५. बिजानु उत्पादन (Sporulation): बिजानुदानीमा बिजानु बनेर फैलिने (म्युकरा, उनिउ)। ६. पार्थेनोजेनेसिस: भाले ग्यामेट बिना नै अण्डाबाट नयाँ जीव बन्ने (मौरीको भाले)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Budding",
+                  "term_np": "मुकुलन",
+                  "definition_en": "Form of asexual reproduction where a new organism develops from an outgrowth or bud.",
+                  "definition_np": "जीवको शरीरमा निस्कने कोपिला वा मुकुल वृद्धि भई नयाँ सन्तति बन्ने विधि।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Diagrams illustrating Amoeba Binary Fission, Hydra Budding, and Mucor Sporulation.",
+              "diagram_or_activity_notes_np": "अमिबाको द्वि-विखण्डन, हाईड्राको मुकुलन र म्युकराको बिजानु उत्पादनको चित्र।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "5.1.2 Vegetative Propagation",
+          "section_title_np": "५.१.२ कायिक प्रवर्द्धन",
+          "topics": [
+            {
+              "topic_title_en": "Natural & Artificial Vegetative Propagation",
+              "topic_title_np": "प्राकृतिक र कृत्रिम कायिक प्रवर्द्धन",
+              "content_en": "Asexual reproduction in plants using vegetative parts (root, stem, leaf):\nNatural Methods: Roots (Sweet potato), Underground Stems (Tuber: Potato, Rhizome: Ginger, Bulb: Onion), Leaves (Bryophyllum), Bulbils (Agave).\nArtificial Methods: 1. Stem Cutting (Rose, Sugarcane). 2. Layering & Gootee (Air layering in citrus fruits). 3. Grafting (Scion joined to Stock in Mango, Apple). 4. Tissue Culture (Micropropagation in lab using meristematic cells).",
+              "content_np": "वनस्पतिको काण्ड, जरा वा पात जस्ता कायिक भागबाट नयाँ वनस्पति उमार्ने विधि:\nप्राकृतिक विधि: जरा (सखरखण्ड), जमिनमुनिको काण्ड (आलु, अदुवा, प्याजब), पात (पातपुजा/ब्रायोफाइलम)।\nकृत्रिम विधि: १. काण्ड कटिङ (गुलाब, उखु)। २. लेयरिङ र गुटी (कागति, सुन्तला)। ३. ग्राफ्टिङ/कलमी (आँप, स्याउ)। ४. टिस्यु कल्चर (प्रयोगशालामा टिस्युबाट धेरै विरुवा उमार्ने प्रविधि)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Grafting",
+                  "term_np": "कलमी (Grafting)",
+                  "definition_en": "Joining tissues of two plants (scion and stock) so that they grow together as one plant.",
+                  "definition_np": "उन्नत जातको हाँगा (Scion) लाई अर्को बोटको जरा भएको काण्ड (Stock) मा जोडेर बोट उमार्ने प्रविधि।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Step-by-step diagrams of Stem Grafting and Air Layering (Gootee).",
+              "diagram_or_activity_notes_np": "कलमी गर्ने र गुटी बाँध्ने तरिकाको क्रमिक चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 5.1 details asexual reproductive mechanisms, spore formation, and agricultural vegetative techniques like tissue culture.",
+      "summary_np": "एकाइ ५.१ ले अलैंगिक प्रजननका विधि र कृषिमा कायिक प्रवर्द्धनका प्रविधिहरू प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "5.2",
+      "unit_title_en": "Sexual Reproduction in Plants and Animals",
+      "unit_title_np": "मैथुनिक प्रजनन",
+      "overview_en": "Sexual reproduction involves the fusion of male and female haploid gametes to form a diploid zygote, fostering genetic variation and evolutionary adaptability.",
+      "overview_np": "मैथुनिक प्रजननमा भाले र पोथी ग्यामेटहरूको संयोजन भई जाइगोट बन्दछ, जसले जीवहरूमा आनुवंशिक विविधता ल्याउँछ।",
+      "key_learning_outcomes_en": [
+        "Describe parts of a flower involved in reproduction.",
+        "Compare Self-pollination and Cross-pollination and list pollinating agents.",
+        "Detail the process of double fertilization in flowering plants.",
+        "Compare internal and external fertilization in animals."
+      ],
+      "key_learning_outcomes_np": [
+        "फूलका प्रजनन अङ्गहरू वर्णन गर्न।",
+        "स्व-परागसेचन र पर-परागसेचनको तुलना गर्न तथा परागसेचनका कारकहरू बुझ्न।",
+        "फुल्ने वनस्पतिमा दोहोरो सेचन प्रक्रिया स्पष्ट पार्न।",
+        "जनावरमा आन्तरिक र बाह्य सेचनको तुलना गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "5.2.1 Sexual Reproduction in Plants",
+          "section_title_np": "५.२.१ वनस्पतिमा मैथुनिक प्रजनन",
+          "topics": [
+            {
+              "topic_title_en": "Floral Parts, Pollination, and Double Fertilization",
+              "topic_title_np": "फूलका भाग, परागसेचन र दोहोरो सेचन",
+              "content_en": "Reproductive Parts of Flower: Androecium (Stamen: Anther & Filament) producing pollen grains; Gynoecium (Pistil/Carpel: Stigma, Style, Ovary) containing ovules.\nPollination: Transfer of pollen grains from anther to stigma.\n- Self-pollination (Autogamy/Geitonogamy): Same flower or same plant.\n- Cross-pollination (Allogamy): Transfer to flower of another plant of same species.\nPollinating Agents: Wind (Anemophily: Maize), Water (Hydrophily: Vallisneria), Insects (Entomophily: Mustard), Birds (Ornithophily).\nDouble Fertilization: In angiosperms, one male gametes fuses with egg cell to form Zygote (2n), while the second male gamete fuses with secondary nucleus (2n) to form Endosperm (3n).",
+              "content_np": "फूलका प्रजनन भाग: पुङ्केसर (पुं-केसर: परागकोश र तन्तु) जसले परागकण बनाउँछ; स्त्रीकेसर (गर्भाशय, वर्तिका, वर्तिकाग्र) जसभित्र डिम्बाणु हुन्छ।\nपरागसेचन: परागकोशबाट परागकण वर्तिकाग्रमा सर्ने प्रक्रिया।\n- स्व-परागसेचन: एउटै फूल वा बोटमा हुने।\n- पर-परागसेचन: एउटै प्रजातिको अर्को बोटको फूलमा हुने।\nकारकहरू: हावा, पानी, किरा, चरा।\nदोहोरो सेचन: एउटा भाले ग्यामेट डिम्बाणुसँग मिलेर जाइगोट (2n) बन्छ भने अर्को भाले ग्यामेट सेकेन्डरी न्युक्लियससँग मिलेर भ्रूणपोष (Endosperm - 3n) बन्छ।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Double Fertilization",
+                  "term_np": "दोहोरो सेचन",
+                  "definition_en": "Fertilization process in angiosperms where two sperm cells fuse with egg cell and polar nuclei respectively.",
+                  "definition_np": "आवृतबीजी वनस्पतिमा दुई भाले ग्यामेटहरूले अण्डाणु र सेकेन्डरी न्युक्लियसलाई सेचन गराउने प्रक्रिया।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Diagram of L.S. of Flower showing Stamen, Pistil, and Pollen tube germinating into Ovule.",
+              "diagram_or_activity_notes_np": "फूलको ठाडो काट, परागकण अंकुरण भई गर्भाशयमा छिरेको चित्र।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "5.2.2 Sexual Reproduction in Animals",
+          "section_title_np": "५.२.२ जनावरमा मैथुनिक प्रजनन",
+          "topics": [
+            {
+              "topic_title_en": "Gametes, Fertilization Types & Embryonic Development",
+              "topic_title_np": "ग्यामेट, सेचनका प्रकार र भ्रूण विकास",
+              "content_en": "Gametogenesis: Formation of haploid Sperm (testes) and Ovum (ovaries).\nFertilization Types:\n1. External Fertilization: Fusion of gametes occurs outside the female body in water. High gamete production required. Examples: Fish, Frogs.\n2. Internal Fertilization: Fusion of gametes occurs inside the female reproductive tract. Higher protection and success rate. Examples: Insects, Birds, Reptiles, Mammals.",
+              "content_np": "ग्यामेट उत्पादन: शुक्रकीट (टेस्टिस) र डिम्बाणु (ओभरी) बन्ने प्रक्रिया।\nसेचनका प्रकार:\n१. बाह्य सेचन: शरीर बाहिर पानीमा ग्यामेटहरू जोडिने (जस्तै माछा, भ्यागुतो)। धेरै संख्यामा ग्यामेट आवश्यक हुन्छ।\n२. आन्तरिक सेचन: पोथीको शरीरभित्रै ग्यामेटहरू जोडिने (जस्तै चरा, घस्रने प्राणी, स्तनधारी)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Zygote",
+                  "term_np": "जाइगोट",
+                  "definition_en": "Diploid cell resulting from the fusion of a male and female gamete.",
+                  "definition_np": "भाले र पोथी ग्यामेटको संयोजनबाट बन्ने पहिलो द्विगुणित कोशिका।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Comparison chart between External and Internal Fertilization.",
+              "diagram_or_activity_notes_np": "बाह्य र आन्तरिक सेचनको तुलनात्मक तालिका।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 5.2 explains gamete formation, flower structures, double fertilization, and animal fertilization methods.",
+      "summary_np": "एकाइ ५.२ ले फूलको रचना, दोहोरो सेचन, परागसेचन र जनावरमा सेचनका प्रक्रियाहरू प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "5.3",
+      "unit_title_en": "Seed: Structure, Dispersal & Germination",
+      "unit_title_np": "बीउ",
+      "overview_en": "A seed is a mature fertilized ovule containing an embryo plant, food storage, and a protective coat. Dispersal mechanisms spread seeds, while germination marks the onset of seedling growth.",
+      "overview_np": "बीउ भनेको सेचन पछि परिपक्व भएको डिम्बाणु हो जसभित्र भ्रूण, पोषक तत्व र सुरक्षात्मक बोक्रा हुन्छ।",
+      "key_learning_outcomes_en": [
+        "Identify internal and external structures of monocot and dicot seeds.",
+        "Categorize seed dispersal mechanisms (Wind, Water, Animals, Self-bursting).",
+        "Explain conditions for germination and differentiate Epigeal and Hypogeal germination."
+      ],
+      "key_learning_outcomes_np": [
+        "एकदलीय र दुइदलीय बीउका आन्तरिक तथा बाहिरी भागहरू पहिचान गर्न।",
+        "बीउको प्रसारणका माध्यमहरू (हावा, पानी, जनावर, पड्किने) वर्गीकरण गर्न।",
+        "अंकुरणका शर्तहरू र एपिजियल तथा हाइपोजियल अंकुरणबिच फरक बुझ्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "5.3.1 Seed Structure & Dispersal",
+          "section_title_np": "५.३.१ बीउको संरचना र प्रसारण",
+          "topics": [
+            {
+              "topic_title_en": "Anatomy of Seed & Dispersal Agents",
+              "topic_title_np": "बीउको बनावट र फैलावटका माध्यम",
+              "content_en": "Seed Anatomy: 1. Seed Coat (Testa & Tegmen): Protective outer layers. 2. Cotyledons: Seed leaves storing nutrient reserve (Monocot: 1 cotyledon e.g., Maize, Rice; Dicot: 2 cotyledons e.g., Gram, Pea). 3. Embryo: Contains Radicle (future root) and Plumule (future shoot). 4. Endosperm: Nutrient tissue.\nDispersal Agents: Wind (Anemochory: Light, winged/hairy seeds e.g., Dandelion, Cotton), Water (Hydrochory: Buoyant seeds e.g., Coconut), Animals (Zoochory: Hooked/sticky or edible fruits e.g., Xanthium, Mango), Explosive Mechanism (Autochory: Pods burst open e.g., Pea, Balsam).",
+              "content_np": "बीउको बनावट: १. बीउको बोक्रा: बाहिरी कडा भाग। २. दल (Cotyledons): खाना साँचिने भाग (एकदलीय: मकै, धान; दुइदलीय: चना, केराउ)। ३. भ्रूण: जरा बन्ने भाग (Radicle) र काण्ड बन्ने भाग (Plumule)। ४. एन्डोस्पर्म: पोषक तत्व।\nप्रसारणका माध्यम: हावा (भुवा वा प्वाँख भएका बीउ: कपास), पानी (पौडिने बीउ: नारिवल), जनावर (काँडा वा टाँसिने बीउ: कुरो, आँप), पड्किने प्रविधि (केराउ, रूपमती)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Radicle",
+                  "term_np": "राडिकल (Radicle)",
+                  "definition_en": "Part of the plant embryo that develops into the primary root.",
+                  "definition_np": "भ्रूणको त्यो भाग जसबाट भविष्यमा बिरुवाको मुख्य जरा विकसित हुन्छ।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Internal structure diagrams of Maize seed (Monocot) and Bean seed (Dicot).",
+              "diagram_or_activity_notes_np": "मकैको बीउ (एकदलीय) र सिमीको बीउ (दुइदलीय) को आन्तरिक संरचनाको चित्र।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "5.3.2 Germination & Dormancy",
+          "section_title_np": "५.३.२ अंकुरण र सुप्त अवस्था",
+          "topics": [
+            {
+              "topic_title_en": "Germination Types & Environmental Factors",
+              "topic_title_np": "अंकुरणका प्रकार र आवश्यक तत्वहरू",
+              "content_en": "Essential Conditions: Moisture (water for enzymatic activation), Oxygen (respiration), Suitable Temperature (warmth).\nTypes of Germination:\n1. Epigeal Germination: Cotyledons are pushed above the soil surface due to rapid hypocotyl elongation (e.g., Bean, Mustard, Sunflower).\n2. Hypogeal Germination: Cotyledons remain below the soil surface due to epicotyl elongation (e.g., Pea, Maize, Gram).\nSeed Dormancy: Temporary state of inactive seed growth despite favorable environment, caused by hard seed coat or immature embryo.",
+              "content_np": "अंकुरणका लागि आवश्यक तत्व: पानी (इन्जाइम सक्रिय बनाउन), अक्सिजन (श्वासप्रश्वासका लागि), उपयुक्त तापक्रम।\nअंकुरणका प्रकार:\n१. एपिजियल अंकुरण: बीउका दलहरू माटोमाथि निस्कने अंकुरण (जस्तै सिमी, तोरी)।\n२. हाइपोजियल अंकुरण: बीउका दलहरू माटोमुनि नै रहने अंकुरण (जस्तै मकै, केराउ)।\nसुप्त अवस्था (Dormancy): अनुकूल वातावरण हुँदाहुँदै पनि बीउ नउम्रिने निष्क्रिय अवस्था।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Epigeal Germination",
+                  "term_np": "एपिजियल अंकुरण",
+                  "definition_en": "Germination in which cotyledons emerge above the ground level.",
+                  "definition_np": "अंकुरण हुँदा बीउका दलहरू माटोभन्दा माथि आउने प्रक्रिया।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Comparative stage diagram of Epigeal vs Hypogeal seedling emergence.",
+              "diagram_or_activity_notes_np": "एपिजियल र हाइपोजियल अंकुरणका चरणहरू दर्शाइएको तुलनात्मक चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 5.3 covers monocot/dicot seed anatomy, dispersal adaptations, germination mechanisms, and seed dormancy factors.",
+      "summary_np": "एकाइ ५.३ ले बीउको संरचना, प्रसारणका माध्यम, अंकुरणका प्रकार र बीउको सुप्त अवस्था प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "6.1",
+      "unit_title_en": "Motion",
+      "unit_title_np": "गति",
+      "overview_en": "Motion describes the change in position of an object over time relative to a chosen reference point. Key concepts include distance, displacement, velocity, and acceleration.",
+      "overview_np": "गति भन्नाले समयको बिताइसापेक्ष निश्चित सन्दर्भ विन्दुको तुलनामा वस्तुको स्थानमा आउने परिवर्तनलाई बुझाउँछ।",
+      "key_learning_outcomes_en": [
+        "Explain why rest and motion are relative terms.",
+        "Differentiate scalar (distance, speed) and vector (displacement, velocity, acceleration) quantities.",
+        "Calculate average velocity, relative velocity, and acceleration using equations of motion."
+      ],
+      "key_learning_outcomes_np": [
+        "विराम र गति आपेक्षिक शब्द हुन् भनी पुष्टि गर्न।",
+        "स्कैलर (दूरी, चाल) र भेक्टर (विस्थापन, वेग, प्रवेग) परिमाण छुट्याउन।",
+        "गतिका समीकरणहरू प्रयोग गरी औसत वेग, आपेक्षिक वेग र प्रवेगको हिसाब गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "6.1.1 Kinematic Concepts & Quantities",
+          "section_title_np": "६.१.१ गतिको परिचय र परिमाणहरू",
+          "topics": [
+            {
+              "topic_title_en": "Reference Point, Speed, Velocity, & Acceleration",
+              "topic_title_np": "सन्दर्भ विन्दु, चाल, वेग र प्रवेग",
+              "content_en": "1. Reference Point: A fixed point used to determine whether an object is at rest or in motion.\n2. Distance vs Displacement: Distance is total path length scalar (m); Displacement is shortest straight-line distance with direction vector (m).\n3. Speed vs Velocity: Speed = Distance/Time (m/s); Velocity = Displacement/Time in a specific direction (m/s).\n4. Acceleration (a): Rate of change of velocity over time: a = (v - u) / t, measured in m/s². If velocity decreases, it is Retardation (negative acceleration).",
+              "content_np": "१. सन्दर्भ विन्दु: वस्तु गतिमा छ वा विराममा छ भनी तुलना गर्ने स्थिर विन्दु। २. दूरी र विस्थापन: दूरी (कुल बाटोको लम्बाई, Scalar); विस्थापन (निश्चित दिशामा छोटो दुरी, Vector)। ३. चाल र वेग: चाल = दूरी / समय (m/s); वेग = विस्थापन / समय (m/s)। ४. प्रवेग (a): समय अनुसार वेगमा आउने परिवर्तनको दर: a = (v - u) / t (m/s²)। वेग घट्दै जाँदा ऋणात्मक प्रवेग (गतिह्रास/Retardation) हुन्छ।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Acceleration",
+                  "term_np": "प्रवेग (Acceleration)",
+                  "definition_en": "The rate of change of velocity per unit time.",
+                  "definition_np": "प्रति एकाइ समयमा वस्तुको वेगमा आउने परिवर्तनको दर।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Acceleration Formula",
+                  "name_np": "प्रवेगको सूत्र",
+                  "formula": "a = (v - u) / t",
+                  "description_en": "where a = acceleration, v = final velocity, u = initial velocity, t = time.",
+                  "description_np": "जहाँ a = प्रवेग, v = अन्तिम वेग, u = सुरुको वेग, t = समय।"
+                },
+                {
+                  "name_en": "Equations of Motion",
+                  "name_np": "गतिका समीकरणहरू",
+                  "formula": "v = u + at ; s = ut + 0.5 at² ; v² = u² + 2as",
+                  "description_en": "Standard kinematic equations for uniform acceleration.",
+                  "description_np": "समान प्रवेगका लागि प्रयोग हुने भौतिक विज्ञानका गति समीकरणहरू।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Velocity-Time graph showing acceleration (positive slope), uniform motion (horizontal line), and retardation (negative slope).",
+              "diagram_or_activity_notes_np": "वेग-समय रेखाचित्र जसमा प्रवेग (उकालो), समान गति (तेर्सो) र गतिह्रास (ओरालो) देखाइएको छ।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 6.1 defines kinematic variables, vector vs scalar distinctions, motion graphs, and solved numerical problems.",
+      "summary_np": "एकाइ ६.१ ले गतिको परिचय, स्कैलर-भेक्टर परिमाण, गति समीकरण र अंकगणितीय समस्या हल गर्न सिकाउँछ।"
+    },
+    {
+      "unit_id": "6.2",
+      "unit_title_en": "Lever",
+      "unit_title_np": "उत्तोलक",
+      "overview_en": "A lever is a simple machine consisting of a rigid bar that pivots around a fixed point called the fulcrum to amplify applied effort and overcome a heavy load.",
+      "overview_np": "उत्तोलक भनेको कुनै स्थिर विन्दु (आलम्ब) को वरिपरि घुम्न सक्ने कडा छड हो, जसले थोरै बल लगाएर धेरै भार उठाउन मद्दत गर्दछ।",
+      "key_learning_outcomes_en": [
+        "Explain the principle of lever and principle of work.",
+        "Classify levers into First, Second, and Third classes.",
+        "Calculate Mechanical Advantage (MA), Velocity Ratio (VR), and Efficiency (η)."
+      ],
+      "key_learning_outcomes_np": [
+        "उत्तोलकको सिद्धान्त र कार्यको सिद्धान्त बुझ्न।",
+        "उत्तोलकलाई पहिलो, दोस्रो र तेस्रो श्रेणीमा वर्गीकरण गर्न।",
+        "यान्त्रिक फाइदा (MA), गति अनुपात (VR) र कार्यक्षमता (η) को हिसाब गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "6.2.1 Working Principle & Lever Classification",
+          "section_title_np": "६.२.१ उत्तोलकको सिद्धान्त र वर्गीकरण",
+          "topics": [
+            {
+              "topic_title_en": "Fulcrum, Load, Effort & 3 Classes of Levers",
+              "topic_title_np": "आलम्ब, भार, बल र ३ श्रेणीका उत्तोलकहरू",
+              "content_en": "Principle of Lever: In equilibrium, Input Work = Output Work, or Effort × Effort Distance = Load × Load Distance (E × ED = L × LD).\nClasses of Levers:\n1. First Class Lever: Fulcrum (F) is located between Load (L) and Effort (E). MA can be >1, =1, or <1. Examples: Scissors, Crowbar, Pliers, See-saw.\n2. Second Class Lever: Load (L) is located between Fulcrum (F) and Effort (E). MA is always > 1. Examples: Wheelbarrow, Nutcracker, Bottle opener.\n3. Third Class Lever: Effort (E) is located between Fulcrum (F) and Load (L). MA is always < 1 (increases speed/distance). Examples: Tongs, Fishing rod, Broom, Human forearm.",
+              "content_np": "उत्तोलकको सिद्धान्त: सन्तुलनको अवस्थामा, बल × बल दूरी = भार × भार दूरी (E × ED = L × LD)।\nउत्तोलकका श्रेणीहरू:\n१. पहिलो श्रेणीको उत्तोलक: आलम्ब (F) भार (L) र बल (E) को बिचमा हुने। (जस्तै कैंची, सिँडास, ढिकिचुली)।\n२. दोस्रो श्रेणीको उत्तोलक: भार (L) आलम्ब (F) र बल (E) को बिचमा हुने। (जस्तै एकपाङ्ग्रे गाडा, सुपाडी काट्ने सेरोतो, बिर्को खोल्ने चाबी)।\n३. तेस्रो श्रेणीको उत्तोलक: बल (E) आलम्ब (F) र भार (L) को बिचमा हुने। (जस्तै चिम्टा, बल्छी, झाडु)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Mechanical Advantage (MA)",
+                  "term_np": "यान्त्रिक फाइदा (MA)",
+                  "definition_en": "Ratio of Load lifted to Effort applied (MA = Load / Effort).",
+                  "definition_np": "उत्तोलकले उठाएको भार र लगाइएको बलको अनुपात (MA = भार / बल)।"
+                },
+                {
+                  "term_en": "Velocity Ratio (VR)",
+                  "term_np": "गति अनुपात (VR)",
+                  "definition_en": "Ratio of Effort Distance to Load Distance (VR = Effort Distance / Load Distance).",
+                  "definition_np": "बल दूरी र भार दूरीको अनुपात (VR = बल दूरी / भार दूरी)।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Efficiency Formula",
+                  "name_np": "कार्यक्षमताको सूत्र",
+                  "formula": "Efficiency (η) = (MA / VR) × 100%",
+                  "description_en": "Percentage ratio of useful output work to input work.",
+                  "description_np": "यान्त्रिक फाइदा र गति अनुपातको प्रतिशत अनुपात।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Schematic diagrams of 1st (L-F-E), 2nd (F-L-E), and 3rd (F-E-L) class levers.",
+              "diagram_or_activity_notes_np": "पहिलो (L-F-E), दोस्रो (F-L-E) र तेस्रो (F-E-L) श्रेणीका उत्तोलकको सांकेतिक रेखाचित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 6.2 presents lever mechanics, formula derivations (MA, VR, Efficiency), 3 lever classes, and step-by-step numerical problems.",
+      "summary_np": "एकाइ ६.२ ले उत्तोलकको सिद्धान्त, तीन वटा श्रेणी, MA, VR र कार्यक्षमताका सुत्र तथा गणितीय समस्या हल गर्छ।"
+    },
+    {
+      "unit_id": "6.3",
+      "unit_title_en": "Pressure",
+      "unit_title_np": "चाप",
+      "overview_en": "Pressure is defined as the perpendicular force acting per unit area of a surface. It applies to solids, liquids, and gases, underlying hydraulic machinery and atmospheric phenomena.",
+      "overview_np": "चाप भन्नाले वस्तुको सतहको प्रति एकाइ क्षेत्रफलमा लम्ब रूपले पर्ने बललाई बुझाउँछ।",
+      "key_learning_outcomes_en": [
+        "Define pressure and solve problems using P = F / A.",
+        "Explain liquid pressure formula P = h × ρ × g.",
+        "Understand Pascal's Law and applications (Hydraulic Press, Brakes).",
+        "Explain atmospheric pressure and instruments like Barometers and Syringes."
+      ],
+      "key_learning_outcomes_np": [
+        "चापको परिभाषा दिन र P = F / A सूत्र प्रयोग गरी हिसाब गर्न।",
+        "तरल पदार्थको चापको सूत्र P = h × ρ × g स्पष्ट पार्न।",
+        "पास्कलको नियम र यसका प्रयोगहरू (हाइड्रोलिक प्रेस, ब्रेक) बुझ्न।",
+        "वायुमण्डलीय चाप, ब्यारोमिटर र सिरिन्जको कार्यविधि व्याख्या गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "6.3.1 Solid & Liquid Pressure",
+          "section_title_np": "६.३.१ ठोस र तरल पदार्थको चाप",
+          "topics": [
+            {
+              "topic_title_en": "Pressure Factors, Liquid Pressure & Pascal's Law",
+              "topic_title_np": "चापका कारक, तरलको चाप र पास्कलको नियम",
+              "content_en": "1. Pressure (P) = Force / Area (P = F/A). SI unit: Pascal (Pa) or N/m².\n2. Factors Affecting Solid Pressure: Directly proportional to Force, inversely proportional to Surface Area (e.g., sharp knife cuts easily due to small area).\n3. Liquid Pressure: P = h × ρ × g (h = depth of liquid column, ρ = liquid density, g = acceleration due to gravity). Liquid pressure acts equally in all directions at the same depth.\n4. Pascal's Law: Pressure applied to an enclosed liquid is transmitted equally and undiminished in all directions. Principle of Hydraulic Machines: F1 / A1 = F2 / A2.",
+              "content_np": "१. चाप (P) = बल / क्षेत्रफल (P = F/A)। SI एकाइ: पास्कल (Pa) वा N/m²।\n२. ठोसमा चापका कारक: बलसँग प्रत्यक्ष र क्षेत्रफलसँग व्युत्क्रमानुपातिक (जस्तै तिखो चक्कुले सजिलै काट्छ)।\n३. तरलको चाप: P = h × ρ × g (h = गहिराइ, ρ = घनत्व, g = गुरुत्वप्रवेग)। समान गहिराइमा सबैतिर बराबर चाप दिन्छ।\n४. पास्कलको नियम: बन्द भाँडोमा रहेको तरल पदार्थमा लगाइएको चाप सबैतिर लम्ब भई बराबर रूपमा प्रसारण हुन्छ। हाइड्रोलिक मेसिनको सिद्धान्त: F1 / A1 = F2 / A2।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Pascal's Law",
+                  "term_np": "पास्कलको नियम",
+                  "definition_en": "Enclosed liquids transmit applied pressure equally in all directions.",
+                  "definition_np": "बन्द भाँडोमा राखिएको तरल पदार्थमा चाप दिँदा त्यो चाप सबै दिशामा समान रूपले प्रसारण हुन्छ।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Liquid Pressure Formula",
+                  "name_np": "तरलको चापको सूत्र",
+                  "formula": "P = h × ρ × g",
+                  "description_en": "where h = depth (m), ρ = density (kg/m³), g = 9.8 m/s².",
+                  "description_np": "जहाँ h = तरलको गहिराइ, ρ = तरलको घनत्व, g = गुरुत्वप्रवेग।"
+                },
+                {
+                  "name_en": "Hydraulic Machine Formula",
+                  "name_np": "हाइड्रोलिक मेसिनको सूत्र",
+                  "formula": "F1 / A1 = F2 / A2",
+                  "description_en": "Force-to-area ratio equality in small and large pistons.",
+                  "description_np": "साँघुरो र फराकिलो पिस्टनबिच बल र क्षेत्रफलको अनुपात बराबर हुने नियम।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Diagram of Hydraulic Press showing small piston (A1, F1) transmitting pressure to large piston (A2, F2).",
+              "diagram_or_activity_notes_np": "साँघुरो पिस्टन र फराकिलो पिस्टन भएको हाइड्रोलिक प्रेसको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 6.3 covers solid pressure, liquid pressure derivations, Pascal's law applications, atmospheric pressure, and numerical calculations.",
+      "summary_np": "एकाइ ६.३ ले चापको अवधारणा, तरल पदार्थको चाप, पास्कलको नियम, वायुमण्डलीय चाप र गणितीय हिसाब प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "7.1",
+      "unit_title_en": "Heat",
+      "unit_title_np": "ताप",
+      "overview_en": "Heat is a form of energy that flows from a body at a higher temperature to a body at a lower temperature due to thermal kinetic energy of molecules.",
+      "overview_np": "ताप भनेको ऊर्जाको एउटा रूप हो जुन अणुहरूको गतिज ऊर्जाको कारणले उच्च तापक्रम भएको वस्तुबाट कम तापक्रम भएको वस्तुतिर बहन्छ।",
+      "key_learning_outcomes_en": [
+        "Differentiate between Heat and Temperature.",
+        "Explain Conduction, Convection, and Radiation with examples.",
+        "Understand the Greenhouse Effect and Global Warming.",
+        "Describe the construction and working of a Thermos Flask."
+      ],
+      "key_learning_outcomes_np": [
+        "ताप र तापक्रमबिच फरक छुट्याउन।",
+        "चालन, संवहन र विकिरण प्रक्रियाहरू उदाहरणसहित स्पष्ट पार्न।",
+        "हरितगृह प्रभाव र मण्डलीय तापक्रम वृद्धिको असर बुझ्न।",
+        "थर्मस फ्लास्कको बनावट र कार्यविधि वर्णन गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "7.1.1 Modes of Heat Transfer & Thermos Flask",
+          "section_title_np": "७.१.१ ताप प्रसारणका विधि र थर्मस फ्लास्क",
+          "topics": [
+            {
+              "topic_title_en": "Conduction, Convection, Radiation & Thermos Flask",
+              "topic_title_np": "चालन, संवहन, विकिरण र थर्मस फ्लास्क",
+              "content_en": "1. Conduction: Transfer of heat in solids without actual movement of particles (e.g., heating a metal rod).\n2. Convection: Transfer of heat in liquids and gases by actual movement of heated particles (e.g., boiling water, sea/land breeze).\n3. Radiation: Transfer of heat through electromagnetic waves without any material medium (e.g., heat reaching Earth from Sun).\nThermos Flask Construction: Double-walled glass vessel with a vacuum between walls (prevents conduction & convection), silvered inner surfaces (reflects heat back to prevent radiation), stopper made of cork/plastic (prevents conduction & convection via mouth).",
+              "content_np": "१. चालन (Conduction): अणुहरूको स्थान परिवर्तन नभई कडा वस्तुहरूमा हुने ताप प्रसारण (जस्तै फलामको सुइरो तात्नु)।\n२. संवहन (Convection): अणुहरूको वास्तविक आउजाउद्वारा तरल र ग्यासमा हुने ताप प्रसारण (जस्तै पानी उम्लनु)।\n३. विकिरण (Radiation): कुनै माध्यम बिना नै किरणहरू मार्फत हुने ताप प्रसारण (जस्तै सूर्यको ताप पृथ्वीसम्म आउनु)।\nथर्मस फ्लास्कको बनावट: दोहोरो काँचको भित्ता जसको बिचमा भ्याकुम (शून्य) हुन्छ (चालन र संवहन रोक्न); चाँदीको जलप लगाइएको भित्ता (विकिरण रोक्न); बर्क वा प्लास्टिकको बिर्को।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Conduction",
+                  "term_np": "चालन",
+                  "definition_en": "Transfer of heat in solids through vibrating adjacent molecules without movement of the medium.",
+                  "definition_np": "अणुहरूको स्थान परिवर्तन नभई ठोस वस्तुमा हुने ताप प्रसारण।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Cross-sectional diagram of a Thermos Flask pointing to Double Glass Wall, Vacuum, Silver Coating, and Cork Stopper.",
+              "diagram_or_activity_notes_np": "थर्मस फ्लास्कको भित्री संरचना (भ्याकुम, चाँदीको जलप, प्लास्टिक बिर्को) दर्शाइएको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 7.1 covers thermal energy fundamentals, three heat transfer modes, greenhouse phenomena, and thermos flask insulation mechanisms.",
+      "summary_np": "एकाइ ७.१ ले ताप र तापक्रमका फरक, ताप प्रसारणका ३ विधि, हरितगृह प्रभाव र थर्मस फ्लास्कको संरचना बुझाउँछ।"
+    },
+    {
+      "unit_id": "7.2",
+      "unit_title_en": "Light",
+      "unit_title_np": "प्रकाश",
+      "overview_en": "Light is a form of electromagnetic radiation enabling vision. Curved spherical mirrors (concave and convex) reflect light to form real or virtual images with key optical applications.",
+      "overview_np": "प्रकाश भनेको ऊर्जाको रूप हो जसले दृष्टि दिन्छ। घुमाउरो गोलाकार ऐनाहरू (अवतल र उत्तल) ले प्रकाश परावर्तन गरी प्रतिविम्ब बनाउँछन्।",
+      "key_learning_outcomes_en": [
+        "Differentiate concave and convex spherical mirrors.",
+        "Define optical terms (Pole, Focus, Center of curvature, Focal length).",
+        "Trace ray diagrams for image formation in concave and convex mirrors.",
+        "List practical applications of spherical mirrors."
+      ],
+      "key_learning_outcomes_np": [
+        "अवतल (Concave) र उत्तल (Convex) ऐना छुट्याउन।",
+        "प्रकाशीय शब्दहरू (ध्रुव, केन्द्रक, मुख्य अक्ष, फोक्स विन्दु, फोक्स दूरी) को परिभाषा दिन।",
+        "किरण चित्र (Ray Diagram) खिचेर प्रतिविम्बको स्थान र प्रकृति देखाउन।",
+        "गोलाकार ऐनाका व्यावहारिक प्रयोगहरू सूचीकृत गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "7.2.1 Spherical Mirrors & Ray Diagrams",
+          "section_title_np": "७.२.१ गोलाकार ऐना र किरण रेखाचित्र",
+          "topics": [
+            {
+              "topic_title_en": "Concave & Convex Mirrors, Ray Rules, & Image Formation",
+              "topic_title_np": "अवतल र उत्तल ऐना, नियमहरू र प्रतिविम्ब निर्माण",
+              "content_en": "1. Concave Mirror: Reflecting surface curved inwards; converging mirror. Forms real/inverted or virtual/erect images depending on object distance.\n2. Convex Mirror: Reflecting surface curved outwards; diverging mirror. Always forms virtual, erect, and diminished images.\nKey Definitions: Pole (P: center of mirror), Center of Curvature (C), Principal Axis (line through P & C), Focus (F: point where parallel rays converge/diverge), Focal Length (f = R / 2).\nRay Rules: Rays parallel to Principal Axis reflect through Focus; rays passing through Focus reflect parallel; rays through Center of Curvature retrace their path.\nApplications: Concave -> Shaving mirror, dentist mirror, solar furnace, car headlights. Convex -> Rearview mirror in vehicles (wide field of view), street security mirrors.",
+              "content_np": "१. अवतल ऐना (Concave Mirror): भित्री भाग परावर्तक हुने ऐना (Converging); यसले वास्तविक/उल्टो वा काल्पनिक/सुल्टो प्रतिविम्ब बनाउँछ।\n२. उत्तल ऐना (Convex Mirror): बाहिरी भाग परावर्तक हुने ऐना (Diverging); यसले सधैँ काल्पनिक, सुल्टो र सानो प्रतिविम्ब बनाउँछ।\nमुख्य परिभाषाहरू: ध्रुव (P), वक्रता केन्द्र (C), मुख्य अक्ष (Principal Axis), फोक्स विन्दु (F), फोक्स दूरी (f = R / 2)।\nप्रयोगहरू: अवतल -> दारी काट्ने ऐना, दन्त चिकित्सकको ऐना, गाडीको हेडलाइट। उत्तल -> गाडीको साइड मिरर (फराकिलो दृश्यका लागि), सडकको सुरक्षा ऐना।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Real Image",
+                  "term_np": "वास्तविक प्रतिविम्ब",
+                  "definition_en": "An image formed by actual intersection of reflected light rays that can be captured on a screen.",
+                  "definition_np": "प्रकाशका परावर्तित किरणहरू सिधै भेटिएर बन्ने र पर्दामा उतार्न सकिने प्रतिविम्ब।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Focal Length Formula",
+                  "name_np": "फोक्स दूरीको सूत्र",
+                  "formula": "f = R / 2",
+                  "description_en": "Focal length is half of the Radius of Curvature (R).",
+                  "description_np": "फोक्स दूरी वक्रता व्यासार्ध (R) को आधा हुन्छ।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Ray diagrams showing image formation in Concave Mirror when object is at C, between F & C, and inside F.",
+              "diagram_or_activity_notes_np": "अवतल ऐनामा वस्तु विभिन्न स्थानमा (C मा, F र C को बिचमा, F भित्र) हुँदा बन्ने प्रतिविम्बका किरण चित्रहरू।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 7.2 covers curved mirror optics, ray tracing principles, focal length relationships, and technological uses of mirrors.",
+      "summary_np": "एकाइ ७.२ ले गोलाकार ऐनाका प्रकार, किरण चित्र खिच्ने नियम, फोक्स दूरी र ऐनाका व्यावहारिक प्रयोगहरू स्पष्ट पार्छ।"
+    },
+    {
+      "unit_id": "7.3",
+      "unit_title_en": "Sound",
+      "unit_title_np": "ध्वनि",
+      "overview_en": "Sound is a mechanical longitudinal wave produced by vibrating objects requiring a material medium (solid, liquid, gas) to travel.",
+      "overview_np": "ध्वनि भनेको कम्पनशील वस्तुबाट उत्पन्न हुने यान्त्रिक अनुदैर्घ्य तरङ्ग (Longitudinal wave) हो जसलाई सर्नका लागि माध्यम चाहिन्छ।",
+      "key_learning_outcomes_en": [
+        "Explain the nature of sound as a longitudinal wave.",
+        "Define wave terms (Frequency, Wavelength, Amplitude, Time Period) and use v = f × λ.",
+        "Categorize hearing spectrum into Infrasonic, Audible, and Ultrasonic.",
+        "Analyze causes, impacts, and solutions of Noise Pollution."
+      ],
+      "key_learning_outcomes_np": [
+        "ध्वनि अनुदैर्घ्य तरङ्ग हो भनी स्पष्ट पार्न।",
+        "तरङ्गका शब्दहरू (आवृत्ति, तरङ्गदैर्घ्य, आयाम, आवर्तकाल) को परिभाषा दिन र v = f × λ प्रयोग गर्न।",
+        "श्रव्य दायरालाई इन्फ्रासोनिक, श्रव्य (Audible) र अल्ट्रासोनिकमा वर्गीकरण गर्न।",
+        "ध्वनि प्रदूषणका कारण, असर र नियन्त्रणका उपाय विश्लेषण गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "7.3.1 Wave Characteristics & Hearing Spectrum",
+          "section_title_np": "७.३.१ तरङ्गका विशेषता र श्रव्य दायरा",
+          "topics": [
+            {
+              "topic_title_en": "Frequency, Wavelength, Speed Equation, & Noise Pollution",
+              "topic_title_np": "आवृत्ति, तरङ्गदैर्घ्य, गति समीकरण र ध्वनि प्रदूषण",
+              "content_en": "1. Wave Characteristics: Frequency (f: vibrations per second in Hertz Hz); Wavelength (λ: distance between two consecutive compressions/rarefactions in meters); Amplitude (A: maximum displacement from rest position); Time Period (T = 1/f).\n2. Speed Equation: Speed of sound v = Frequency × Wavelength (v = f × λ).\n3. Hearing Range Spectrum:\n- Infrasonic: Frequency < 20 Hz (inaudible to humans; elephants/whales use it).\n- Audible Sound: Frequency between 20 Hz and 20,000 Hz (20 kHz) (human hearing range).\n- Ultrasonic: Frequency > 20,000 Hz (bats/dolphins use for echolocation; medical Ultrasonography/USG).\n4. Noise Pollution: Unwanted unpleasant loud sound. Causes: Vehicles, industrial machinery, loudspeakers. Effects: Hearing loss, hypertension, stress, insomnia. Mitigation: Tree planting (green belts), silencers in machinery, strict noise regulations.",
+              "content_np": "१. तरङ्गका विशेषता: आवृत्ति (f: प्रति सेकेन्ड हुने कम्पन, हर्ज Hz); तरङ्गदैर्घ्य (λ: दुई क्रमिक सम्पीडन वा विरलीकरणबिचको दूरी); आवर्तकाल (T = 1/f)।\n२. गतिको सूत्र: ध्वनिको गति v = आवृत्ति × तरङ्गदैर्घ्य (v = f × λ)।\n३. श्रव्य दायरा:\n- इन्फ्रासोनिक (Infrasonic): २० हर्ज भन्दा कम आवृत्ति (हात्ती र ह्वेलले सुन्ने)।\n- श्रव्य ध्वनि (Audible): २० हर्ज देखि २०,००० हर्ज (२० kHz) सम्म (मानिसले सुन्ने दायरा)।\n- अल्ट्रासोनिक (Ultrasonic): २०,००० हर्ज भन्दा बढी आवृत्ति (चम्गाडो र डल्फिनले प्रयोग गर्ने; चिकित्सामा USG प्रविधि)।\n४. ध्वनि प्रदूषण: अनावश्यक र अप्रिय ठुलो आवाज। नियन्त्रण: रुख रोप्ने (Green Belts), साइलेन्सर प्रयोग गर्ने, ठुलो आवाज रोक्न नियम पालना गर्ने।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Ultrasonic Sound",
+                  "term_np": "अल्ट्रासोनिक ध्वनि",
+                  "definition_en": "Sound waves with frequencies above 20,000 Hz, beyond the upper limit of human hearing.",
+                  "definition_np": "२०,००० हर्ज भन्दा बढी आवृत्ति भएको ध्वनि जुन मानिसका कानले सुन्न सक्दैनन्।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Wave Equation",
+                  "name_np": "तरङ्ग समीकरण",
+                  "formula": "v = f × λ",
+                  "description_en": "where v = speed of sound (m/s), f = frequency (Hz), λ = wavelength (m).",
+                  "description_np": "जहाँ v = ध्वनिको गति, f = आवृत्ति, λ = तरङ्गदैर्घ्य।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Diagram of Longitudinal Wave showing Compressions and Rarefactions.",
+              "diagram_or_activity_notes_np": "अनुदैर्घ्य तरङ्गमा सम्पीडन (Compression) र विरलीकरण (Rarefaction) दर्शाइएको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 7.3 presents sound wave mechanics, frequency math (v = f λ), acoustic spectrums, and noise pollution solutions.",
+      "summary_np": "एकाइ ७.३ ले ध्वनिको तरङ्ग, v = f λ सूत्रको प्रयोग, श्रव्य दायरा र ध्वनि प्रदूषण नियन्त्रणका उपायहरू बुझाउँछ।"
+    },
+    {
+      "unit_id": "8",
+      "unit_title_en": "Electricity and Magnetism",
+      "unit_title_np": "विद्युत् र चुम्बकत्व",
+      "overview_en": "This unit covers molecular domain theory of magnetism, Earth's magnetic properties, domestic electric circuits, safety devices (Fuse, MCB), and household energy consumption calculations.",
+      "overview_np": "यस एकाइमा चुम्बकको आणविक सिद्धान्त, पृथ्वीको चुम्बकत्व, घरायसी विद्युतीय वाइरिङ, सुरक्षा उपकरणहरू (फ्युज, MCB) र विद्युतीय महसुल हिसाब गर्ने विधि समावेश छ।",
+      "key_learning_outcomes_en": [
+        "Explain the molecular theory of magnetism and terrestrial magnetism.",
+        "Identify Live, Neutral, and Earth wires in domestic wiring.",
+        "Describe safety functions of Fuse and MCB (Miniature Circuit Breaker).",
+        "Calculate electrical energy consumption in kilowatt-hours (kWh or Units)."
+      ],
+      "key_learning_outcomes_np": [
+        "चुम्बकको आणविक सिद्धान्त र पृथ्वीको चुम्बकत्व व्याख्या गर्न।",
+        "घरायसी वाइरिङमा प्रत्यक्ष (Live), तटस्थ (Neutral) र भु-संयोजन (Earth) तारहरू पहिचान गर्न।",
+        "फ्युज र MCB को सुरक्षात्मक कार्य बुझ्न।",
+        "किलोवाट-घण्टा (kWh वा युनिट) मा विद्युतीय ऊर्जा खपतको हिसाब गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "8.1 Magnetism & Domestic Electrification",
+          "section_title_np": "८.१ चुम्बकत्व र घरायसी विद्युतीकरण",
+          "topics": [
+            {
+              "topic_title_en": "Terrestrial Magnetism, Wiring, Safety & Energy Math",
+              "topic_title_np": "पृथ्वीको चुम्बकत्व, घरायसी वाइरिङ, सुरक्षा र विद्युत् हिसाब",
+              "content_en": "1. Molecular Theory of Magnetism: Unmagnetized substances have randomly oriented molecular magnets; magnetized substances have parallel aligned molecular magnetic domains.\n2. Terrestrial Magnetism: Earth acts as a giant dipole magnet with geographic and magnetic poles slightly offset. Key terms: Angle of Declination and Angle of Dip.\n3. Domestic Wiring Wires:\n- Live Wire (Red/Brown): Carries current from power station (high potential 220V).\n- Neutral Wire (Black/Blue): Completes circuit back to power station (zero potential).\n- Earth Wire (Green/Yellow): Safety wire connected to metal casing and grounded underground to prevent electric shocks.\n4. Safety Devices: Fuse (thin wire of lead-tin alloy with low melting point that melts on overcurrent); MCB (Miniature Circuit Breaker that automatically trips switch off during overload/short circuit).\n5. Energy Consumption Calculation: Power (P in kW) = Voltage × Current / 1000. Energy (E in kWh/Units) = Power (kW) × Time (hours). Cost = Total Units × Rate per Unit.",
+              "content_np": "१. चुम्बकको आणविक सिद्धान्त: अचुम्बकीय वस्तुमा आणविक चुम्बकहरू जथाभावी फर्किएका हुन्छन् भने चुम्बकीय वस्तुमा एकै दिशामा मिलेर बसेका हुन्छन्।\n२. पृथ्वीको चुम्बकत्व: पृथ्वी एउटा विशाल चुम्बक जस्तै व्यवहार गर्छ। एंगल अफ डिक्लिनेसन र एंगल अफ डिप यसका गुण हुन्।\n३. घरायसी वाइरिङका तारहरू:\n- प्रत्यक्ष तार (Live Wire - रातो/खैरो): २२० भोल्टको प्रवाह ल्याउने तार।\n- तटस्थ तार (Neutral Wire - कालो/निली): परिपथ पुरा गर्ने शून्य भोल्टको तार।\n- भू-संयोजन तार (Earth Wire - हरियो/पहेंलो): करेन्ट लाग्नबाट जोगाउन जमिनमुनि गाडिने सुरक्षा तार।\n४. सुरक्षा उपकरण: फ्युज (कम पग्लने विन्दु भएको पातलो तार जसले बढी करेन्ट आउँदा पग्लेर परिपथ विच्छेद गर्छ); MCB (सर्ट सर्किट हुँदा आफैँ अफ हुने स्विच)।\n५. विद्युतीय महसुल हिसाब: सामर्थ्य (kW मा) = V × I / 1000। ऊर्जा (kWh/युनिट) = सामर्थ्य (kW) × समय (घण्टा)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Miniature Circuit Breaker (MCB)",
+                  "term_np": "एमसीबी (MCB)",
+                  "definition_en": "An automatically operated electrical switch designed to protect a circuit from damage caused by overload or short circuit.",
+                  "definition_np": "ओभरलोड वा सर्ट सर्किट हुँदा आफैँ परिपथ बन्द गराउने विद्युतीय सुरक्षा स्विच।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Electrical Energy Consumption Formula",
+                  "name_np": "विद्युतीय ऊर्जा खपतको सूत्र",
+                  "formula": "Energy (kWh) = [Power (W) × Time (hours) × Quantity] / 1000",
+                  "description_en": "Calculates electrical energy consumed in Board Units (1 kWh = 1 Unit).",
+                  "description_np": "उपकरणले खपत गरेको विद्युत् युनिट (kWh) निकाल्ने सूत्र।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Domestic wiring circuit diagram showing Main Meter, MCB box, Switches, Live/Neutral/Earth lines connecting appliances.",
+              "diagram_or_activity_notes_np": "मिटर बक्स, MCB, स्विच र विद्युतीय उपकरण जोडेको घरायसी वाइरिङ परिपथको रेखाचित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 8 detail magnetic domain theory, domestic 3-wire circuitry, safety devices (Fuse, MCB), and kWh power bill calculations.",
+      "summary_np": "एकाइ ८ ले चुम्बकत्व, घरायसी तीन-तारे वाइरिङ, फ्युज र MCB को प्रयोग तथा विद्युत् महसुल हिसाब गर्ने तरिका प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "9",
+      "unit_title_en": "Matter",
+      "unit_title_np": "पदार्थ",
+      "overview_en": "Matter is composed of tiny atoms made of subatomic particles (Protons, Neutrons, Electrons). It explores atomic structure, valency, chemical symbols, formulas, and balancing chemical equations.",      "overview_np": "पदार्थ अतिसूक्ष्म परमाणुहरूबाट बनेको हुन्छ जसमा उप-परमाणविक कणहरू (प्रोटोन, न्युट्रोन, इलेक्ट्रोन) हुन्छन्।",
+      "key_learning_outcomes_en": [
+        "Describe atomic structure and subatomic particles (p+, n0, e-).",
+        "Define atomic number, atomic mass, and valency.",
+        "Write chemical formulas using criss-cross valency method.",
+        "Balance word and formula chemical equations."
+      ],
+      "key_learning_outcomes_np": [
+        "परमाणु संरचना र उप-परमाणविक कणहरू (प्रोटोन, न्युट्रोन, इलेक्ट्रोन) वर्णन गर्न।",
+        "परमाणु सङ्ख्या, परमाणु भार र सन्तुलन (भ्यालेन्सी) को परिभाषा दिन।",
+        "क्रिस-क्रस विधिबाट रासायनिक सूत्र लेख्न।",
+        "रासायनिक समीकरण सन्तुलन गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "9.1 Atomic Structure & Chemical Equations",
+          "section_title_np": "९.१ परमाणु संरचना र रासायनिक समीकरण",
+          "topics": [
+            {
+              "topic_title_en": "Subatomic Particles, Valency, Formulas, & Equations",
+              "topic_title_np": "उप-परमाणविक कण, भ्यालेन्सी, सूत्र र समीकरण",
+              "content_en": "1. Subatomic Particles:\n- Proton (p+): Positively charged (+1), located in nucleus, mass ≈ 1 amu.\n- Neutron (n0): Neutral (no charge), located in nucleus, mass ≈ 1 amu.\n- Electron (e-): Negatively charged (-1), revolves around nucleus in shells/orbits, negligible mass.\n2. Atomic Number (Z) = Number of Protons = Number of Electrons in neutral atom.\n3. Atomic Mass (A) = Number of Protons (p+) + Number of Neutrons (n0).\n4. Valency: Combining capacity of an atom determined by valence electrons.\n5. Criss-Cross Method for Writing Formulas: Write symbols with valencies as superscripts, exchange valencies as subscripts (e.g., Aluminium Al³+ and Oxygen O²- -> Al₂O₃).\n6. Balancing Chemical Equations: Law of Conservation of Mass dictates that total number of atoms of each element must be equal on reactant side and product side (e.g., 2H₂ + O₂ -> 2H₂O).",
+              "content_np": "१. उप-परमाणविक कणहरू:\n- प्रोटोन (p+): धनात्मक (क्यानल किरण), केन्द्रकमा रहने, तौल १ amu।\n- न्युट्रोन (n0): उदासिन (आवेशरहित), केन्द्रकमा रहने, तौल १ amu।\n- इलेक्ट्रोन (e-): ऋणात्मक, न्युक्लियस वरिपरि अर्बिटमा घुम्ने।\n२. परमाणु सङ्ख्या (Z) = प्रोटोनको सङ्ख्या = इलेक्ट्रोनको सङ्ख्या।\n३. परमाणु भार (A) = प्रोटोनको सङ्ख्या + न्युट्रोनको सङ्ख्या।\n४. भ्यालेन्सी: परमाणुको रासायनिक संयोजन क्षमता।\n५. क्रिस-क्रस विधि: तत्वको संकेत र भ्यालेन्सी साटासाट गरी रसायनिक सूत्र लेख्ने तरिका (जस्तै Al³+ र O²- -> Al₂O₃)।\n६. रासायनिक समीकरण सन्तुलन: पिण्डको संरक्षणको नियम अनुसार प्रतिक्रियाक (Reactants) र प्रतिफल (Products) दुवैतिर प्रत्येक तत्वका परमाणुहरूको सङ्ख्या बराबर बनाउने।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Valency",
+                  "term_np": "भ्यालेन्सी (Valency)",
+                  "definition_en": "The combining capacity of an element's atom to gain, lose, or share electrons.",
+                  "definition_np": "स्थायी हुनका लागि परमाणुले इलेक्ट्रोन लिने, दिने वा साझेदारी गर्ने क्षमता।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Balanced Chemical Equation Example",
+                  "name_np": "सन्तुलित रासायनिक समीकरणको उदाहरण",
+                  "formula": "2Mg + O₂ → 2MgO",
+                  "description_en": "Magnesium burning in Oxygen to form Magnesium Oxide.",
+                  "description_np": "म्याग्नेसियम अक्सिजनमा बलेर म्याग्नेसियम अक्साइड बन्ने प्रक्रिया।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Rutherford/Bohr atomic model diagram showing Nucleus (p+, n0) and Electron Orbits (K, L, M shells).",
+              "diagram_or_activity_notes_np": "केन्द्रक (प्रोटोन, न्युट्रोन) र बाहिरी अर्बिटमा इलेक्ट्रोन घुमेको परमाणुको नमुना चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 9 explains atomic architecture, subatomic particle properties, valency concepts, chemical formula creation, and balancing equations.",
+      "summary_np": "एकाइ ९ ले परमाणुको बनावट, उप-परमाणविक कण, भ्यालेन्सी, रासायनिक सूत्र र समीकरण सन्तुलन गर्न सिकाउँछ।"
+    },
+    {
+      "unit_id": "10",
+      "unit_title_en": "Materials Used in Daily Life",
+      "unit_title_np": "दैनिक जीवनमा प्रयोग हुने पदार्थहरू",
+      "overview_en": "This unit covers chemical substances used in everyday life: Acids, Bases, Salts, Indicators, Neutralization reactions, Metals, Alloys, and Water Hardness.",
+      "overview_np": "यस एकाइमा दैनिक जीवनमा प्रयोग हुने रासायनिक पदार्थहरू: अम्ल, क्षार, लवण, सूचक, धातु, मिश्रित धातु र पानीको कडापन समावेश छन्।",
+      "key_learning_outcomes_en": [
+        "Differentiate properties of Acids, Bases, and Salts.",
+        "Explain Neutralization reaction and test solutions with Litmus/pH indicators.",
+        "Identify common Metals, Non-metals, and Alloys and their uses.",
+        "Compare Temporary and Permanent Hardness of Water and softening methods."
+      ],
+      "key_learning_outcomes_np": [
+        "अम्ल, क्षार र लवणका गुणहरू छुट्याउन।",
+        "उदासिनीकरण प्रक्रिया र लिटमस/pH सूचकद्वारा परीक्षण गर्न।",
+        "मुख्य धातु, अधातु र मिश्रित धातुका प्रयोगहरू पहिचान गर्न।",
+        "पानीको अस्थायी र स्थायी कडापन तथा सो हटाउने विधिहरू बुझ्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "10.1 Acids, Bases, Salts & Indicators",
+          "section_title_np": "१०.१ अम्ल, क्षार, लवण र सूचक",
+          "topics": [
+            {
+              "topic_title_en": "Properties, Indicators & Neutralization",
+              "topic_title_np": "गुण, सूचक र उदासिनीकरण",
+              "content_en": "1. Acids: Sour in taste, turn blue litmus red, release H+ ions in water (e.g., Hydrochloric acid HCl, Sulphuric acid H₂SO₄, Citric acid in lemon).\n2. Bases (Alkalis): Bitter in taste, soapy to touch, turn red litmus blue, release OH- ions in water (e.g., Sodium hydroxide NaOH, Calcium hydroxide Ca(OH)₂).\n3. Neutralization Reaction: Acid + Base -> Salt + Water (e.g., HCl + NaOH -> NaCl + H₂O).\n4. Indicators: Substances that change color in acidic or basic medium (Litmus, Methyl Orange, Phenolphthalein).\n5. Salts: Neutral compounds formed by neutralization (e.g., Common salt NaCl, Copper sulphate CuSO₄).",
+              "content_np": "१. अम्ल (Acid): अमिलो स्वाद हुने, नीलो लिटमसलाई रातो बनाउने, H+ आयन दिने (जस्तै HCl, H₂SO₄, कागतीको साइट्रिक अम्ल)।\n२. क्षार (Base/Alkali): तितो स्वाद हुने, छाम्दा साबुन जस्तो चिप्लो हुने, रातो लिटमसलाई नीलो बनाउने, OH- आयन दिने (जस्तै NaOH, Ca(OH)₂)।\n३. उदासिनीकरण प्रक्रिया: अम्ल + क्षार -> लवण + पानी (जस्तै HCl + NaOH -> NaCl + H₂O)।\n४. सूचक (Indicators): अम्ल वा क्षारको उपस्थितिमा रङ्ग फेर्ने पदार्थ (लिटमस कागज, मिथाइल ओरेन्ज, फेनोल्फथेलिन)।\n५. लवण (Salts): उदासिनीकरणबाट बन्ने यौगिक (जस्तै खाने नुन NaCl)।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Neutralization Reaction",
+                  "term_np": "उदासिनीकरण प्रक्रिया",
+                  "definition_en": "Chemical reaction between an acid and a base producing salt and water.",
+                  "definition_np": "अम्ल र क्षारबिच प्रतिक्रिया भई लवण र पानी बन्ने रासायनिक प्रक्रिया।"
+                }
+              ],
+              "formulas_or_equations": [
+                {
+                  "name_en": "Neutralization Reaction Formula",
+                  "name_np": "उदासिनीकरण समीकरण",
+                  "formula": "HCl + NaOH → NaCl + H₂O",
+                  "description_en": "Hydrochloric acid reacts with Sodium Hydroxide to form Sodium Chloride and Water.",
+                  "description_np": "हाइड्रोक्लोरिक अम्ल र सोडियम हाइड्रोक्साइड मिलेर नुन र पानी बन्ने समीकरण।"
+                }
+              ],
+              "diagram_or_activity_notes_en": "Color change chart of Litmus paper, Phenolphthalein, and Methyl Orange in Acid vs Base.",
+              "diagram_or_activity_notes_np": "अम्ल र क्षारमा लिटमस, फेनोल्फथेलिन र मिथाइल ओरेन्जको रङ्ग परिवर्तन तालिका।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "10.2 Metals, Alloys & Water Hardness",
+          "section_title_np": "१०.२ धातु, मिश्रित धातु र पानीको कडापन",
+          "topics": [
+            {
+              "topic_title_en": "Metals, Alloys, & Water Hardness Types",
+              "topic_title_np": "धातु, मिश्रित धातु र कडा पानीका प्रकार",
+              "content_en": "1. Metals & Alloys: Metals are malleable, ductile, good conductors (Iron Fe, Copper Cu, Aluminium Al, Gold Au). Alloys are homogeneous mixtures of metals (Brass = Cu + Zn, Bronze = Cu + Sn, Stainless Steel = Fe + Cr + Ni).\n2. Water Hardness: Hard water does not form lather easily with soap due to dissolved Calcium and Magnesium salts.\n- Temporary Hardness: Caused by dissolved Calcium and Magnesium Bicarbonates [Ca(HCO₃)₂, Mg(HCO₃)₂]. Removed easily by Boiling or Adding Lime.\n- Permanent Hardness: Caused by dissolved Chlorides and Sulphates of Calcium and Magnesium [CaCl₂, MgCl₂, CaSO₄, MgSO₄]. Removed by Washing Soda process (Na₂CO₃) or Ion-exchange resin.",
+              "content_np": "१. धातु र मिश्रित धातु: धातुहरू कुट्न सकिने, तान्न सकिने र ताप/विद्युत्‌का सुचालक हुन्छन् (फलाम, तामा, सुन)। मिश्रित धातु (Alloy): धातुहरूको मिश्रण (पित्तल = तामा + जस्ता, काँस = तामा + टिन, स्टेनलेस स्टिल)।\n२. पानीको कडापन: क्याल्सियम र म्याग्नेसियमका लवणहरू घुलेकाले साबुनसँग फिँज नदिने पानी।\n- अस्थायी कडापन: क्याल्सियम र म्याग्नेसियमका बाइकार्बोनेट घुलेकाले हुने। उमालेर वा चुन पानी हालेर हटाउन सकिने।\n- स्थायी कडापन: क्याल्सियम र म्याग्नेसियमका क्लोराइड र सल्फेट घुलेकाले हुने। वासिङ सोडा वा Permutit विधिद्वारा हटाउन सकिने।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Hard Water",
+                  "term_np": "कडा पानी",
+                  "definition_en": "Water containing high concentrations of dissolved calcium and magnesium minerals that prevents soap lathering.",
+                  "definition_np": "क्याल्सियम र म्याग्नेसियमका लवणहरू घुलेकाले साबुनसँग सजिलै फिँज नदिने पानी।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Boiling apparatus diagram showing precipitation of CaCO₃ scum during removal of temporary hardness.",
+              "diagram_or_activity_notes_np": "अस्थायी कडा पानी उमाल्दा CaCO₃ अवक्षेप (लेदो) बनी हटेको चित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 10 detail acid-base chemistry, neutralization math, metal alloy composition, and methods for removing temporary and permanent water hardness.",
+      "summary_np": "एकाइ १० ले अम्ल, क्षार, लवण, मिश्रित धातु र पानीको कडापन हटाउने वैज्ञानिक विधिहरू प्रस्तुत गर्छ।"
+    },
+    {
+      "unit_id": "11",
+      "unit_title_en": "The Earth and Universe",
+      "unit_title_np": "पृथ्वी र ब्रह्माण्ड",
+      "overview_en": "This unit covers Earth science, minerals, rocks, geological history, fossils, the Solar System, stars, constellations, galaxies, and cosmological evolution.",
+      "overview_np": "यस एकाइमा खनिज पदार्थ, चट्टान, पृथ्वीको भूगर्भीय इतिहास, जीवावशेष (Fossils), सौर्यमण्डल, तारा, तारामण्डल र ब्रह्माण्डको उत्पत्ति समावेश छ।",
+      "key_learning_outcomes_en": [
+        "Classify Minerals and Rock types (Igneous, Sedimentary, Metamorphic).",
+        "Understand Geological Time Scale, Eras, and Fossil formation.",
+        "Identify components of the Universe (Stars, Comets, Meteors, Galaxies).",
+        "Explain the Big Bang Theory."
+      ],
+      "key_learning_outcomes_np": [
+        "खनिज पदार्थ र चट्टानका प्रकार (अग्नेय, पत्रे, परिवर्तित) वर्गीकरण गर्न।",
+        "भूगर्भीय समय तालिका, महाकल्प (Eras) र जीवावशेष निर्माण बुझ्न।",
+        "ब्रह्माण्डका अवयवहरू (तारा, उल्का, पुच्छ्रेतारा, तारापुञ्ज) पहिचान गर्न।",
+        "बिग ब्याङ सिद्धान्त (Big Bang Theory) व्याख्या गर्न।"
+      ],
+      "lesson_sections": [
+        {
+          "section_title_en": "11.1 Minerals, Earth's History & Fossils",
+          "section_title_np": "११.१ खनिज, पृथ्वीको इतिहास र जीवावशेष",
+          "topics": [
+            {
+              "topic_title_en": "Rocks, Geological Eras & Fossil Formation",
+              "topic_title_np": "चट्टान, भूगर्भीय महाकल्प र जीवावशेष",
+              "content_en": "1. Minerals & Rocks: Minerals are naturally occurring inorganic solids with fixed chemical composition. Rock Types: Igneous (magma cooling e.g., Granite, Basalt), Sedimentary (layer deposition e.g., Limestone, Sandstone), Metamorphic (heat/pressure transformation e.g., Marble, Slate).\n2. Geological Eras: Earth is approx. 4.6 billion years old. Eras: Precambrian (Primitive life), Palaeozoic (Invertebrates & Amphibians), Mesozoic (Age of Reptiles/Dinosaurs), Cenozoic (Age of Mammals & Humans).\n3. Fossils: Preserved remains or traces of ancient organisms trapped in sedimentary rocks, used to study evolution and past climates.",
+              "content_np": "१. खनिज र चट्टान: खनिज प्राकृतिक अकार्बनिक कडा पदार्थ हुन्। चट्टानका प्रकार: अग्नेय (म्याग्मा चिसिएर बन्ने: ग्रानिट), पत्रे (गेडागुडी थुप्रिएर बन्ने: चुनढुङ्गा - जीवावशेष पाइने चट्टान), परिवर्तित (ताप र चापले रूप फेरिएर बन्ने: संगमरमर)।\n२. भूगर्भीय महाकल्प (Eras): पृथ्वीको उमेर ४.६ अर्ब वर्ष छ। महाकल्पहरू: प्रिक्याम्ब्रियन, प्यालियोजोइक (जलचर र उभयचर), मेसोजोइक (डाइनोसरको युग), सेनोजोइक (स्तनधारी र मानवको युग)।\n३. जीवावशेष (Fossils): पत्रे चट्टानभित्र पुरिएर रहेका प्राचीन जीवका अवशेष वा छाप जसले विकासक्रम अध्ययन गर्न मद्दत गर्छ।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Fossil",
+                  "term_np": "जीवावशेष (Fossil)",
+                  "definition_en": "Preserved remains, impressions, or traces of any once-living organism from a past geological age.",
+                  "definition_np": "पत्रे चट्टानभित्र प्राचीन कालका जीवहरूको पुरिएर रहेको अवशेष वा छाप।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Geological Time Scale diagram showing evolution of life across Cenozoic, Mesozoic, Palaeozoic, and Precambrian eras.",
+              "diagram_or_activity_notes_np": "प्रिक्याम्ब्रियनदेखि सेनोजोइक सम्म जीवको विकास देखाउने भूगर्भीय समय तालिका।"
+            }
+          ]
+        },
+        {
+          "section_title_en": "11.2 The Universe & Big Bang Theory",
+          "section_title_np": "११.२ अन्तरिक्ष र ब्रह्माण्ड",
+          "topics": [
+            {
+              "topic_title_en": "Galaxies, Stars, Comets, & Big Bang Theory",
+              "topic_title_np": "तारापुञ्ज, तारा, पुच्छ्रेतारा र बिग ब्याङ सिद्धान्त",
+              "content_en": "1. Universe Components:\n- Stars: Massive glowing spheres of plasma producing light via nuclear fusion (e.g., Sun).\n- Constellations: Patterns of stars in the night sky (e.g., Ursa Major, Orion).\n- Galaxies: Massive gravitationally bound systems of stars, gas, and dust (e.g., Milky Way Galaxy - spiral shape).\n- Comets & Meteors: Comets are icy bodies with glowing gas tails when near Sun (e.g., Halley's Comet); Meteors are shooting stars burning in atmosphere.\n2. Big Bang Theory: Leading cosmological model stating that the universe originated approximately 13.8 billion years ago from an extremely hot, dense single point (singularity) and has been expanding ever since.",
+              "content_np": "१. ब्रह्माण्डका अवयवहरू:\n- तारा: न्युक्लियर फ्युजन प्रक्रियाद्वारा प्रकाश र ताप दिने ग्यासका गोला (जस्तै सूर्य)।\n- तारामण्डल (Constellation): आकाशमा ताराहरू मिलेर बनेका आकृतिहरू (जस्तै सप्तर्षि/Ursa Major)।\n- तारापुञ्ज (Galaxy): अर्बौँ तारा र धूलोको समूह (जस्तै हाम्रो आकाशगंगा/Milky Way - घुमाउरो/Spiral आकार)।\n- पुच्छ्रेतारा र उल्का: पुच्छ्रेतारा (Comet) बरफ र ग्यासले बनेको पुच्छर भएको पिण्ड (जस्तै ह्यालेको पुच्छ्रेतारा); उल्का (Meteor) वायुमण्डलमा बलेर नष्ट हुने पिण्ड।\n२. बिग ब्याङ सिद्धान्त (Big Bang Theory): करिब १३.८ अर्ब वर्ष पहिले अत्यन्त तातो र घन विन्दु (Singularity) महाविस्फोट भई ब्रह्माण्डको उत्पत्ति भएको र अझै फैलिरहेको सिद्धान्त।",
+              "key_terms_and_definitions": [
+                {
+                  "term_en": "Big Bang Theory",
+                  "term_np": "बिग ब्याङ सिद्धान्त",
+                  "definition_en": "The scientific explanation that the universe expanded rapidly from a hot, dense state 13.8 billion years ago.",
+                  "definition_np": "१३.८ अर्ब वर्ष पहिले महाविस्फोटबाट ब्रह्माण्डको उत्पत्ति भई निरन्तर फैलिरहेको सिद्धान्त।"
+                }
+              ],
+              "formulas_or_equations": [],
+              "diagram_or_activity_notes_en": "Illustrative diagram of Big Bang expansion timeline from Singularity to modern Galaxies.",
+              "diagram_or_activity_notes_np": "महाविस्फोटदेखि वर्तमान तारापुञ्जसम्म ब्रह्माण्ड फैलिएको समय रेखाचित्र।"
+            }
+          ]
+        }
+      ],
+      "summary_en": "Unit 11 detail geology, rock classification, fossilization, space science, and the Big Bang theory of universe origin.",
+      "summary_np": "एकाइ ११ ले भूगर्भशास्त्र, चट्टान र जीवावशेष, खगोलशास्त्र र बिग ब्याङ सिद्धान्त प्रस्तुत गर्छ।"
+    }
+  ]
+}
