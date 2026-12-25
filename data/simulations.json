@@ -669,6 +669,130 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "id": "projectile-motion",
+      "unit": "M1",
+      "engine": "projectile-motion",
+      "title": {
+        "en": "Projectile Motion",
+        "ne": "प्रक्षेप्य गति"
+      },
+      "subtitle": {
+        "en": "Explore how launch speed, angle, height and air resistance shape a projectile's path.",
+        "ne": "प्रक्षेपण वेग, कोण, उचाइ र हावाको प्रतिरोधले प्रक्षेप्यको मार्गमा पार्ने प्रभाव अध्ययन गर्नुहोस्।"
+      },
+      "unitTitle": {
+        "en": "Mechanics · Motion",
+        "ne": "यान्त्रिकी · गति"
+      },
+      "objective": {
+        "en": "Investigate two-dimensional motion by changing initial velocity, launch angle, launch height and gravitational acceleration. Compare ideal motion with a quadratic air-resistance model.",
+        "ne": "प्रारम्भिक वेग, प्रक्षेपण कोण, प्रक्षेपण उचाइ र गुरुत्वीय त्वरण परिवर्तन गरी दुई-आयामिक गति अध्ययन गर्नुहोस्। आदर्श गति र वर्गानुपाती वायु प्रतिरोध भएको नमुना तुलना गर्नुहोस्।"
+      },
+      "materials": {
+        "en": "Virtual launcher, projectile, adjustable controls, measurement panel and live graphs.",
+        "ne": "आभासी प्रक्षेपक, प्रक्षेप्य, समायोज्य नियन्त्रण, मापन प्यानल र प्रत्यक्ष ग्राफ।"
+      },
+      "hint": {
+        "en": "Change one variable at a time. Press Launch, then pause or step through the motion. The predicted path and measurements are recalculated from the selected physical model.",
+        "ne": "एक पटकमा एउटा मात्र चर परिवर्तन गर्नुहोस्। प्रक्षेपण थिच्नुहोस्, त्यसपछि गति रोक्नुहोस् वा चरणबद्ध हेर्नुहोस्। छनोट गरिएको भौतिक नमुनाबाट मार्ग र मापन पुनः गणना हुन्छन्।"
+      },
+      "steps": [
+        {
+          "en": "Set the launch speed and angle. Predict what the path will look like.",
+          "ne": "प्रक्षेपण वेग र कोण मिलाउनुहोस्। मार्ग कस्तो हुन्छ अनुमान गर्नुहोस्।"
+        },
+        {
+          "en": "Launch the projectile and observe its horizontal and vertical motion.",
+          "ne": "प्रक्षेप्य प्रक्षेपण गरी तेर्सो र ठाडो गति अवलोकन गर्नुहोस्।"
+        },
+        {
+          "en": "Pause and inspect the velocity and acceleration vectors.",
+          "ne": "गति रोकेर वेग र त्वरण सदिश निरीक्षण गर्नुहोस्।"
+        },
+        {
+          "en": "Change the launch angle while keeping speed constant. Compare the range.",
+          "ne": "वेग स्थिर राखेर प्रक्षेपण कोण परिवर्तन गर्नुहोस्। तेर्सो दूरी तुलना गर्नुहोस्।"
+        },
+        {
+          "en": "Enable air resistance and compare the trajectory and flight time.",
+          "ne": "हावाको प्रतिरोध सक्रिय गरी मार्ग र उडान समय तुलना गर्नुहोस्।"
+        }
+      ],
+      "conclusion": {
+        "en": "A projectile's horizontal and vertical motions occur simultaneously. Without air resistance, horizontal velocity remains constant while vertical acceleration is g downward, producing a parabolic path. With quadratic air resistance, drag opposes the velocity, reducing the range and changing the path. For launch and landing at the same height in the ideal model, complementary angles (such as 30° and 60°) give equal ranges; 45° gives the maximum range.",
+        "ne": "प्रक्षेप्यको तेर्सो र ठाडो गति एकै समयमा हुन्छन्। हावाको प्रतिरोध नभएको अवस्थामा तेर्सो वेग स्थिर रहन्छ र ठाडो त्वरण तलतर्फ g हुन्छ, जसले परवलयाकार मार्ग बनाउँछ। वर्गानुपाती वायु प्रतिरोध हुँदा प्रतिरोधी बलले वेगको विपरीत काम गर्छ र तेर्सो दूरी तथा मार्ग परिवर्तन हुन्छ। समान उचाइबाट प्रक्षेपण र अवतरण हुने आदर्श अवस्थामा पूरक कोणहरू (जस्तै ३०° र ६०°) ले बराबर तेर्सो दूरी दिन्छन्; ४५° मा दूरी अधिकतम हुन्छ।"
+      },
+      "safety": {
+        "en": "This is a mathematical educational model. It does not predict the safe use of real projectiles, sports equipment or weapons. Do not launch objects at people, animals or property.",
+        "ne": "यो गणितीय शैक्षिक नमुना हो। यसले वास्तविक प्रक्षेप्य, खेल सामग्री वा हतियारको सुरक्षित प्रयोग निर्धारण गर्दैन। मानिस, जनावर वा सम्पत्तितर्फ कुनै वस्तु नफ्याँक्नुहोस्।"
+      },
+      "quiz": [
+        {
+          "question": {
+            "en": "Ignoring air resistance, which component of velocity stays constant?",
+            "ne": "हावाको प्रतिरोध बेवास्ता गर्दा वेगको कुन अवयव स्थिर रहन्छ?"
+          },
+          "options": [
+            {
+              "en": "Horizontal component",
+              "ne": "तेर्सो अवयव"
+            },
+            {
+              "en": "Vertical component",
+              "ne": "ठाडो अवयव"
+            },
+            {
+              "en": "Both components increase",
+              "ne": "दुवै अवयव बढ्छन्"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "question": {
+            "en": "At what launch angle is the range greatest on level ground in the ideal model?",
+            "ne": "आदर्श नमुनामा समतल जमिनमा कुन कोणमा तेर्सो दूरी सबैभन्दा बढी हुन्छ?"
+          },
+          "options": [
+            {
+              "en": "30°",
+              "ne": "३०°"
+            },
+            {
+              "en": "45°",
+              "ne": "४५°"
+            },
+            {
+              "en": "75°",
+              "ne": "७५°"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "question": {
+            "en": "What direction does gravitational acceleration act?",
+            "ne": "गुरुत्वीय त्वरण कुन दिशामा लाग्छ?"
+          },
+          "options": [
+            {
+              "en": "Along the velocity",
+              "ne": "वेगको दिशामा"
+            },
+            {
+              "en": "Horizontally forward",
+              "ne": "तेर्सो अगाडि"
+            },
+            {
+              "en": "Vertically downward",
+              "ne": "ठाडो तलतर्फ"
+            }
+          ],
+          "answer": 2
+        }
+      ]
     }
   ]
 }
