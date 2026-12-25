@@ -1,0 +1,23 @@
+
+/* Projectile motion virtual experiment */
+.projectile-stage{width:100%;border:1px solid #dce9e0;border-radius:16px;background:#f7fbf8;overflow:hidden}
+.projectile-canvas,.projectile-graph{display:block;width:100%;height:360px;touch-action:pan-y}
+.projectile-graph{height:190px;border:1px solid #e1ebe4;border-radius:12px;margin-top:8px}
+.pm-status{margin-top:10px;padding:8px 12px;border-radius:10px;background:#edf7f0;color:#17634e;font-size:12px;font-weight:750}
+.pm-actions,.pm-toggles{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pm-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin-top:15px;padding:15px;border:1px solid #e1ebe4;border-radius:14px;background:#fbfdfb}
+.pm-controls .control-row{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:center}
+.pm-controls .control-row label{grid-column:1/-1}
+.pm-controls input[type=range]{width:100%;min-width:0}
+.pm-controls output{min-width:76px;text-align:right}
+.pm-note{margin:12px 0;color:#60766b;font-size:12px}
+.pm-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.pm-metrics .visual-box{min-width:0;min-height:76px;padding:10px}
+.pm-metrics .visual-box strong{font-size:17px}
+.pm-metrics .visual-box span{font-size:10px}
+.pm-subhead{font:650 18px/1.3 Georgia,serif;margin:20px 0 8px;color:#173d30}
+.pm-equations{margin-top:14px;padding:13px 15px;border:1px solid #e1ebe4;border-radius:12px;background:#fbfdfb;color:#526b5e;font-size:12px}
+.pm-equations summary{font-weight:750;color:#17634e;cursor:pointer}
+.pm-equations p{margin:8px 0 0}
+@media(max-width:620px){.projectile-canvas{height:300px}.pm-controls{grid-template-columns:1fr;padding:12px}.pm-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-actions>*{flex:1 1 42%}.pm-toggles>*{flex:1 1 42%}}
+@media(prefers-reduced-motion:reduce){.projectile-canvas,.projectile-graph{touch-action:pan-y}}
