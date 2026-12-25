@@ -12,3 +12,12 @@ body{background:radial-gradient(ellipse at 8% 0%,#b8e0c933,transparent 32rem),va
 @media print{.top,.bar,.links{display:none}body{background:#fff}main{padding:0}.unit{border:0;padding:0;box-shadow:none}.unit li{break-inside:avoid}.unit h2{break-after:avoid}}
 
 .sim-link{margin-left:auto;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;padding:5px 11px;border-radius:999px;background:#e5f3e9;color:#17634e;text-decoration:none;font-size:11px;font-weight:800;border:1px solid #cfe5d5;min-height:30px}.sim-link:hover{background:#17634e;color:#fff}.sim-link:focus-visible{outline:3px solid #d99b36;outline-offset:3px}@media(max-width:600px){.sim-link{margin-left:0}}
+
+/* Featured physics laboratory entry */
+.physics-lab-promo{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:24px 0;padding:22px 24px;border:1px solid #cfe2d4;border-radius:18px;background:linear-gradient(120deg,#e8f5ec,#f7fbf8);box-shadow:0 10px 30px rgba(20,70,48,.07)}
+.physics-lab-promo .promo-kicker{font-size:10px;letter-spacing:.13em;font-weight:800;color:#26734e}
+.physics-lab-promo h2{margin:5px 0;font:650 23px/1.2 Georgia,serif;color:#173d30}
+.physics-lab-promo p{margin:0;color:#526d60;font-size:13px}
+.physics-lab-promo>a{flex:0 0 auto;padding:12px 17px;border-radius:11px;background:#17634e;color:#fff;text-decoration:none;font-size:13px;font-weight:750}
+.physics-lab-promo>a:focus-visible{outline:3px solid #e4a83c;outline-offset:3px}
+@media(max-width:620px){.physics-lab-promo{align-items:flex-start;flex-direction:column;padding:18px}.physics-lab-promo>a{width:100%;text-align:center}}
